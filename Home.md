@@ -13,10 +13,10 @@ Welcome to the Bioinformatics-Presentations wiki!
 
 # Presentations
 ## Introduction
-|[Introduction to RNA Seq Analysis]()|
+|[Introduction to RNA Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-r-analysis/Intro%20to%20R_2019-09-06.pptx)|
 | :--- |
 | Gene expression is central to cell biology. Disease pathways often involve changes in the expression levels of at least some genes. To quantify the expression levels, RNA-seq has become one of the most popular experimental methods. This workshop will provide an introduction to a typical bulk RNA-seq protocol and focus on the data analysis steps for recovering actionable insights. |
 
-|[Introduction to R Data Analysis]()|
+|[Introduction to R Data Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-rna-seq/Intro_to_RNA-seq_concepts.pptx)|
 | :--- |
 | The high-level language of R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop will help you get started with analyzing your datasets and creating graphs for visualization. |

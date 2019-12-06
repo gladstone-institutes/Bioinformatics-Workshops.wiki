@@ -1,7 +1,7 @@
 Welcome to the Bioinformatics-Presentations wiki!
 
 ### Recommended Presentations
-| <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to RNA Seq Analysis]() | <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to R Data Analysis]() | 
+| <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to RNA Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-r-analysis/Intro%20to%20R_2019-09-06.pptx) | <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to R Data Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-rna-seq/Intro_to_RNA-seq_concepts.pdf) | 
 | :--- | :--- |
 | Provides an introduction to a typical bulk RNA-seq protocol and focus on the data analysis steps for recovering actionable insights | This workshop will help you get started with analyzing your datasets and creating graphs for visualization |
 

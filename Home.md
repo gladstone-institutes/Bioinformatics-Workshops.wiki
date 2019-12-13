@@ -1,9 +1,9 @@
 Welcome to the Bioinformatics-Presentations wiki!
 
-### Recommended Presentations
-| <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to RNA Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-rna-seq/Intro_to_RNA-seq_concepts.pdf) | <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to R Data Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-r-analysis/Intro%20to%20R_2019-09-06.pdf) | 
-| :--- | :--- |
-| Provides an introduction to a typical bulk RNA-seq protocol and focus on the data analysis steps for recovering actionable insights | This workshop will help you get started with analyzing your datasets and creating graphs for visualization |
+### Latest Presentations
+| <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/pathway/PathwayModeling_bioinformatics-workshop.pdf) |
+| :--- | 
+| Introduction to Pathway Modeling strategies and tools | 
 
 # [Presentations](#presentations-1) 
 | [RNA-Seq](#rna-seq) | [R Data Analysis](#r) | [Statistics](#stats) | [Network and Pathway Analysis](#network) | 
@@ -25,4 +25,11 @@ Welcome to the Bioinformatics-Presentations wiki!
 ## Statistics
 
 ## Network and Pathway Analysis
+|[Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/pathway/PathwayModeling_bioinformatics-workshop.pdf)|
+| :--- |
+| An introduction to Pathway Modeling for Biologists. This workshop explains why and how to use pathways in research and paper figures, and includes an overview of pathway drawing, covering tools and curation steps, including PathVisio, WikiPathways, Curation Guidelines and the WikiPathways Curation Process. The hands-on portion will get you familiar with pathway drawing tools. |
+| [Pathway Modeling Handout](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/pathway/PathwayModeling_Handout.pdf) |
+
+
+
 

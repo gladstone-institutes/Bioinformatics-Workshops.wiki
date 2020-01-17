@@ -1,7 +1,7 @@
 Welcome to the Bioinformatics-Presentations wiki!
 
 ### Latest Presentations
-| <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/pathway-modeling/PathwayModeling_bioinformatics-workshop.pdf) |
+| <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-pathway-modeling/PathwayModeling_bioinformatics-workshop.pdf) |
 | :--- | 
 | Introduction to Pathway Modeling strategies and tools | 
 

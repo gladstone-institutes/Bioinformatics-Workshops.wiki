@@ -16,7 +16,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ***
 
 ## Statistics for Biologists
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Introduction to statistics and experimental design](../Introduction-to-Experimental-Design) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Introduction to statistics and experimental design](../Introduction-to-Statistics-and-Experimental-Design) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Hypothesis testing](../Hypothesis-Testing) 
 
 ## Computer Skills for Data Science

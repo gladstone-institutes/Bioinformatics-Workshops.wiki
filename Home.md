@@ -3,7 +3,7 @@
 # Learning Paths
 Explore these curated sets of workshops to find the right track for you. Note that some of the paths require completion of earlier workshops before proceeding to more advanced topics.
 
-| [Biostats](#statistics-for-biologists) | [Command Line](#computer-skills-for-data-science) | [R Scripting](#data) |
+| [Biostats](#statistics-for-biologists) | [Command Line](#computer-skills-for-data-science) | [R Scripting](#data-analysis-using-r) |
 | :---: | :---: | :---: | 
 | ![Biostats](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/ionicons_2-0-1_stats-bars_100_0_09d0eb_none.png "Biostats") | ![Command Line](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_code_100_0_09d0eb_none.png "Command Line") | ![R Scripting](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_gears_100_0_09d0eb_none.png "R Scripting") | 
 | Statistics for biologists | Computer skills for data science | Data analysis using R |

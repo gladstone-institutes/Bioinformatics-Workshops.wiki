@@ -1,8 +1,18 @@
 ### Brief Description
 
 ### Full Description
+Knowing how to use the command line of your computer can save you a lot of time. In this workshop, you will learn how to navigate the Unix terminal. The only thing you need is a Mac or Linux laptop (you can use Windows if you can’t access a Linux machine).
+Topics to be covered include:
+- File manipulation (ls, pwd, mv, mkdir, cat, sort, uniq)
+- File system (which, df, du)
+- Slicing text files (cut, head, tail, split, column)
+- Compression/decompression (tar, gzip, zcat, zless)
+- Other helpful commands (date, echo, alias)
+- System variables ($HOME, $PWD, $USER)
+And more!
 
-### Series Description
+### Learning Path
+![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the Biostats series. No prior experience required. No prerequisites.
 
 ## Materials
 

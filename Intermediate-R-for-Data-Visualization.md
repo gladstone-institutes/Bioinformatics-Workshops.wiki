@@ -1,6 +1,4 @@
-### Brief Description
-
-### Full Description
+### Description
 The high-level language of R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop is designed for folks who have some experience in using R and are looking to take their R skills to the next level. We shall learn how to generate high-quality and publication-ready data visualizations using ggplot2. A beginner-level knowledge of R is required. Bring your laptop with R and RStudio installed.
 
 ### Learning Path

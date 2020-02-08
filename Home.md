@@ -1,7 +1,7 @@
 ### Welcome to the Gladstone Bioinformatics Workshop collection. 
 
 # Learning Paths
-Explore these curated sets of workshops to find the right path for you. Note that some of the paths require completion of earlier workshops before proceeding to more advanced topics.
+Explore these curated sets of workshops to find the right path for you. Note that intermediate and advanced workshops require completion of earlier workshops before enrolling.
 
 | [Biostats](#statistics-for-biologists) | [Command Line](#computer-skills-for-data-science) | [R Scripting](#data-analysis-using-r) |
 | :---: | :---: | :---: | 

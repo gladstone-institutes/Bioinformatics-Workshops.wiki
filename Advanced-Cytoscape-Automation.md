@@ -5,7 +5,7 @@
 
 ### Learning Path
 ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)
-This is an advanced workshop in the Network Analysis and Visualization series. You should already be familiar with both Cytoscape and R **_prior to attending this workshop_**. See introductory and intermediate courses:
+This is an advanced workshop in the [Network Analysis and Visualization series](Home#network-analysis-and-visualization). You should already be familiar with both Cytoscape and R **_prior to attending this workshop_**. See introductory and intermediate courses:
  * [Introduction to Cytoscape and Network Biology for Biologists](../wiki/Introduction-to-Cytoscape-and-Network-Biology-for-Biologists)
  * [Introduction to Cytoscape and Network Biology for CS](../wiki/Introduction-to-Cytoscape-and-Network-Biology-for-Computer-Scientists)
  * [Intermediate Cytoscape for Omics Data Visualization](../wiki/Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 

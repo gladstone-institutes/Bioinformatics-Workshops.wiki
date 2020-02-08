@@ -3,7 +3,7 @@
 ### Full Description
 
 ### Learning Path
-This is an introductory course in the Network Analysis and Visualization series. No prior experience required. No prerequisites.
+This is an introductory workshop in the Network Analysis and Visualization series. No prior experience required. No prerequisites.
 
 ## Materials
 

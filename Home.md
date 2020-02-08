@@ -3,29 +3,31 @@
 # Learning Paths
 Explore these curated sets of workshops to find the right track for you. Note that some of the paths require completion of earlier workshops before proceeding to more advanced topics.
 
-| [Biostats](#biostatistics) | [Command Line](#computer) | [R Scripting](#data) |
+| [Biostats](#statistics) | [Command Line](#computer) | [R Scripting](#data) |
 | :---: | :---: | :---: | 
-| ![Biostats](../blob/master/images/ionicons_2-0-1_stats-bars_100_0_09d0eb_none.png "Biostats") | ![Command Line](../blob/master/images/font-awesome_4-7-0_code_100_0_09d0eb_none.png "Command Line") | ![R Scripting](../blob/master/images/font-awesome_4-7-0_gears_100_0_09d0eb_none.png "R Scripting") | 
+| ![Biostats](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/ionicons_2-0-1_stats-bars_100_0_09d0eb_none.png "Biostats") | ![Command Line](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_code_100_0_09d0eb_none.png "Command Line") | ![R Scripting](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_gears_100_0_09d0eb_none.png "R Scripting") | 
 | Statistics for biologists | Computer skills for data science | Data analysis using R |
 
 | [RNA-Seq](#rna-seq) | [Network Biology](#net-bio) | [Pathway Analysis](#pathway) | 
 | :---: | :---: | :---: |
-| ![RNA-Seq](../blob/master/images/font-awesome_4-7-0_share_100_0_09d0eb_none.png "RNA-Seq") | ![Network Biology](../blob/master/images/font-awesome_4-7-0_code-fork_100_0_09d0eb_none.png "Network Biology") | ![Pathway Analysis](../blob/master/images/font-awesome_4-7-0_dot-circle-o_100_0_09d0eb_none.png "Pathway Analysis") |     
+| ![RNA-Seq](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_share_100_0_09d0eb_none.png "RNA-Seq") | ![Network Biology](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_code-fork_100_0_09d0eb_none.png "Network Biology") | ![Pathway Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_dot-circle-o_100_0_09d0eb_none.png "Pathway Analysis") |     
 | RNA-Seq analysis | Network analysis and visualization | Pathway analysis and modeling |
 
 ***
 
-## Biostatistics
-| ![Novice](../blob/master/images/novice.png)  | [Introduction to statistics and experimental design](../Introduction-to-Experimental-Design) |
-| :---:| :---: |
+## Statistics for Biologists
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  [Introduction to statistics and experimental design](../Introduction-to-Experimental-Design) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Hypothesis testing](../Hypothesis-Testing) 
 
- * No prerequisites.
-### [Hypothesis testing](../Hypothesis-Testing) 
-![Intermediate](../blob/master/images/intermediate.png) Prerequisites: [Introduction to statistics and experimental design](../Introduction-to-Experimental-Design).
+## Computer Skills for Data Science
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  [Introduction to unix command line](../Introduction-to-Unix-Command-Line) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Using git and GitHub](../Using-Git-and-GitHub) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png) [Working on Wynton HPC](../Working-on-Wynton-HPC) 
 
-## Computer skills for data science
-
-## Data analysis using R
+## Data Analysis Using R
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  [Introduction to R for data analysis](../Introduction-to-R-for-Data-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Intermediate R for data visualization](../Intermediate-R-for-Data-Visualization) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Writing R functions](../Writing-R-Functions) 
 
 ## RNA-Seq analysis
 |[Introduction to RNA Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-r-analysis/Intro%20to%20R_2019-09-06.pdf)|

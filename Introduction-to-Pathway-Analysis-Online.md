@@ -2,7 +2,8 @@
 
 ### Full Description
 
-### Series Description
+### Learning Path
+![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the Pathway Analysis series. No prior experience required. No prerequisites.
 
 ## Materials
 

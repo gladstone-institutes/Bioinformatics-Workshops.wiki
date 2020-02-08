@@ -16,7 +16,7 @@ Explore these curated sets of workshops to find the right track for you. Note th
 ***
 
 ## Biostatistics
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)  &nbsp;&nbsp;&nbsp;&nbsp;[Introduction to statistics and experimental design](../Introduction-to-Experimental-Design) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  &nbsp;&nbsp;&nbsp;&nbsp;[Introduction to statistics and experimental design](../Introduction-to-Experimental-Design) 
  * No prerequisites.
 ### [Hypothesis testing](../Hypothesis-Testing) 
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) Prerequisites: [Introduction to statistics and experimental design](../Introduction-to-Experimental-Design).

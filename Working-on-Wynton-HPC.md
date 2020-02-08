@@ -1,6 +1,4 @@
-### Brief Description
-
-### Full Description
+### Description
 
 ### Learning Path
 ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp; This is an advanced workshop in the [Computer Skills series](Home#computer-skills-for-data-science). Prior experience with command line is required. See introductory workshop:

@@ -1,6 +1,4 @@
-### Brief Description
-
-### Full Description
+### Description
 Learn the theory and practice of writing good functions in R to speed up your coding and analyses, and to make your code more robust and easier to maintain.
 
 ### Learning Path

@@ -45,6 +45,6 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 
 ## Pathway Analysis and Modeling
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Online](../wiki/Introduction-to-Pathway-Analysis-Online)
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Using R](../wiki/Introduction-to-Pathway-Analysis-Using-R)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Using R](../wiki/Introduction-to-Pathway-Analysis-Using-R)
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Introduction to Pathway Modeling](../wiki/Introduction-to-Pathway-Modeling) 
 

@@ -1,6 +1,4 @@
-### Brief Description
-
-### Full Description
+### Description
 
 
 ### Learning Path

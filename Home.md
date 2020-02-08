@@ -16,35 +16,32 @@ Explore these curated sets of workshops to find the right track for you. Note th
 ***
 
 ## Statistics for Biologists
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  [Introduction to statistics and experimental design](../Introduction-to-Experimental-Design) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Hypothesis testing](../Hypothesis-Testing) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Introduction to statistics and experimental design](../Introduction-to-Experimental-Design) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Hypothesis testing](../Hypothesis-Testing) 
 
 ## Computer Skills for Data Science
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  [Introduction to unix command line](../Introduction-to-Unix-Command-Line) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Using git and GitHub](../Using-Git-and-GitHub) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png) [Working on Wynton HPC](../Working-on-Wynton-HPC) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to unix command line](../Introduction-to-Unix-Command-Line) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using git and GitHub](../Using-Git-and-GitHub) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC](../Working-on-Wynton-HPC) 
 
 ## Data Analysis Using R
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  [Introduction to R for data analysis](../Introduction-to-R-for-Data-Analysis) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Intermediate R for data visualization](../Intermediate-R-for-Data-Visualization) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png) [Writing R functions](../Writing-R-Functions) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for data analysis](../Introduction-to-R-for-Data-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for data visualization](../Intermediate-R-for-Data-Visualization) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Writing R functions](../Writing-R-Functions) 
 
 ## RNA-Seq analysis
-|[Introduction to RNA Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-r-analysis/Intro%20to%20R_2019-09-06.pdf)|
-| :--- |
-| Gene expression is central to cell biology. Disease pathways often involve changes in the expression levels of at least some genes. To quantify the expression levels, RNA-seq has become one of the most popular experimental methods. This workshop will provide an introduction to a typical bulk RNA-seq protocol and focus on the data analysis steps for recovering actionable insights. |
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](../Introduction-to-RNA-Seq-Analysis)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate RNA-Seq Analysis Using R](../Intermediate-R-RNA-Seq-Analysis) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell RNA-Seq analysis](../Single-Cell-RNA-Seq-Analysis) 
 
 ## Network analysis and visualization
-|[Introduction to R Data Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-rna-seq/Intro_to_RNA-seq_concepts.pdf)|
-| :--- |
-| The high-level language of R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop will help you get started with analyzing your datasets and creating graphs for visualization. |
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology for Biologists](../Introduction-to-Cytoscape-and-Network-Biology-for-Biologists)
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology for Computer Scientists](../Introduction-to-Cytoscape-and-Network-Biology-for-Computer-Scientists)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Networks and Omics Data Visualization](../Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced Cytoscape Automation](../Advanced-Cytoscape-Automation) 
 
 ## Pathway analysis and modeling
-|[Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/pathway/PathwayModeling_bioinformatics-workshop.pdf)|
-| :--- |
-| An introduction to Pathway Modeling for Biologists. This workshop explains why and how to use pathways in research and paper figures, and includes an overview of pathway drawing, covering tools and curation steps, including PathVisio, WikiPathways, Curation Guidelines and the WikiPathways Curation Process. The hands-on portion will get you familiar with pathway drawing tools. |
-| [Pathway Modeling Handout](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/pathway-modeling/PathwayModeling_Handout.pdf) |
-
-
-
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Online](../Introduction-to-Pathway-Analysis-Online)
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Using R](../Introduction-to-Pathway-Analysis-Using-R)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Introduction to Pathway Modeling](../Introduction-to-Pathway-Modeling) 
 

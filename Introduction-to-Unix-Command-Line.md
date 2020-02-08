@@ -1,6 +1,4 @@
-### Brief Description
-
-### Full Description
+### Description
 Knowing how to use the command line of your computer can save you a lot of time. In this workshop, you will learn how to navigate the Unix terminal. The only thing you need is a Mac or Linux laptop (you can use Windows if you can’t access a Linux machine).
 Topics to be covered include:
 - File manipulation (ls, pwd, mv, mkdir, cat, sort, uniq)

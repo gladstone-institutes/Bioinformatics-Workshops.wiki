@@ -1,4 +1,5 @@
-### Welcome to the Gladstone Bioinformatics Workshop collection. 
+### Welcome to the Gladstone Bioinformatics Workshop collection
+All training materials are free to use by anyone at any time. Instructors regularly present these workshops at Gladstone and the UCSF Mission Bay Campus. Follow these links for upcoming [Gladstone](https://gladstone.org/connect/events) and [Bakar](https://bakarinstitute.ucsf.edu/events/) sponsored events.
 
 # Learning Paths
 Explore these curated sets of workshops to find the right path for you. Note that intermediate and advanced workshops require completion of earlier workshops before enrolling.

@@ -36,8 +36,8 @@ Explore these curated sets of workshops to find the right track for you. Note th
 
 ## Network analysis and visualization
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology for Biologists](../Introduction-to-Cytoscape-and-Network-Biology-for-Biologists)
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology for Computer Scientists](../Introduction-to-Cytoscape-and-Network-Biology-for-Computer-Scientists)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Networks and Omics Data Visualization](../Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology for CS](../Introduction-to-Cytoscape-and-Network-Biology-for-Computer-Scientists)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Omics Data Visualization](../Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced Cytoscape Automation](../Advanced-Cytoscape-Automation) 
 
 ## Pathway analysis and modeling

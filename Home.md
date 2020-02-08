@@ -1,17 +1,21 @@
-Welcome to the Bioinformatics-Presentations wiki!
+### Welcome to the Gladstone Bioinformatics Workshop collection. 
 
-### Latest Presentations
-| <img src="https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png" width="40"/>[Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-pathway-modeling/PathwayModeling_bioinformatics-workshop.pdf) |
-| :--- | 
-| Introduction to Pathway Modeling strategies and tools | 
+# Learning Paths
+Explore these curated sets of workshops to find the right track for you. Note that some of the paths require completion of earlier workshops before proceeding to more advanced topics.
 
-# [Presentations](#presentations-1) 
 | [RNA-Seq](#rna-seq) | [R Data Analysis](#r) | [Statistics](#stats) | [Network and Pathway Analysis](#network) | 
 | :---: | :---: | :---: | :---: |
 | ![RNA-Seq](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_forward_100_0_09d0eb_none.png "RNA-Seq") | ![R Data Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_gears_100_0_09d0eb_none.png "R") | ![Statistics](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/ionicons_2-0-1_stats-bars_100_0_09d0eb_none.png "Statistics") | ![Network and Pathway Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_eye_100_0_09d0eb_none.png "Network and Pathway Analysis") | 
-| RNA-Seq analysis workshops | R data analysis workshops | Statistics workshops | Network and pathway analysis workshops | 
+| RNA-Seq analysis workshops | R data analysis workshops | Statistics workshops | Network and pathway analysis workshops |
 
-# Presentations
+| [RNA-Seq](#rna-seq) | [R Data Analysis](#r) | 
+| :---: | :---: |
+| ![RNA-Seq](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_map-marker_100_0_09d0eb_none.png "RNA-Seq") | ![R Data Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/images/font-awesome_4-7-0_gears_100_0_09d0eb_none.png "R") | 
+| RNA-Seq analysis workshops | R data analysis workshops |
+
+# All Workshops
+Explore the full catelog of workshops offered by Gladstone's Bioinformatics Core. Note that some of these workshops have prequisites as the topics get more advanced.
+
 ## RNA-Seq
 |[Introduction to RNA Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Presentations/blob/master/intro-r-analysis/Intro%20to%20R_2019-09-06.pdf)|
 | :--- |

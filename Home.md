@@ -30,7 +30,6 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ## Data Analysis Using R
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for data visualization](../wiki/Intermediate-R-for-Data-Visualization) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Writing R functions](../wiki/Writing-R-Functions) 
 
 ## RNA-Seq Analysis
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)

@@ -18,5 +18,5 @@ You will find the materials including a presentation, a write-up and a summary o
   1. What is a scientific question that you are currently working on?
   2. What kind experiment would you be (or are you) perform(ing) to answer this question?
   3. What are the conclusions you would like to draw from the results of this kind of experiment?
-  4. What are the factors that you typically consider when you decide how you perfom this experiment?
+  4. What are the factors are you considering (or considered) when you decide (or decided) to you perform this experiment?
 

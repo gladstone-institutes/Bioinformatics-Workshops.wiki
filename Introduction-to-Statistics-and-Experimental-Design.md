@@ -13,7 +13,7 @@ No background in statistics is required.
 
 
 ## Pre-workshop Instructions
-You will find the materials including a presentation, a write-up and a summary of what I will be talking about at this [link](). I am going to assign you all homework before the session tomorrow: Be ready to answer the following four questions! 
+You will find the materials including a presentation, a write-up and a summary of what I will be talking about at this [link](). I am going to assign you homework before the session tomorrow: Be ready to answer the following four questions! 
 
   1. What is a scientific question that you are currently working on?
   2. What kind experiment would you be (or are you) perform(ing) to answer this question?

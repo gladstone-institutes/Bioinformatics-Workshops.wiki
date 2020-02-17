@@ -9,7 +9,7 @@ No background in statistics is required.
 ## Materials
 * [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2020.pdf): We will go over these slides during this workshop.
 * [Tutorial](): Longer text version of what I want to convey to you. This also has some examples that we will go over.
-* [Summary](): Shorter text version of the main messages of this workshop.
+* [Summary](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Summary_IntroToExpDesignStatistics.pdf): Shorter text version of the main messages of this workshop.
 
 []
 ## Pre-workshop Instructions

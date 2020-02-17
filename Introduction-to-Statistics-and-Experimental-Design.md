@@ -11,5 +11,12 @@ No background in statistics is required.
 * [Tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2020.pdf): Longer text version of what I want to convey to you. This also has some examples that we will go over.
 * [Summary](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Summary_IntroToExpDesignStatistics.pdf): Shorter text version of the main messages of this workshop.
 
-[]
+
 ## Pre-workshop Instructions
+You will find the materials including a presentation, a write-up and a summary of what I will be talking about at this [link](). I am going to assign you all homework before the session tomorrow: Be ready to answer the following four questions! 
+
+  1. What is a scientific question that you are currently working on (this could be something you are actively pursuing)?
+  2. What kind experiment would you be (or are you) perform(ing) to answer this question?
+  3. What are the conclusions you would like to draw from the results of this kind of experiment?
+  4. What are the factors that you typically consider when you decide how you perfom this experiment?
+

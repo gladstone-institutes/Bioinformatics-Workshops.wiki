@@ -7,6 +7,9 @@ No background in statistics is required.
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Biostats series](Home#statistics-for-biologists) . No prior experience required. No prerequisites.
 
 ## Materials
+* [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2020.pdf): We will go over these slides during this workshop.
+* [Tutorial](): Longer text version of what I want to convey to you. This also has some examples that we will go over.
+* [Summary](): Shorter text version of the main messages of this workshop.
 
+[]
 ## Pre-workshop Instructions
-

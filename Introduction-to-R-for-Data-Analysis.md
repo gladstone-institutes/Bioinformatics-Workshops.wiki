@@ -6,18 +6,18 @@ The scripting language of R is considered one of the most powerful languages for
 
 The topics that we'll cover are listed below.
 
-*     RStudio interface.
-*     Addition, subtraction, basic math operations.
-*     Assigning values to variables.
-*     Commenting in a script.
-*     Logical operators.
-*     Intro to functions and libraries.
-*     Reading data.
-*     Troubleshooting error messages.
-*     Exploring data. (Basic summaries such as mean, median, etc.)
-*     Selecting subsets of data.
-*     Plotting data.
-*     Data structures available in R.
+* RStudio interface.
+* Addition, subtraction, basic math operations.
+* Assigning values to variables.
+* Commenting in a script.
+* Logical operators.
+* Intro to functions and libraries.
+* Reading data.
+* Troubleshooting error messages.
+* Exploring data. (Basic summaries such as mean, median, etc.)
+* Selecting subsets of data.
+* Plotting data.
+* Data structures available in R.
 
 ## Materials
 

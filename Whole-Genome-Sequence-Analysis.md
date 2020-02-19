@@ -3,7 +3,7 @@ This course will be both theoretical and hands-on. We will learn the main tools 
 
 ### Learning Path
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Whole Genome and Exome Analysis series](Home#whole-genome-and-exome-analysis). Prior experience with command line is required. See introductory workshop:
- * [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
+ * [Introduction to Unix Command Line](../wiki/Introduction-to-Unix-Command-Line)
 
 ## Materials
 

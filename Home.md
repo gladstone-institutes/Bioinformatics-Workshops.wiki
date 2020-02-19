@@ -37,7 +37,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell RNA-Seq analysis](../wiki/Single-Cell-RNA-Seq-Analysis) 
 
 ## Whole Genome and Exome Analysis
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequencing Analysis](../wiki/Whole-Genome-Seq-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequence Analysis](../wiki/Whole-Genome-Sequence-Analysis) 
 
 
 ## Network Analysis and Visualization

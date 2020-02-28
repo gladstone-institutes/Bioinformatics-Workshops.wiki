@@ -23,6 +23,8 @@ No background in statistics or computing necessary. Bring your laptop with RStu
 
 ## Materials
 
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) to download the workshop materials.
+
 ## Pre-workshop Instructions
 
 Before the workshop, please make sure to install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) on your laptops. 

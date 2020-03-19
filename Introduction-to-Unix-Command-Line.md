@@ -15,3 +15,9 @@ And more!
 ## Materials
 
 ## Pre-workshop Instructions
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
+
+1. ...

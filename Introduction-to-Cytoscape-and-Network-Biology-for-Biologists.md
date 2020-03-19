@@ -29,3 +29,12 @@ Please go through this pre-workshop checklist _**before**_ the class:
    * [Windows-32](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate/Cytoscape_3_8_0_windows_32bit.exe)
    * [Unix](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate/Cytoscape_3_8_0_unix.sh) 
 2. That’s it! You’re ready for the workshop.
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. Here's how:
+
+1. Perform the pre-workshop instructions (above)
+2. Access the Online Slides ([link](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2020-ucsf.html#/))
+3. Go through the slides at your own pace. Speaker notes are available for non-obvious slides. Press 's' to pop-up the speaker view. Navigate the slides by 'spacebar' or 'down arrow' to go through each module.
+4. Hands-on exercises are recommended at the end of the presentation ([here](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2020-ucsf.html#/15)).
+5. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly. For Cytoscape-specific questions, you can access a larger community of help [here](https://www.biostars.org/t/cytoscape/).

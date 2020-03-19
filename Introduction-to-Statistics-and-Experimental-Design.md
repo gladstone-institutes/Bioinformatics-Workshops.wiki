@@ -19,3 +19,9 @@ You will find the materials including a presentation, a write-up and a summary o
   2. What kind of experiment would you (or are you) perform(ing) to answer this question?
   3. What are the conclusions you would like to draw from the results of this kind of experiment?
   4. What factors will-you-consider (or have-you-considered) when you-decide (or decided) to perform this experiment?
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
+
+1. ...

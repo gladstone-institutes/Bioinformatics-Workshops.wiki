@@ -9,10 +9,20 @@ An introduction to Pathway Analysis using R. We will being with a survey of comm
 
 ## Materials
 
+ * [Online slides](https://docs.google.com/presentation/d/1IXB8PpR7EdkpoQFMjq_LztLRyOPPWLZnLBtIkgBNbok/edit#slide=id.g5f94c26974_0_95)
+ * [Sample data (csv files)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intermediate-pathway-scripting)
+
 ## Pre-workshop Instructions
+
+ * [Install the basics](https://cytoscape.org/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/)
+ * [Install additional packages and apps](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-pathway-scripting/preworkshop_installations.R)
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. ...
+1. Perform the pre-workshop instruction steps above.
+2. Access the [online slides](https://docs.google.com/presentation/d/1IXB8PpR7EdkpoQFMjq_LztLRyOPPWLZnLBtIkgBNbok/edit#slide=id.g5f94c26974_0_95) and download [sample data (csv files)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intermediate-pathway-scripting).
+3. Go through the slides at your own pace. 
+4. Hands-on exercise is recommended at the end of the presentation. [Here is the notebook](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/Pathway-Analysis.html).
+5. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly. For Cytoscape-specific questions, you can access a larger community of help [here](https://www.biostars.org/t/cytoscape/).

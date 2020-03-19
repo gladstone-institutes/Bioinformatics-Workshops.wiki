@@ -9,3 +9,9 @@ We will start with raw data in the typical format that is provided by sequencing
 ## Materials
 
 ## Pre-workshop Instructions
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
+
+1. ...

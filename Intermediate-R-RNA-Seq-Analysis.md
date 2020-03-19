@@ -8,3 +8,9 @@ The learning objectives for this workshop include: 1) How to go from a matrix of
 ## Materials
 
 ## Pre-workshop Instructions
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
+
+1. ...

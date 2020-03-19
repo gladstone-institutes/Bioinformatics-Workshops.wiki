@@ -31,7 +31,8 @@ Please go through this pre-workshop checklist _**before**_ the class:
 2. That’s it! You’re ready for the workshop.
 
 ## Online Learning
-You can access these materials remotely at any time and go through them at your own pace. Here's how:
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
 
 1. Perform the pre-workshop instructions (above)
 2. Access the Online Slides ([link](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2020-ucsf.html#/))

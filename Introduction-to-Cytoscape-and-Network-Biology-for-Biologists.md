@@ -24,10 +24,10 @@ Bring your laptop. Instructions on installing Cytoscape will be provided prior t
 Please go through this pre-workshop checklist _**before**_ the class: 
 
 1. Install the pre-release version of Cytoscape 3.8, available for: 
-   * [Mac](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate/Cytoscape_3_8_0_macos.dmg)
-   * [Windows-64](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate/Cytoscape_3_8_0_windows_64bit.exe)
-   * [Windows-32](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate/Cytoscape_3_8_0_windows_32bit.exe)
-   * [Unix](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate/Cytoscape_3_8_0_unix.sh) 
+   * [Mac](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_macos.dmg)
+   * [Windows-64](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_windows_64bit.exe)
+   * [Windows-32](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_windows_32bit.exe)
+   * [Unix](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_unix.sh) 
 2. That’s it! You’re ready for the workshop.
 
 ## Online Learning

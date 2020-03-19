@@ -27,4 +27,9 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 
 3. Find a pathway to use for the hands-on part of the workshop. This can be any pathway figure from the scientific literature, or a manually created pathway figure relevant to your research, in any graphical format. We will also provide a set of pathway figures from the literature during the workshop.
 
-......
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
+
+1. ...

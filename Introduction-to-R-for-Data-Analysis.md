@@ -28,3 +28,9 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/bl
 ## Pre-workshop Instructions
 
 Before the workshop, please make sure to install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) on your laptops. 
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
+
+1. ...

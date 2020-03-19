@@ -33,7 +33,7 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
-2. Download and open the [Slide Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-modeling/PathwayModeling_bioinformatics-workshop.pptx).(https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2020-ucsf.html#/))
+2. Download and open the [Slide Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-modeling/PathwayModeling_bioinformatics-workshop.pptx).
 3. Go through the slides up until hands-on session 1. 
 4. For hands-on session 1, complete Drawing Challenge 1 and 2 [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-modeling/PathwayModeling_Handout.pdf).
 5. Continue with the slides until hands-on session 2. 

@@ -8,3 +8,9 @@ The high-level language of R is considered one of the most powerful languages fo
 ## Materials
 
 ## Pre-workshop Instructions
+
+## Online Learning
+You can access these materials remotely at any time and go through them at your own pace. 
+Here's how:
+
+1. ...

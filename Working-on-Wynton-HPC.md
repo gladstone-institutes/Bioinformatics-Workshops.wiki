@@ -6,7 +6,7 @@
 
 ***
 
-_**New course! Materials are being prepared...**_
+_**New workshop! Materials are being prepared...**_
 
 ***
 

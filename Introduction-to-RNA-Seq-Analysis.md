@@ -20,7 +20,7 @@ Here's how:
 
 3. Each section contains relevant background on the tools/tech and describes files that should be used as input to tools on Galaxy. Please go through these step-by-step and read the suggested reading material.
 
-##Additional materials after completion
+## Additional materials after completion
 
 1. Refer to our workshop materials for [pathway analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki).
 

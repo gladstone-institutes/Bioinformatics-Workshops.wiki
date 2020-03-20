@@ -6,7 +6,7 @@ This workshop introduces biologists to pathway analysis and visualization.
 
 ***
 
-_**New course! Materials are being prepared...**_
+_**New workshop! Materials are being prepared...**_
 
 ***
 

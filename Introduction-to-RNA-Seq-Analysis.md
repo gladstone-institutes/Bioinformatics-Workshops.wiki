@@ -8,6 +8,8 @@ We will start with raw data in the typical format that is provided by sequencing
 
 ## Materials
 
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) to download the materials.
+
 ## Pre-workshop Instructions
 
 ## Online Learning

@@ -12,8 +12,19 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/bl
 
 ## Pre-workshop Instructions
 
+This workshop utilizes the [Galaxy platform](https://usegalaxy.org/) for hands-on exercises. 
+
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. ...
+1. The slide deck contains notes below each slide where you can find links to recommended reading material, including a link to get started with Galaxy. Each section contains relevant background on the tools/tech and describes files that should be used as input to tools on Galaxy. Please go through these step-by-step and read the suggested reading material.
+
+2. The materials for this workshop focus on processing of raw reads to get the counts. The counts can be analyzed for differentially expressed genes, which can be subsequently used for identify pathways associated with biological conditions. The slide deck recommends a tutorial article by [Chen et al., 2016](https://f1000research.com/articles/5-1438/v2) for such analyses, which can performed in R. This article also describes how to process raw reads to get counts using R.
+
+3. Refer to our workshop materials for [pathway analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki).
+
+4. Refer to [materials from the UCSF library](https://github.com/UCSF-DSI/bulk_RNA_seq) for bulk RNA-seq analysis, which focuses on differential gene expression analysis. The library hosts its materials on the UCSF Collaborative Learning Environment, which you can visit by following a link in the description of their materials.
+
+
+

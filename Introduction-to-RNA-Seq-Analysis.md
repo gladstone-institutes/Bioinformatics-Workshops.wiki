@@ -10,21 +10,21 @@ We will start with raw data in the typical format that is provided by sequencing
 
 Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) to download the materials.
 
-## Pre-workshop Instructions
-
-This workshop utilizes the [Galaxy platform](https://usegalaxy.org/) for hands-on exercises. 
-
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. The slide deck contains notes below each slide where you can find links to recommended reading material, including a link to get started with Galaxy. Each section contains relevant background on the tools/tech and describes files that should be used as input to tools on Galaxy. Please go through these step-by-step and read the suggested reading material.
+1. Download the materials [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) and unzip the contents. 
 
-2. The materials for this workshop focus on processing of raw reads to get the counts. The counts can be analyzed for differentially expressed genes, which can be subsequently used for identify pathways associated with biological conditions. The slide deck recommends a tutorial article by [Chen et al., 2016](https://f1000research.com/articles/5-1438/v2) for such analyses, which can performed in R. This article also describes how to process raw reads to get counts using R.
+2. Inside the downloaded folder is a slide deck that contains notes below each slide where you can find links to recommended reading material, including a link to get started with Galaxy. 
 
-3. Refer to our workshop materials for [pathway analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki).
+3. Each section contains relevant background on the tools/tech and describes files that should be used as input to tools on Galaxy. Please go through these step-by-step and read the suggested reading material.
 
-4. Refer to [materials from the UCSF library](https://github.com/UCSF-DSI/bulk_RNA_seq) for bulk RNA-seq analysis, which focuses on differential gene expression analysis. The library hosts its materials on the UCSF Collaborative Learning Environment, which you can visit by following a link in the description of their materials.
+##Additional materials after completion
+
+1. Refer to our workshop materials for [pathway analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki).
+
+2. Refer to [materials from the UCSF library](https://github.com/UCSF-DSI/bulk_RNA_seq) for bulk RNA-seq analysis, which focuses on differential gene expression analysis. The library hosts its materials on the UCSF Collaborative Learning Environment, which you can visit by following a link in the description of their materials.
 
 
 

@@ -6,6 +6,13 @@ During this one-day Hands-on workshop, we will cover techniques, platforms and m
  * [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
  * [Intermediate RNA-Seq Analysis Using R](../wiki/Intermediate-R-RNA-Seq-Analysis) 
 
+
+***
+
+_**New workshop! Materials are being prepared...**_
+
+***
+
 ## Materials
 
 ## Pre-workshop Instructions

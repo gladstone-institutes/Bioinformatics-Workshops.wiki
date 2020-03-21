@@ -10,6 +10,10 @@ We will start with raw data in the typical format that is provided by sequencing
 
 Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) to download the materials.
 
+## Pre-workshop instructions
+
+This workshop uses the [Galaxy platform](https://usegalaxy.org/) for hands-on data analysis. Please make an account on Galaxy as it is required for some of the steps.
+
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:

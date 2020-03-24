@@ -24,4 +24,4 @@ You will find the materials including a presentation, a write-up and a summary o
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. ...
+1. Read the [Tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2020.pdf)

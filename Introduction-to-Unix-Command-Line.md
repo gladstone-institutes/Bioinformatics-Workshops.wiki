@@ -12,9 +12,16 @@ And more!
 ### Learning Path
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Computer Skills series](Home#computer-skills-for-data-science). No prior experience required. No prerequisites.
 
+
+
+
 ## Materials
 
 ## Pre-workshop Instructions
+
+As this workshop was developed for Unix, you would have to use a Linux or Mac machine (or use a Linux Virtual Machine)
+
+
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

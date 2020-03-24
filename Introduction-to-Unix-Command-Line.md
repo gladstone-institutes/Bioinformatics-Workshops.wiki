@@ -19,8 +19,7 @@ And more!
 
 ## Pre-workshop Instructions
 
-As this workshop was developed for Unix, you would have to use a Linux or Mac machine (or use a Linux Virtual Machine)
-
+As this workshop was developed for Unix, you would have to use a Linux or Mac machine (or use a Linux Virtual Machine). To open your terminal on your Mac, just press Cmd + Space and type "terminal". The next step is to follow the commands on the slides.
 
 
 ## Online Learning

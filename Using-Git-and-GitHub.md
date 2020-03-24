@@ -8,6 +8,10 @@
 
 ## Pre-workshop Instructions
 
+1. Sign up for a GitHub account if you haven't already
+2. Make sure you're a member of the [gladstone-institutes organization](https://github.com/gladstone-institutes) on GitHub
+3. Bring your computer with git installed
+
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:

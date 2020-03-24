@@ -24,7 +24,9 @@ As this workshop was developed for Unix, you would have to use a Linux or Mac ma
 ![Terminals](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/Unix_Mac_terminal.png)
 
 ## Online Learning
-You can access these materials remotely at any time and go through them at your own pace. 
-Here's how:
+You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides (usually with a different font). Type each command in your terminal and press "enter"/"return".
 
-1. ...
+* Part 1 (Introductory)[[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2019-11-05-Unix_command-line_tools_-_Gladstone_part1.pdf)]
+* Part 2 (Advanced) [[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2019-11-05-Unix_command-line_tools_-_Gladstone_part2.pdf)]
+
+If you have any questions, please contact Leandro Lima (_**leandro.lima**_ at _**gladstone.ucsf.edu**_).

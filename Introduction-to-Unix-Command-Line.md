@@ -30,4 +30,4 @@ You can access these materials remotely at any time and go through them at your 
 * Part 1 (Introductory)[[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2019-11-05-Unix_command-line_tools_-_Gladstone_part1.pdf)]
 * Part 2 (Advanced) [[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2019-11-05-Unix_command-line_tools_-_Gladstone_part2.pdf)]
 
-If you have any questions, please contact Leandro Lima (leandro.lima@gladstone.ucsf.edu) or bioinformatics@gladstone.ucsf.edu.
+If you have any questions, please contact Leandro Lima (leandro.lima@gladstone.ucsf.edu) or the Bioinformatics Core (bioinformatics@gladstone.ucsf.edu).

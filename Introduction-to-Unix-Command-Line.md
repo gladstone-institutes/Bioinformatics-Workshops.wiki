@@ -7,6 +7,7 @@ Topics to be covered include:
 - Compression/decompression (tar, gzip, zcat, zless)
 - Other helpful commands (date, echo, alias)
 - System variables ($HOME, $PWD, $USER)
+
 And more!
 
 ### Learning Path

@@ -21,6 +21,7 @@ And more!
 
 As this workshop was developed for Unix, you would have to use a Linux or Mac machine (or use a Linux Virtual Machine). To open your terminal on your Mac, just press Cmd + Space and type "terminal". The next step is to follow the commands on the slides.
 
+![Terminals](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/Unix_Mac_terminal.png)
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

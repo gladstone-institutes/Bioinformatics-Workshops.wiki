@@ -33,4 +33,16 @@ Before the workshop, please make sure to install [R](https://www.r-project.org/)
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. ...
+1. Download the materials and unzip the contents. 
+
+2. Inside the downloaded folder is a slide deck that describes some of the essential terms and concepts. Please go through these and practice the commands on the slides in RStudio. Note that direct copying from slides to RStudio may result in errors because of formatting differences.
+
+## Additional recommended materials
+
+1. UCSF library provides an excellent [Intro to R module](https://courses.ucsf.edu/course/view.php?id=5720) in its Collaborative Learning Environment. It has an instructional video to get started with RStudio, descriptive text, and exercises for practice. All of it is available in a user-friendly online environment. We highly recommend checking this out!
+
+2. Software carpentry provides well-organized content to get started with R. [See here](https://swcarpentry.github.io/r-novice-gapminder/). Absolute beginners may want to focus on modules 1-11 and go through them in two or three sessions.
+
+3. A searchable list of [RStudio webinars and conference talks](https://resources.rstudio.com/)
+
+4. Free online book: [Hands-on programming with R](https://rstudio-education.github.io/hopr/)

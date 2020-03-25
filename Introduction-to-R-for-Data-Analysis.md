@@ -37,7 +37,7 @@ Here's how:
 
 2. Inside the downloaded folder is a slide deck that describes some of the essential terms and concepts. Please go through these and practice the commands on the slides in RStudio. Note that direct copying from slides to RStudio may result in errors because of formatting differences.
 
-## Additional recommended materials
+## Additional recommended materials for online learning
 
 1. UCSF library provides an excellent [Intro to R module](https://courses.ucsf.edu/course/view.php?id=5720) in its Collaborative Learning Environment. It has an instructional video to get started with RStudio, descriptive text, and exercises for practice. All of it is available in a user-friendly online environment. We highly recommend checking this out!
 

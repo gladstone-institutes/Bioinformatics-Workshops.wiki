@@ -35,7 +35,7 @@ Here's how:
 
 1. Download the [materials](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) and unzip the contents. 
 
-2. Inside the downloaded folder is a slide deck that describes some of the essential terms and concepts. Please go through these and practice the commands on the slides in RStudio. Note that direct copying from slides to RStudio may result in errors because of formatting differences.
+2. Inside the downloaded folder is a slide deck that describes some of the essential terms and concepts. Please go through these and practice the commands on the slides in RStudio. Note that direct copying from slides to RStudio may result in errors because of formatting differences. The commands on the slides are also available in R scripts (also inside the downloaded folder) with relevant explanations.
 
 ## Additional recommended materials for online learning
 

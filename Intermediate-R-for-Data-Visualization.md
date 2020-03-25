@@ -18,3 +18,5 @@ Before the workshop, please make sure that you have [R](https://www.r-project.or
 1. See Chapter 3 of [R for Data Science](https://r4ds.had.co.nz/) book
 
 2. [R Bootcamp](https://r-bootcamp.netlify.com/) is a “gentle and gradual introduction to manipulating and visualizing data in R using the tidyverse suite of packages”. Read more about it [here](https://education.rstudio.com/blog/2020/03/r-bootcamp/).
+
+3. Check out this [short tutorial by Data Carpentry](https://datacarpentry.org/R-ecology-lesson/04-visualization-ggplot2.html)

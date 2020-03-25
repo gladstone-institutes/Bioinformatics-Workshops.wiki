@@ -23,7 +23,7 @@ No background in statistics or computing necessary. Bring your laptop with RStu
 
 ## Materials
 
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) to download the workshop materials.
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) to download the workshop materials.
 
 ## Pre-workshop Instructions
 
@@ -33,7 +33,7 @@ Before the workshop, please make sure to install [R](https://www.r-project.org/)
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Download the [materials](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) and unzip the contents. 
+1. Download the [materials](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) and unzip the contents. 
 
 2. Inside the downloaded folder is a slide deck that describes some of the essential terms and concepts. Please go through these and practice the commands on the slides in RStudio. Note that direct copying from slides to RStudio may result in errors because of formatting differences.
 

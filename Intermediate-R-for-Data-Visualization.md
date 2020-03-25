@@ -7,10 +7,14 @@ The high-level language of R is considered one of the most powerful languages fo
 
 ## Materials
 
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intermediate-r-data-visualization/Visualization_with_ggplot2.zip) to download the workshop materials.
+
 ## Pre-workshop Instructions
 
-## Online Learning
-You can access these materials remotely at any time and go through them at your own pace. 
-Here's how:
+Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `ggplot2` package in R.
 
-1. ...
+## Online Learning
+
+1. See Chapter 3 of [R for Data Science](https://r4ds.had.co.nz/) book
+
+2. [R Bootcamp](https://r-bootcamp.netlify.com/) is a “gentle and gradual introduction to manipulating and visualizing data in R using the tidyverse suite of packages”. Read more about it [here](https://education.rstudio.com/blog/2020/03/r-bootcamp/).

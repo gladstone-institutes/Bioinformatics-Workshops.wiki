@@ -2,7 +2,7 @@
 An introduction to Pathway Modeling for Biologists. We will begin with "why" and "how" to use pathways in research and publication figures. Before the hands-on section, we will provide an overview of pathway drawing, covering tools and curation steps, including PathVisio, WikiPathways, Curation Guidelines and the WikiPathways Curation Process. The hands-on portion will get you familiar with pathway drawing tools. You will then build your own pathways model based on a figure. You can use your own pathway of interest in this exercise.
 
 ### Learning Path
-![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Pathway Analysis series](Home#pathway-analysis-and-modeling). Prior experience with pathway analysis is expected. See prerequisites workshop:
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Pathway Analysis series](Home#pathway-analysis-and-modeling). Prior experience with pathway analysis is optional but recommended:
  * [Introduction to Pathway Analysis Online](../wiki/Introduction-to-Pathway-Analysis-Online)
  * [Introduction to Pathway Analysis Using R](../wiki/Introduction-to-Pathway-Analysis-Using-R)
 

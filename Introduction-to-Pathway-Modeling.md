@@ -3,7 +3,7 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 
 ### Learning Path
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Pathway Analysis series](Home#pathway-analysis-and-modeling). Prior experience with pathway analysis is optional but recommended:
- * [Introduction to Pathway Analysis Online](../wiki/Introduction-to-Pathway-Analysis-Online)
+ * [Introduction to Pathway Analysis and Visualization](../wiki/Introduction-to-Pathway-Analysis-and-Visualization)
  * [Introduction to Pathway Analysis Using R](../wiki/Introduction-to-Pathway-Analysis-Using-R)
 
 ## Materials

@@ -11,8 +11,14 @@ _**New workshop! Materials are being prepared...**_
 ***
 
 ## Materials
+* [Hands-on instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf)
+* Online Presentation
 
 ## Pre-workshop Instructions
+
+1. [Cytoscape](https://cytoscape.org/download.html)
+2. Launch Cytoscape and go to Apps->App Manager. Install STRING and WikiPathways Apps.
+3. Download the sample data
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

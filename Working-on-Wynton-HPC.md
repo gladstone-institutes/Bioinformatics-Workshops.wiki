@@ -14,9 +14,12 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 
 
 ## Materials
-***
-_**New workshop! Materials are being prepared...**_
-***
+
+* [Online Slides for introductory tour and Q&A](https://docs.google.com/presentation/d/12vTdCAqvJ1YddSaEzmL9lP0kTRF00tNxuQHvG5DtDbA/edit?usp=sharing)
+* [Gladstone docs](https://confluence.gladstone.org/confluence/display/RG/Getting+Started+on+Wynton) (VPN/Okta required)
+* [Official Wynton docs](https://wynton.ucsf.edu/hpc/get-started/access-cluster.html)
+
+
 
 ## Pre-workshop Instructions
  1. Make sure you have a [Wynton account and can log in](https://wynton.ucsf.edu/hpc/get-started/access-cluster.html)

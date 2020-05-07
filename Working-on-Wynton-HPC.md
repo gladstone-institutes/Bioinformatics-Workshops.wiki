@@ -16,7 +16,7 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 ## Materials
 
 * [Online Slides for introductory tour and Q&A](https://docs.google.com/presentation/d/12vTdCAqvJ1YddSaEzmL9lP0kTRF00tNxuQHvG5DtDbA/edit?usp=sharing)
-* [Gladstone docs](https://confluence.gladstone.org/confluence/display/RG/Getting+Started+on+Wynton) (VPN/Okta required)
+* [Gladstone docs](https://confluence.gladstone.org/confluence/display/RG/Getting+Started+on+Wynton)--VPN/Okta required ([PDF version](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/working-on-wynton-hpc/Gladstone_Wynton_Docs.pdf))
 * [Official Wynton docs](https://wynton.ucsf.edu/hpc/get-started/access-cluster.html)
 
 
@@ -25,8 +25,7 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
  1. Make sure you have a [Wynton account and can log in](https://wynton.ucsf.edu/hpc/get-started/access-cluster.html)
 
 ## Online Learning
-The bulk of the material is hosted on Gladstone's internal wiki. Gladstone researchers can navigate multiple pages of documentation, starting from https://confluence.gladstone.org/confluence/display/RG/Getting+Started+on+Wynton 
+The bulk of the material is hosted on Gladstone's internal wiki. Gladstone researchers can navigate multiple pages of documentation, starting from https://confluence.gladstone.org/confluence/display/RG/Getting+Started+on+Wynton ([PDF version](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/working-on-wynton-hpc/Gladstone_Wynton_Docs.pdf))
 
-We will eventually provide these pages as PDF documents more generally, but this is still a work in progress...
 
 You can also find Wynton's official documentation by starting at https://wynton.ucsf.edu/hpc/get-started/access-cluster.html

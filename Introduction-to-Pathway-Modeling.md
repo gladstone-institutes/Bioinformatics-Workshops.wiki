@@ -15,7 +15,7 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 ## Pre-workshop Instructions
 
 1. Install PathVisio 
-* Install the binary version of PathVisio: https://www.pathvisio.org/downloads/. This will download a zipped folder. Unzip it and move the folder, "pathvisio-3.3.0” to Applications. 
+* Install the binary version of PathVisio: https://pathvisio.github.io/downloads. This will download a zipped folder. Unzip it and move the folder, "pathvisio-3.3.0” to Applications. 
 * To launch PathVisio, start terminal/console and navigate to the  "pathvisio-3.3.0” under Applications. On Mac, type "sh pathvisio.sh”. On Windows, you can simply double-click the pathvisio.bat file instead. 
 * Install the WikiPathways plugin for PathVisio by going to “Plugins > Plugin manager” and selecting the “WikiPathways plugin”.
 * Download mapping databases: https://www.pathvisio.org/downloads/download-bridgedbs/. For this workshop, you will need two databases. 

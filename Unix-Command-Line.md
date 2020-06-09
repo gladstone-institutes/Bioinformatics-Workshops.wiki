@@ -16,7 +16,7 @@ The two workshops in this series are divided into novice and intermediate/advanc
 
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Computer Skills series](Home#computer-skills-for-data-science). No prior experience required. No prerequisites.
 
-![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; The second part will cover more of tar/gzip, cat/cut/head/tail, awk, perl and other more advanced commands [Computer Skills series](Home#computer-skills-for-data-science) 
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; The second part will cover more of tar/gzip, cat/cut/head/tail, awk, perl and other more advanced commands.
 
 
 ## Materials

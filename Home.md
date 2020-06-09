@@ -23,9 +23,9 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Hypothesis testing](../wiki/Hypothesis-Testing) 
 
 ## Computer Skills for Data Science
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to unix command line](../wiki/Introduction-to-Unix-Command-Line) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to unix command line - part I](../wiki/Introduction-to-Unix-Command-Line) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using git and GitHub](../wiki/Using-Git-and-GitHub)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Unix command line - part II](../wiki/Introduction-to-Unix-Command-Line)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Advanced Unix command line - part II](../wiki/Introduction-to-Unix-Command-Line)
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC](../wiki/Working-on-Wynton-HPC) 
 
 ## Data Analysis Using R

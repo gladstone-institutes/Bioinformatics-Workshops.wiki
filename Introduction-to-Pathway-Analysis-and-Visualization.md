@@ -11,7 +11,7 @@ _**New workshop! Materials are being prepared...**_
 ***
 
 ## Materials
-* [Hands-on instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf)
+* [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf), [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title).
 * Online Presentation
 
 ## Pre-workshop Instructions
@@ -25,8 +25,8 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
-2. Go through the online slides until the first hands-on session. 
-4. For hands-on session 1, refer to the Functional Enrichment section of the [Hands-on instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf)
-5. Continue with the slides until hands-on session 2. 
-6. For hands-on session 2, refer to the Visualization section of the [Hands-on instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf) 
+2. Go through day 1 online slides. 
+4. For hands-on session 1, refer to [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf)
+5. Continue with Day 2 slides. 
+6. For hands-on session 2, refer to [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title) 
 7. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly.

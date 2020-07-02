@@ -12,7 +12,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop instructions
 
-This workshop uses the [Galaxy platform](https://usegalaxy.org/) for hands-on data analysis. Please make an account on Galaxy as it is required for some of the steps.
+RNA-seq data can be analyzed on the [Galaxy platform](https://usegalaxy.org/), or on other systems as well as locally on your own computer. More details about other systems to be added soon. 
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

@@ -13,7 +13,7 @@ _**New workshop! Materials are being prepared...**_
 ## Materials
 * [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf), [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title).
 * Online Presentation
-* Example data: [Up-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.up.txt), [Down-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.dn.txt), [GSEA input](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.entrez.gsea.txt), [Full expression data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.csv).
+* Example data: [Up-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.up.txt), [Down-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.dn.txt), [GSEA input](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.entrez.gsea.txt), [Full expression data](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.csv).
 
 ## Pre-workshop Instructions
 

@@ -13,12 +13,13 @@ _**New workshop! Materials are being prepared...**_
 ## Materials
 * [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf), [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title).
 * Online Presentation
+* Example data: [Up-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.up.txt), [Down-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.dn.txt), [GSEA input](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.entrez.gsea.txt), [Full expression data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.csv).
 
 ## Pre-workshop Instructions
 
 1. Install [Cytoscape](https://cytoscape.org/download.html).
 2. Launch Cytoscape and go to **Apps->App Manager**. In the App Manager, use the search tool to search for WikiPathways. Select the WikiPathways app and click **Install**.
-3. Download the sample data.
+3. Download the example data (see above).
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

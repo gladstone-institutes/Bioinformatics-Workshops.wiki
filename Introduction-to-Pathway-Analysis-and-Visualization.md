@@ -11,7 +11,7 @@ _**New workshop! Materials are being prepared...**_
 ***
 
 ## Materials
-* [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf), [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title).
+* Hands-on session 1(under construction), [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title).
 * Online Presentation
 * Example data: [Up-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.up.txt), [Down-regulated genes](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.dn.txt), [GSEA input](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/lung.expr.entrez.gsea.txt), [Full expression data](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.csv).
 
@@ -27,7 +27,7 @@ Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
 2. Go through day 1 online slides. 
-4. For hands-on session 1, refer to [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/pathway-analysis-online/Hands-on.pdf)
+4. For hands-on session 1, refer to Hands-on session 1(under construction)
 5. Continue with Day 2 slides. 
 6. For hands-on session 2, refer to [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title) 
 7. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly.

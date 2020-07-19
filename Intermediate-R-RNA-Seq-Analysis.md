@@ -11,7 +11,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop Instructions
 
-Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `ggplot2`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `vioplot` packages in R.
+Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `vioplot` packages in R.
 
 ## Online Learning
 

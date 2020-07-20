@@ -9,8 +9,6 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 ## Materials
 * [Presentation in pdf format](./../tree/master/intro-pathway-modeling/PathwayModeling_bioinformatics-workshop.pdf)
 * [Presentation in powerpoint format](./../tree/master/intro-pathway-modeling/PathwayModeling_bioinformatics-workshop.pptx)
-* [Handout](./../tree/master/intro-pathway-modeling/PathwayModeling_Handout.pdf)
-* [Example Pathways](./../tree/master/intro-pathway-modeling/PathwayModeling_ExamplePathways.pdf)
 
 ## Pre-workshop Instructions
 

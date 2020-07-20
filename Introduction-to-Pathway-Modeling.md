@@ -13,14 +13,13 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 ## Pre-workshop Instructions
 
 1. Install PathVisio 
-* Install the binary version of PathVisio: https://pathvisio.github.io/downloads. This will download a zipped folder. Unzip it and move the folder, "pathvisio-3.3.0” to Applications. 
+* Install the binary version of [PathVisio](https://pathvisio.github.io/downloads). This will download a zipped folder. Unzip it and move the folder, "pathvisio-3.3.0” to Applications. 
 * To launch PathVisio, start terminal/console and navigate to the "pathvisio-3.3.0” folder under Applications. On Mac, type "sh pathvisio.sh” in the Terminal to launch PathVisio. On Windows, you can simply double-click the pathvisio.bat file instead. 
 * Install the WikiPathways plugin for PathVisio by going to “Plugins > Plugin manager” and selecting the “WikiPathways plugin”.
-* Download mapping databases: https://bridgedb.github.io/data/gene_database/. For this workshop, you will need two databases. 
-* Download the Metabolites database from the Metabolite database section and the Homo sapiens from the Gene product/protein database section.
+* Download [mapping databases](https://bridgedb.github.io/data/gene_database/). For this workshop, you will need two databases: the Metabolites database from the Metabolites section and the Homo sapiens from the Gene product/protein database section.
 
 2. Create an account at WikiPathways
-* Go to WikiPathways and create an account: https://www.wikipathways.org/index.php?title=Special:UserLogin&type=signup&returnto=WikiPathways
+* Go to WikiPathways and [create an account](https://www.wikipathways.org/index.php?title=Special:UserLogin&type=signup&returnto=WikiPathways)
 * Send an email to kristina DOT hanspers AT gladstone DOT ucsf DOT edu with your WikiPathways account name. This is so that we can update permissions for your account to enable you to upload pathways to WikiPathways.
 
 3. Optional: Find a pathway to use for the hands-on part of the workshop. This can be any pathway figure from the scientific literature, or a manually created pathway figure relevant to your research, in any graphical format. We will also review strategies for how to find pathway figures during the workshop.

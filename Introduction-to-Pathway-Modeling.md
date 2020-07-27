@@ -7,7 +7,7 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
  * [Introduction to Pathway Analysis Using R](../wiki/Introduction-to-Pathway-Analysis-Using-R)
 
 ## Materials
-* Presentation - under construction
+* [Presentation](https://docs.google.com/presentation/d/1GXDBSMlFJ_Erf7RULtmlB3QYrcWQJTmtMgc1GuRF6xU/edit?usp=sharing)
 * [Drawing Challenges](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-modeling/PathwayModeling_Handout.pdf)
 
 ## Pre-workshop Instructions
@@ -29,9 +29,8 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
-2. Download and open the Slide Presentation.
-3. Go through the slides up until hands-on session 1. 
-4. For hands-on session 1, complete Drawing Challenge 1 and 2 [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-modeling/PathwayModeling_Handout.pdf).
-5. Continue with the slides until hands-on session 2. 
-6. For hands-on session 2, use [PMC](https://www.ncbi.nlm.nih.gov/pmc/) or a similar resource to search for pathway figures that you can model in PathVisio. 
-7. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly.
+2. Go through the [Presentation](https://docs.google.com/presentation/d/1GXDBSMlFJ_Erf7RULtmlB3QYrcWQJTmtMgc1GuRF6xU/edit?usp=sharing) until hands-on session 1. 
+3. For hands-on session 1, complete Drawing Challenge 1 and 2 [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-modeling/PathwayModeling_Handout.pdf).
+4. Continue with the slides until hands-on session 2. 
+5. For hands-on session 2, use [PMC](https://www.ncbi.nlm.nih.gov/pmc/) or a similar resource to search for pathway figures that you can model in PathVisio. 
+6. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly.

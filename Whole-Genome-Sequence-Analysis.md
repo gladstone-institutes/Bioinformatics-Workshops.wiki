@@ -39,7 +39,7 @@ Open VirtualBox, click "File" -> "Import Appliance", select the file "WGS_worksh
 
 7. Start the virtual machine:
 
-
+![Virtual Box](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/virtual_box.png)
 
 Start it headless: right-click on the virtual machine  ("WGS_workshop_Wil" on the left of the menu as shown above) > Start > Headless Start, and then use your terminal (on Mac) or Putty (on Windows) to connect to the virtual machine via ssh.
 

@@ -9,6 +9,72 @@ This course will be both theoretical and hands-on. We will learn the main tools 
 
 ## Pre-workshop Instructions
 
+Hi All,
+
+
+In preparation for the WGS workshop on Thursday, we created a Virtual Machine (a mini-Linux machine that will work inside your own machine, regardless if it's Mac or Windows) with some sequence data, bioinformatics tools, and databases using VirtualBox. If you followed the instructions of my previous e-mail, you are good to go!
+
+
+So, you need to follow these steps (make sure you have at least 10GB of free space) for our workshop:
+
+
+1. Download VirtualBox (https://www.virtualbox.org/wiki/Downloads) for your operating system (Windows hosts or OS X hosts)
+
+
+2. Download the OVA file ("WGS_workshop_July2019.ova"), which is the image of a Linux machine (CentOS) with the tools and data we are going to use: (http://bit.ly/WGSworkshopOVA)
+
+
+3. Download IGV (https://software.broadinstitute.org/software/igv/download), this is for visualizing the alignment data
+
+
+4. [Windows users only] Download and install Putty:
+
+https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+
+
+5. Install VirtualBox following the instruction prompted. Please note: the Mac machine may ask you for security permission. You will be able to install VirtualBox only after you grant permission.
+
+
+6. Load the "WGS_workshop_2019.ova" file that contains everything you need for the course:
+
+Open VirtualBox, click "File" -> "Import Appliance", select the file "WGS_workshop_2019.ova" and click "Import".
+
+
+7. Start the virtual machine:
+
+
+
+Start it headless: right-click on the virtual machine  ("WGS_workshop_Wil" on the left of the menu as shown above) > Start > Headless Start, and then use your terminal (on Mac) or Putty (on Windows) to connect to the virtual machine via ssh.
+
+
+>> On Mac:
+
+Open your terminal (under Applications -> Utilities) and type
+
+
+ssh student@localhost -p 2222
+
+(the password is workshop)
+
+
+>> On Windows (figure below):
+
+Open Putty. The Host Name is localhost and the Port is 2222. Click Open.
+
+Login as: student (the password is workshop)
+
+
+
+
+If that works, try to run the following command:
+
+ls -l /root/data
+
+
+You should see a list of fastq files for 3 different patients.
+
+
+
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:

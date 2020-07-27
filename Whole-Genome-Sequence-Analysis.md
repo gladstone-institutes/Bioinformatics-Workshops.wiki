@@ -9,10 +9,7 @@ This course will be both theoretical and hands-on. We will learn the main tools 
 
 ## Pre-workshop Instructions
 
-Hi All,
-
-
-In preparation for the WGS workshop on Thursday, we created a Virtual Machine (a mini-Linux machine that will work inside your own machine, regardless if it's Mac or Windows) with some sequence data, bioinformatics tools, and databases using VirtualBox. If you followed the instructions of my previous e-mail, you are good to go!
+In preparation for the WGS workshop, we have created a Virtual Machine (a mini-Linux machine that will work inside your own machine, regardless if it's Mac or Windows) with some sequence data, bioinformatics tools, and databases using VirtualBox.
 
 
 So, you need to follow these steps (make sure you have at least 10GB of free space) for our workshop:

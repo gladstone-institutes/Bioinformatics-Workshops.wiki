@@ -1,8 +1,8 @@
 ### Description
-This course will be both theoretical and hands-on. We will learn the main tools used to do alignment, variant calling, annotation and visualization. We will start with raw FASTQ reads and get to annotated variants (VCF files).
+This course will be both theoretical and hands-on. We will learn the main tools used to do the alignment, variant calling, annotation, and visualization. We will start with raw FASTQ reads and get to annotated variants (VCF files).
 
 ### Learning Path
-![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Whole Genome and Exome Analysis series](Home#whole-genome-and-exome-analysis). Prior experience with command line is required. See introductory workshop:
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Whole Genome and Exome Analysis series](Home#whole-genome-and-exome-analysis). Prior experience with command-line programming is required. See introductory workshop:
  * [Introduction to Unix Command Line](../wiki/Introduction-to-Unix-Command-Line)
 
 ## Materials
@@ -49,23 +49,22 @@ Start it headless: right-click on the virtual machine  ("WGS_workshop_Wil" on th
 Open your terminal (under Applications -> Utilities) and type
 
 
-ssh student@localhost -p 2222
+**ssh student@localhost -p 2222**
 
-(the password is workshop)
+(the password is _**workshop**_)
+![Putty](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/putty.png)
 
 
 >> On Windows (figure below):
 
-Open Putty. The Host Name is localhost and the Port is 2222. Click Open.
+Open Putty. The Host Name is **localhost** and the Port is **2222**. Click **Open**.
 
-Login as: student (the password is workshop)
-
-
+Login as: **student** (the password is _**workshop**_)
 
 
 If that works, try to run the following command:
 
-ls -l /root/data
+`ls -l /root/data`
 
 
 You should see a list of fastq files for 3 different patients.
@@ -74,6 +73,6 @@ You should see a list of fastq files for 3 different patients.
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
-Here's how:
 
-1. ...
+[[Slides](https://www.dropbox.com/s/9nbd43dxfkvwe3z/2019-07-25_WGS_analysis_workshop.pdf?dl=0)] (previous workshop)
+[[Commands](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/script.sh)]

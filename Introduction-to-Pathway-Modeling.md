@@ -14,9 +14,13 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 
 1. Install PathVisio 
 * Install the binary version of [PathVisio](https://pathvisio.github.io/downloads). This will download a zipped folder. Unzip it and move the folder, "pathvisio-3.3.0” to Applications. 
-* To launch PathVisio, start terminal/console and navigate to the "pathvisio-3.3.0” folder under Applications. On Mac, type "sh pathvisio.sh” in the Terminal to launch PathVisio. On Windows, you can simply double-click the pathvisio.bat file instead. 
-* Install the WikiPathways plugin for PathVisio by going to “Plugins > Plugin manager” and selecting the “WikiPathways plugin”.
-* Download [mapping databases](https://bridgedb.github.io/data/gene_database/). For this workshop, you will need two databases: the Metabolites database from the Metabolites section and the Homo sapiens from the Gene product/protein database section.
+* On Mac: To launch PathVisio, start Terminal and navigate to the "pathvisio-3.3.0” folder under Applications. Type "sh pathvisio.sh” in the Terminal to launch PathVisio. 
+* On Windows: double-click the pathvisio.bat file in the "pathvisio-3.3.0" folder. 
+Note: If PathVisio doesn't launch, you may not have Java installed, or may have the wrong version. PathVisio requires Java 8, which is available for download [here](https://www.java.com/en/download/manual.jsp).
+* Install the WikiPathways plugin for PathVisio by going to “Plugins > Plugin manager” and selecting the “WikiPathways plugin”. If you are having problems installing the plugin, see [PathVisio FAQs](https://pathvisio.github.io/faq#plugin-installation).
+* Download [mapping databases](https://bridgedb.github.io/data/gene_database/). For this workshop, you will need two databases: the Metabolites database from the Metabolites section and the Homo sapiens from the Gene product/protein database section. In PathVisio, load the two databases under "Data>Select Gene Database" and "Data>Select Metabolite Database" respectively.
+
+For detailed installation instructions see the [PathVisio website](https://pathvisio.github.io/tutorials/installation_guide.html#binary-installation).
 
 2. Create an account at WikiPathways
 * Go to WikiPathways and [create an account](https://www.wikipathways.org/index.php?title=Special:UserLogin&type=signup&returnto=WikiPathways)

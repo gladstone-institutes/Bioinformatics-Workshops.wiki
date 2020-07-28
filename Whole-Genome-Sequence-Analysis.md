@@ -41,7 +41,11 @@ Open VirtualBox, click "File" -> "Import Appliance", select the file "WGS_worksh
 
 ![Virtual Box](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/virtual_box.png)
 
-Start it headless: right-click on the virtual machine  ("WGS_workshop_Wil" on the left of the menu as shown above) > Start > Headless Start, and then use your terminal (on Mac) or Putty (on Windows) to connect to the virtual machine via ssh.
+Start it headless:
+* Right-click on the virtual machine  ("WGS_workshop_Wil" on the left of the menu as shown above)
+* "Start"
+* "Headless Start"
+* Then use your terminal (on Mac) or Putty (on Windows) to connect to the virtual machine via ssh.
 
 
 * On Mac:
@@ -52,12 +56,14 @@ Open your terminal (under Applications -> Utilities) and type
 **ssh student@localhost -p 2222**
 
 (the password is _**workshop**_)
-![Putty](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/putty.png)
 
 
 * On Windows (figure below):
 
 Open Putty. The Host Name is **localhost** and the Port is **2222**. Click **Open**.
+
+![Putty](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/putty.png)
+
 
 Login as: **student** (the password is _**workshop**_)
 
@@ -74,5 +80,6 @@ You should see a list of fastq files for 3 different patients.
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 
-[[Slides](https://www.dropbox.com/s/9nbd43dxfkvwe3z/2019-07-25_WGS_analysis_workshop.pdf?dl=0)] (previous workshop)
-[[Commands](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/script.sh)]
+
+[[Commands](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/script.sh)] [[Slides](https://www.dropbox.com/s/9nbd43dxfkvwe3z/2019-07-25_WGS_analysis_workshop.pdf?dl=0)] (previous workshop)
+

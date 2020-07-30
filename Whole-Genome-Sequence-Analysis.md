@@ -12,7 +12,23 @@ This course will be both theoretical and hands-on. We will learn the main tools 
 In preparation for the WGS workshop, we have created a Virtual Machine (a mini-Linux machine that will work inside your own machine, regardless if it's Mac or Windows) with some sequence data, bioinformatics tools, and databases using VirtualBox.
 
 
-So, you need to follow these steps (make sure you have at least 10GB of free space) for our workshop:
+So, if you don't have access to a machine with these Bioinformatic tools installed, please follow the steps to download the virtual machine.
+
+If you want to set up your own local environment:
+Download and install the following tools:
+* bwa - http://bio-bwa.sourceforge.net/bwa.shtml
+* Picard - https://broadinstitute.github.io/picard/command-line-overview.html#Overview
+* Samtools - http://www.htslib.org/doc/samtools.html
+* GATK - https://gatk.broadinstitute.org/
+* snpEff - http://snpeff.sourceforge.net/SnpEff_manual.html
+* SnpSift - http://snpeff.sourceforge.net/SnpSift.html
+
+Download and prepare chromosome 19 (hg38)
+`wget https://hgdownload.cse.ucsc.edu/goldenpath/hg38/chromosomes/chr19.fa.gz`
+`bwa index chr19.fa.gz`
+
+
+If you prefer to download the virtual machine with all the data and tools set up, please follow these steps (make sure you have at least 10GB of free space):
 
 
 1. Download VirtualBox (https://www.virtualbox.org/wiki/Downloads) for your operating system (Windows hosts or OS X hosts)

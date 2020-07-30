@@ -24,8 +24,10 @@ Download and install the following tools:
 * SnpSift - http://snpeff.sourceforge.net/SnpSift.html
 
 Download and prepare chromosome 19 (hg38)
-`wget https://hgdownload.cse.ucsc.edu/goldenpath/hg38/chromosomes/chr19.fa.gz`
-`bwa index chr19.fa.gz`
+```
+wget https://hgdownload.cse.ucsc.edu/goldenpath/hg38/chromosomes/chr19.fa.gz
+bwa index chr19.fa.gz
+```
 
 
 If you prefer to download the virtual machine with all the data and tools set up, please follow these steps (make sure you have at least 10GB of free space):

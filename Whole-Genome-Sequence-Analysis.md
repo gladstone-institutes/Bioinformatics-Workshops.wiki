@@ -22,6 +22,7 @@ Download and install the following tools:
 * GATK - https://gatk.broadinstitute.org/
 * SnpEff - http://snpeff.sourceforge.net/SnpEff_manual.html
 * SnpSift - http://snpeff.sourceforge.net/SnpSift.html
+* IGV - https://software.broadinstitute.org/software/igv/download
 
 Download and prepare chromosome 19 (hg38)
 ```
@@ -93,6 +94,7 @@ If that works, try to run the following command:
 
 You should see a list of fastq files for 3 different patients.
 
+Now you only have to download IGV (https://software.broadinstitute.org/software/igv/download).
 
 
 ## Online Learning

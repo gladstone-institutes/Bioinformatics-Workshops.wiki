@@ -19,7 +19,7 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 * [Additional Wynton docs](https://wynton.ucsf.edu/hpc/get-started/access-cluster.html)
 
 ## Pre-workshop Instructions
- 1. Make sure you have a [Wynton account and can log in](https://wynton.ucsf.edu/hpc/get-started/access-cluster.html)
+ 1. Make sure you have a [Wynton account and can log in](https://github.com/ucsf-wynton/tutorials/wiki/Getting-Started#getting-a-wynton-hpc-account)
 
 ## Online Learning
 The bulk of the material is hosted on the UCSF-Wynton tutorials wiki. You can navigate multiple pages of documentation, starting from https://github.com/ucsf-wynton/tutorials/wiki

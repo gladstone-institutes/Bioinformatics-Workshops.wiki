@@ -5,7 +5,6 @@ An introduction to Pathway Analysis using R. We will begin with a tour of common
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Pathway Analysis series](Home#pathway-analysis-and-modeling). Prior experience with R is required. See introductory and intermediate R workshops:
  * [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
  * [Intermediate R for data visualization](../wiki/Intermediate-R-for-Data-Visualization) 
- * [Writing R functions](../wiki/Writing-R-Functions) 
 
 ## Materials
 

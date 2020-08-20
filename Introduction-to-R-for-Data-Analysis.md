@@ -1,5 +1,7 @@
 ### Description
-The scripting language of R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop will help you get started with analyzing your datasets and creating graphs for visualization. We'll do hands-on exercises to demystify data analysis using R. From our previous experience in teaching this workshop, we know that some of the folks register with an expectation to learn how to use ggplot2, seurat, dplyr, etc. but most registrants come absolutely uninitiated. This workshop is designed for those who have no background whatsoever in programming/R. We'll not cover ggplot2, seurat, dplyr, etc. but some of these will be covered in our intermediate-level workshops. 
+The scripting language R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop will help you get started using R to analyze your datasets and create graphs for visualization. You'll do hands-on exercises to demystify data analysis using R. 
+
+From our previous experience in teaching this workshop, we know that some of the folks register with an expectation to learn how to use ggplot2, seurat, dplyr, etc. but most registrants come absolutely uninitiated. This workshop is designed for those who have no background whatsoever in programming/R. We'll not cover ggplot2, seurat, dplyr, etc. but some of these will be covered in our intermediate-level workshops. 
 
 The topics that we'll cover are listed below.
 

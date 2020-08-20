@@ -1,7 +1,7 @@
 ### Description
 Gene expression is central to cell biology. Disease pathways often involve changes in the expression levels of at least some genes. To quantify the expression levels, RNA-seq has become one of the most popular experimental methods. This hands-on workshop will provide an introduction to a typical bulk RNA-seq protocol and focus on the data analysis steps for recovering actionable insights. 
 
-We will start with raw data in the typical format that is provided by sequencing centers. We will process it by trimming adapters, mapping trimmed reads to a reference genome, tallying gene-wise counts, and end with differential gene expression analysis. We will also look at various methods of quality control at each step, learn to interpret data formats such as FASTQ, BAM, and GFF, and discuss the relevant tools and technology. No prior RNA-seq experience is required. Bring your laptop and power adapter!
+You’ll learn how to take raw data in the typical format provided by sequencing centers, process it by trimming adapters, map trimmed reads to a reference genome, and tally gene-wise counts. You'll learn to analyze high-throughput data using a high-performance compute (HPC) cluster, learn about various methods of quality control at each step, and interpret data formats such as FASTQ, BAM, and GFF. No prior RNA-seq experience is required. Bring your laptop and power adapter!
 
 ### Learning Path
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). No prior experience required. No prerequisites.
@@ -12,7 +12,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop instructions
 
-RNA-seq data can be analyzed on the [Galaxy platform](https://usegalaxy.org/), or on other systems as well as locally on your own computer. More details about other systems to be added soon. 
+RNA-seq data can be analyzed on the [Galaxy platform](https://usegalaxy.org/), or on other systems as well as locally on your own computer. Before the workshop, create an account on UCSF Wynton HPC cluster by requesting access at [this link](https://wynton.ucsf.edu/hpc/about/join.html). If you are not affiliated with UCSF, make an account on Galaxy. 
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

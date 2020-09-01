@@ -28,6 +28,9 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using git and GitHub](../wiki/Using-Git-and-GitHub)
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC](../wiki/Working-on-Wynton-HPC) 
 
+## Machine Learning
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Machine Learning](../wiki/Machine-Learning)
+
 ## Data Analysis Using R
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for data visualization](../wiki/Intermediate-R-for-Data-Visualization) 

@@ -20,7 +20,7 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting.pptx).
-2. Work through the code in the R markdown [file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting_GladstoneBIonformaticsCore_September2019.Rmd). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer.
+2. Work through the code in the R markdown [file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting_GladstoneBIonformaticsCore_September2019.Rmd). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer. You will need to install the dplyr, onewaytests, pwr, ggplot2 packages to be able to run all the lines of the code.
 3. As and when you need to test different hypotheses in your research and need guidance, try and consult the [primer](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/MuckeLabStatisticsPrimer_2019.docx)
 3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) if you have any questions.
 

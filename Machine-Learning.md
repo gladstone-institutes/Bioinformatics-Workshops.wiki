@@ -1,11 +1,19 @@
 ### Description
-...
+Machine Learning is becoming increasingly important not only in data science, but also bioinformatics. It gives us the opportunity to find hidden patterns in our data and helps us draw predictive conclusions. The goal of this workshop is to learn the definition of Machine Learning, key concepts, categories and simple examples with hands-on practice. Any biologists who want to understand what Machine Learning is and explore how it can be applied to biology are welcome.
+
 
 The topics that we'll cover are listed below.
 
-* ...
+* Introduction 
+* Supervised and Unsupervised
+* Bias and Variance 
+* Cross Validation
+* Nearest Neighbors (+ practice)
+* K-means clustering (+ practice)
+* Decision Tree (+ practice)
+* Support Vector Machines 
 
-No background in statistics or computing necessary. Bring your laptop with RStudio and R installed.
+
 
 ### Learning Path
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; Prior experience with R is required. See introductory workshop:

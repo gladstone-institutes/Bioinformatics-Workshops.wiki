@@ -1,5 +1,5 @@
 ### Description
-Intro to Single-Cell RNA-seq data analysis 
+
 This workshop will focus on the analysis of single-cell RNA-seq data starting from the raw counts matrices. You'll learn about quality control of the raw data, normalization, feature selection, dimensionality reduction, clustering, finding marker genes, trajectory analysis, and network analysis of single-cell datasets. You'll analyze data using R, except for the network analysis using Cytoscape. 
 
 The discussions are organized in four sessions:

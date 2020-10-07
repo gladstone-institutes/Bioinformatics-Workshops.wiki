@@ -4,13 +4,13 @@ This workshop will focus on the analysis of single-cell RNA-seq data starting fr
 
 The discussions are organized in four sessions:
 
-Session 1: Load the data, quality control, normalization, feature selection, dimensionality reduction.
+*Session 1*: Load the data, quality control, normalization, feature selection, dimensionality reduction.
 
-Session 2: Dimensionality reduction (continued), clustering, finding marker genes.
+*Session 2*: Dimensionality reduction (continued), clustering, finding marker genes.
 
-Session 3: Advanced discussion on normalization, differential analysis, and batch-correction.
+*Session 3*: Advanced discussion on normalization, differential analysis, and batch-correction.
 
-Session 4: Network analysis of single-cell data, trajectory analysis, Q&A.
+*Session 4*: Network analysis of single-cell data, trajectory analysis, Q&A.
 
 Attendance in all four sessions is required.
 

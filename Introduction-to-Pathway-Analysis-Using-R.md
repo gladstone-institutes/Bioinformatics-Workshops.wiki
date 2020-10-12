@@ -8,7 +8,7 @@ An introduction to Pathway Analysis using R. We will begin with a tour of common
 
 ## Materials
 
- * [Online slides](https://docs.google.com/presentation/d/1IXB8PpR7EdkpoQFMjq_LztLRyOPPWLZnLBtIkgBNbok/edit#slide=id.g5f94c26974_0_95)
+ * [Online slides](https://docs.google.com/presentation/d/1IXB8PpR7EdkpoQFMjq_LztLRyOPPWLZnLBtIkgBNbok/edit#slide=id.g5f94c26974_0_95) ([downloadable PDF](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intermediate-pathway-scripting/slides.pdf))
  * [Pathway Analysis Vignette](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/Pathway-Analysis.html) ([downloable Rmd](https://raw.githubusercontent.com/wikipathways/rWikiPathways/master/vignettes/Pathway-Analysis.Rmd))
 
 ## Pre-workshop Instructions

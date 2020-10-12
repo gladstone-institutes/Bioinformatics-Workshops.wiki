@@ -21,7 +21,7 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps above.
-2. Access the [online slides](https://docs.google.com/presentation/d/1IXB8PpR7EdkpoQFMjq_LztLRyOPPWLZnLBtIkgBNbok/edit#slide=id.g5f94c26974_0_95) and download [sample data (csv files)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intermediate-pathway-scripting).
+2. Access the [online slides](https://docs.google.com/presentation/d/1IXB8PpR7EdkpoQFMjq_LztLRyOPPWLZnLBtIkgBNbok/edit#slide=id.g5f94c26974_0_95).
 3. Go through the slides at your own pace. 
-4. Hands-on exercise is recommended at the end of the presentation. [Here is the notebook](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/Pathway-Analysis.html).
+4. Hands-on exercise is recommended at the end of the presentation. [Here is the notebook](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/Pathway-Analysis.html)  ([and downloable Rmd](https://raw.githubusercontent.com/wikipathways/rWikiPathways/master/vignettes/Pathway-Analysis.Rmd)).
 5. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly. For Cytoscape-specific questions, you can access a larger community of help [here](https://www.biostars.org/t/cytoscape/).

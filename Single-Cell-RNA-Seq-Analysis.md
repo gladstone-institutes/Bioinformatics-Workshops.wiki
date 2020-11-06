@@ -26,7 +26,7 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 
 ***
 
-_**New workshop! Materials are being prepared...**_
+_**Materials for Sessions 3-4 will be added shortly...**_
 
 ***
 
@@ -68,6 +68,4 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. ...
-
-## Recommended Reading
 

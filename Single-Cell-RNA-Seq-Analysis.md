@@ -2,7 +2,7 @@
 
 This workshop will focus on the analysis of single-cell RNA-seq data starting from the raw counts matrices. You'll learn about quality control of the raw data, normalization, feature selection, dimensionality reduction, clustering, finding marker genes, trajectory analysis, and network analysis of single-cell datasets. You'll analyze data using R, except for the network analysis using Cytoscape. 
 
-The discussions are organized in four sessions:
+**The discussions are organized in four sessions:**
 
 * *Session 1*: Load the data, quality control, normalization, feature selection, dimensionality reduction.
 
@@ -12,9 +12,9 @@ The discussions are organized in four sessions:
 
 * *Session 4*: Network analysis of single-cell data, trajectory analysis, Q&A.
 
-Attendance in all four sessions is highly recommended. Each session builds upon prior sessions.
+_Note: Attendance in all four sessions is highly recommended. Each session builds upon prior sessions._
 
-Required experience
+**Required experience:**
 - Familiarity with R and RStudio (e.g., reading in files, working with lists and dataframes)
 - Some exposure to RNA-seq datasets
 

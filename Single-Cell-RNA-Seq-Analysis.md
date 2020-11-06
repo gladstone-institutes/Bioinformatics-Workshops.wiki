@@ -32,7 +32,36 @@ _**New workshop! Materials are being prepared...**_
 
 ## Materials
 
+#### Sessions 1-2: 
+1. There is a zip file at this link. 
+2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
+3. Select “Save File” and press OK. 
+4. Unzip the zip file.
+5. In the materials, there is a slide deck, which we will use for a large part of our discussion. We have kept the hands-on part simple by limiting it to standard functions in the Seurat package. For self-study of the Seurat package specifically, we recommend the package vignettes. 
+
+
 ## Pre-workshop Instructions
+
+#### Sessions 1-2:
+1. Install R and RStudio
+2. Install tidyverse in RStudio:
+
+```
+install.packages("tidyverse")
+library(tidyverse)
+```
+
+3. Install Seurat in RStudio:
+```
+install.packages('Seurat')
+library(Seurat)
+```
+Note: If you see a warning about installing from source, respond with ‘y’ for yes
+
+4. Open the “hands_on_component.Rmd” file in RStudio.
+5. Press the Knit button.
+
+If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

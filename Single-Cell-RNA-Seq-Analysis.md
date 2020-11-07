@@ -68,5 +68,6 @@ _**Instructions for Sessions 3-4 will be added shortly...**_
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. ...
+1. Download the materials for Sessions 1-2 as described above and study the slide deck for a review of current practices in scRNA-seq analysis (Nov, 2020). 
+2. More on materials for Sessions 1-2 to be added shortly.
 

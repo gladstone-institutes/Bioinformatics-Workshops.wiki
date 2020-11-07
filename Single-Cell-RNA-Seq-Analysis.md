@@ -23,13 +23,6 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
  * [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
  * [Intermediate RNA-Seq Analysis Using R](../wiki/Intermediate-R-RNA-Seq-Analysis) 
 
-
-***
-
-_**Materials for Sessions 3-4 will be added shortly...**_
-
-***
-
 ## Materials
 
 #### Sessions 1-2: 
@@ -39,6 +32,9 @@ _**Materials for Sessions 3-4 will be added shortly...**_
 4. Unzip the zip file.
 5. In the materials, there is a slide deck, which we will use for a large part of our discussion. We have kept the hands-on part simple by limiting it to standard functions in the Seurat package. For self-study of the Seurat package specifically, we recommend the package vignettes. 
 
+#### Sessions 3-4
+
+_**Materials for Sessions 3-4 will be added shortly...**_
 
 ## Pre-workshop Instructions
 

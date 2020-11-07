@@ -43,15 +43,15 @@ _**Materials for Sessions 3-4 will be added shortly...**_
 ## Pre-workshop Instructions
 
 #### Sessions 1-2:
-1. Install R and RStudio
-2. Install tidyverse in RStudio:
+1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
+2. Install [tidyverse](https://www.tidyverse.org/packages/) in RStudio:
 
 ```
 install.packages("tidyverse")
 library(tidyverse)
 ```
 
-3. Install Seurat in RStudio:
+3. Install [Seurat](https://satijalab.org/seurat/install.html#cran) in RStudio:
 ```
 install.packages('Seurat')
 library(Seurat)

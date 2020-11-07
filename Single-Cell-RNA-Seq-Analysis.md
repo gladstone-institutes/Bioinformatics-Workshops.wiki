@@ -59,6 +59,11 @@ Note: If you see a warning about installing from source, respond with ‘y’ fo
 
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
 
+
+#### Sessions 3-4
+
+_**Instructions for Sessions 3-4 will be added shortly...**_
+
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:

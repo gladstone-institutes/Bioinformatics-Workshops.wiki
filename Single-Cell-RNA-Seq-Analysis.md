@@ -30,7 +30,6 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. Select “Save File” and press OK. 
 4. Unzip the zip file.
-5. In the materials, there is a slide deck, which we will use for a large part of our discussion. We have kept the hands-on part simple by limiting it to standard functions in the Seurat package. For self-study of the Seurat package specifically, we recommend the package vignettes. 
 
 #### Sessions 3-4
 
@@ -68,6 +67,6 @@ _**Instructions for Sessions 3-4 will be added shortly...**_
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Download the materials for Sessions 1-2 as described above and study the slide deck for a review of current practices in scRNA-seq analysis (Nov, 2020). 
+1. Download the materials for Sessions 1-2 as described above. Study the slide deck for a review of current practices in scRNA-seq analysis (Nov, 2020). 
 2. More on materials for Sessions 1-2 to be added shortly.
 

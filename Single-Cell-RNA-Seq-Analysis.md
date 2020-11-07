@@ -33,7 +33,7 @@ _**Materials for Sessions 3-4 will be added shortly...**_
 ## Materials
 
 #### Sessions 1-2: 
-1. There is a zip file at this link. 
+1. There is a zip file at [this link](https://www.dropbox.com/s/0yb3svzeihjdjd2/Sessions_1-2.zip?dl=0). 
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. Select “Save File” and press OK. 
 4. Unzip the zip file.

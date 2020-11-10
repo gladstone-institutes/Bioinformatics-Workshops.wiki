@@ -59,9 +59,14 @@ Note: If you see a warning about installing from source, respond with ‘y’ fo
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
 
 
-#### Sessions 3-4
+#### Sessions 3
+_**Instructions for Session 3 will be added shortly...**_
 
-_**Instructions for Sessions 3-4 will be added shortly...**_
+#### Session 4
+1. Follow the [installation steps for Cytoscape and RCy3](https://cytoscape.org/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/). Skip the steps for R and RStudio if you already have those installed and up-to-date.
+2. Launch Cytoscape and then visit these two pages to install Cytoscape apps:
+* https://apps.cytoscape.org/apps/scnetviz
+* https://apps.cytoscape.org/apps/stringapp
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

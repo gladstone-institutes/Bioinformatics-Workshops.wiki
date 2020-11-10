@@ -31,9 +31,13 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 3. Select “Save File” and press OK. 
 4. Unzip the zip file.
 
-#### Sessions 3-4
+#### Session 3
 
-_**Materials for Sessions 3-4 will be added shortly...**_
+_**Materials for Session 3 will be added shortly...**_
+
+#### Session 4
+1. Here are the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/single-cell-analysis/Session_4/scNetViz-Pico2020.pptx) we will be going through.
+2. Here is the [Rmd file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/single-cell-analysis/Session_4/use_case_1.Rmd) we will be running. _Download from your browser using File > Save Page As..._
 
 ## Pre-workshop Instructions
 
@@ -59,7 +63,7 @@ Note: If you see a warning about installing from source, respond with ‘y’ fo
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
 
 
-#### Sessions 3
+#### Session 3
 _**Instructions for Session 3 will be added shortly...**_
 
 #### Session 4

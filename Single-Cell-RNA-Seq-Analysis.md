@@ -31,9 +31,9 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 3. Select “Save File” and press OK. 
 4. Unzip the zip file.
 
-#### Session 3
-1. The slides for this session can be found here.
-2. The Rmarkdown file along with the support data and R code can downloaded in this zip file.
+#### Session 3:
+1. The slides for this session can be found [here]().
+2. The Rmarkdown file along with the support data and R code can downloaded in this zip [file](https://www.dropbox.com/s/pidjkdd9bzu0al0/Session_3.zip?dl=0).
 3. Follow the instructions above to unzip this file.
 
 #### Session 4
@@ -78,7 +78,7 @@ BiocManager::install("SummarizedExperiment")
 
 ```
 install.packages('magrittr')
-install.packages('gdata')
+
 ```
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes

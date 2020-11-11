@@ -65,7 +65,7 @@ If your installations were successful, RStudio will run all the steps and compil
 
 
 #### Session 3
-I am assuming you have installed R, RStudio, Seurat and tidyverse per previous session. If not then please follow the instructions above.
+I am assuming you have installed R, RStudio, Seurat and tidyverse per previous session. If not then please follow the instructions above. Then install the packages indicated below. You should be able to knit the associated R markdown file now.
 1. Install [muscat](http://www.bioconductor.org/packages/release/bioc/html/muscat.html) and [SummarizedExperiment](http://www.bioconductor.org/packages/release/bioc/html/SummarizedExperiment.html) in RStudio:
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))

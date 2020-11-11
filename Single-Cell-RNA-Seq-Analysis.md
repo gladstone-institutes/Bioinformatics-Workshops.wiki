@@ -65,7 +65,24 @@ If your installations were successful, RStudio will run all the steps and compil
 
 
 #### Session 3
-_**Instructions for Session 3 will be added shortly...**_
+I am assuming you have installed R, RStudio, Seurat and tidyverse per previous session. If not then please follow the instructions above.
+1. Install [muscat](http://www.bioconductor.org/packages/release/bioc/html/muscat.html) and [SummarizedExperiment](http://www.bioconductor.org/packages/release/bioc/html/SummarizedExperiment.html) in RStudio:
+```
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("muscat")
+BiocManager::install("SummarizedExperiment")
+```
+2. Install the following R packages
+
+Note: If you see a warning about installing from source, respond with ‘y’ for yes
+
+2. Open the “hands_on_component.Rmd” file in RStudio.
+3. Press the Knit button.
+
+If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
+
 
 #### Session 4
 1. Follow the [installation steps for Cytoscape and RCy3](https://cytoscape.org/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/). Skip the steps for R and RStudio if you already have those installed and up-to-date.

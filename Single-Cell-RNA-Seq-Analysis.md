@@ -76,12 +76,17 @@ BiocManager::install("SummarizedExperiment")
 ```
 2. Install the following R packages
 
+```
+install.packages('magrittr')
+install.packages('gdata')
+```
+
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 
-2. Open the “hands_on_component.Rmd” file in RStudio.
+2. Open the “Session3.Rmd” file in RStudio.
 3. Press the Knit button.
 
-If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
+If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “Session3.html” in the workshop materials. It may take some time to run through all the steps.
 
 
 #### Session 4

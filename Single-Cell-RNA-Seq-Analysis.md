@@ -32,8 +32,9 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 4. Unzip the zip file.
 
 #### Session 3
-
-_**Materials for Session 3 will be added shortly...**_
+1. The slides for this session can be found here.
+2. The Rmarkdown file along with the support data and R code can downloaded in this zip file.
+3. Follow the instructions above to unzip this file.
 
 #### Session 4
 1. Here are the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/single-cell-analysis/Session_4/scNetViz-Pico2020.pptx) we will be going through.

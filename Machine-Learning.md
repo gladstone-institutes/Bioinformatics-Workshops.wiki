@@ -20,7 +20,7 @@ The topics that we'll cover are listed below.
  * [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
 
 ## Materials
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro_machine_learning/2020_winter_intro_machine_learning.zip) to download the materials.
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro_machine_learning/2020_winter_intro_machine_learning.zip) to download the materials.
 
 
 ## Pre-workshop Instructions
@@ -28,31 +28,24 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/bl
 Before the workshop, please make sure to install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) on your laptops. 
 Please install following R packages before joining the workshop:
 
-library(class)
-library(caret)
-library(cluster)
-library(factoextra)
-library(rpart)
-library(rpart.plot) 
-library(partykit)
+ library(class)
+ library(caret)
+ library(cluster)
+ library(factoextra)
+ library(rpart)
+ library(rpart.plot) 
+ library(partykit)
 
 Corresponding commands:
 
-install.packages("class")
-install.packages("caret")
-install.packages("cluster")
-install.packages("factoextra")
-install.packages("rpart")
-install.packages("rpart.plot")
-install.packages("partykit")
+ install.packages("class")
+ install.packages("caret")
+ install.packages("cluster")
+ install.packages("factoextra")
+ install.packages("rpart")
+ install.packages("rpart.plot")
+ install.packages("partykit")
 
 You might have to install this package as well:
-install.packages("e1071")
+ install.packages("e1071")
 
-## Online Learning
-You can access these materials remotely at any time and go through them at your own pace. 
-Here's how:
-
-1. ...
-
-## Additional recommended materials for online learning

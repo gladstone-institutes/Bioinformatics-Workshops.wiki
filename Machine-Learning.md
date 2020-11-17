@@ -29,21 +29,33 @@ Before the workshop, please make sure to install [R](https://www.r-project.org/)
 Please install following R packages before joining the workshop:
 
  library(class)
+
  library(caret)
+
  library(cluster)
+
  library(factoextra)
+
  library(rpart)
+
  library(rpart.plot) 
+
  library(partykit)
 
 Corresponding commands:
 
  install.packages("class")
+
  install.packages("caret")
+
  install.packages("cluster")
+
  install.packages("factoextra")
+
  install.packages("rpart")
+
  install.packages("rpart.plot")
+
  install.packages("partykit")
 
 You might have to install this package as well:

@@ -24,6 +24,6 @@ You will find the materials including a presentation, a write-up and a summary o
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2020.pdf).
-2. Read the [tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2020.pdf) and work through through the examples at the end.
+1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2021.pdf).
+2. Read the [tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2021.pdf) and work through through the examples at the end.
 3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) if you have any questions.

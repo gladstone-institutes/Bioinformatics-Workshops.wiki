@@ -14,17 +14,15 @@ Prerequisites: You should already be familiar with Cytoscape and the fundamental
  * [Introduction to Cytoscape and Network Biology for CS](../wiki/Introduction-to-Cytoscape-and-Network-Biology-for-Computer-Scientists)
 
 ## Materials
-* [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2020-ucsf.html#/)
+* [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2021-ucsf.html#/)
 
 ## Pre-workshop Instructions
 Please go through this pre-workshop checklist _**before**_ the class: 
 
-1. Install the pre-release version of Cytoscape 3.8, available for: 
-   * [Mac](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_macos.dmg)
-   * [Windows-64](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_windows_64bit.exe)
-   * [Windows-32](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_windows_32bit.exe)
-   * [Unix](https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.8.0/3.8.0-Release-Candidate-4/Cytoscape_3_8_0_unix.sh) 
-2. That’s it! You’re ready for the workshop.
+1. Install the latest version of Cytoscape 3.8.2: 
+   * Download from: https://cytoscape.org/download.html
+   * Launch installer and complete installation
+2. (Optional) If you are facing a network visualization challenge with your current data, bring it to the workshop!
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

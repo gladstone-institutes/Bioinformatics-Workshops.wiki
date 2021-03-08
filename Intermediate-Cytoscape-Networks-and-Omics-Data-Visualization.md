@@ -29,7 +29,7 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps above.
-2. Access the Online Slides. ([link](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2020-ucsf.html#/))
+2. Access the Online Slides. ([link](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2021-ucsf.html#/))
 3. Go through the slides at your own pace. Speaker notes are available for non-obvious slides. Press 's' to pop-up the speaker view. Navigate the slides by 'spacebar' or 'down arrow' to go through each module.
-4. Hands-on exercises are recommended at the end of the presentation ([here](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2020-ucsf.html#/13)).
+4. Example datasets are provided toward the end of the presentation ([here](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2021-ucsf.html#/13)).
 5. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly. For Cytoscape-specific questions, you can access a larger community of help [here](https://www.biostars.org/t/cytoscape/).

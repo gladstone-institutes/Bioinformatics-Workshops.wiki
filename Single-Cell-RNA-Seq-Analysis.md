@@ -10,7 +10,7 @@ This workshop will focus on the analysis of single-cell RNA-seq data starting fr
 
 * *Session 3*: Advanced discussion on normalization, differential analysis, and batch-correction.
 
-* *Session 4*: Network analysis of single-cell data, trajectory analysis, Q&A.
+* *Session 4*: Network analysis of single-cell data, Q&A.
 
 _Note: Attendance in all four sessions is highly recommended. Each session builds upon prior sessions._
 

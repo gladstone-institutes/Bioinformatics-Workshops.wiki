@@ -33,7 +33,7 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 
 #### Session 3
 1. The slides for this session can be found [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/single-cell-analysis/Session_3/Sessions_3.pptx).
-2. The Rmarkdown file along with the support data and R code can downloaded in this zip [file](https://www.dropbox.com/s/pidjkdd9bzu0al0/Session_3.zip?dl=0).
+2. The Rmarkdown file along with the support data and R code can downloaded in this zip [file](https://www.dropbox.com/sh/3g5ztx6xkxpe3br/AACR7EWQQmmJD5TWGVQoEGEwa?dl=0).
 3. Follow the instructions above to unzip this file.
 
 #### Session 4

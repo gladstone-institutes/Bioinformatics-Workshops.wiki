@@ -37,7 +37,7 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 3. Follow the instructions above to unzip this file.
 
 #### Session 4
-1. Here are the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/single-cell-analysis/Session_4/scNetViz-Pico2020.pptx) we will be going through.
+1. Here are the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/single-cell-analysis/Session_4/scNetViz-Pico2021.pptx) we will be going through.
 2. Here is the [Rmd file](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-1.nb.html) we will be running. _Download from your browser using Code > Download Rmd_
 
 ## Pre-workshop Instructions

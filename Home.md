@@ -16,6 +16,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 | ![RNA-Seq](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_share_100_0_09d0eb_none.png "RNA-Seq") | ![Network Biology](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_code-fork_100_0_09d0eb_none.png "Network Biology") | ![Pathway Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/font-awesome_4-7-0_dot-circle-o_100_0_09d0eb_none.png "Pathway Analysis") |     
 | RNA-Seq analysis | Network analysis and visualization | Pathway analysis and modeling |
 
+* _**Also check out the workshops offered by [UCSF's Data Science Initiative](https://courses.ucsf.edu/course/index.php?categoryid=499).**_
 ***
 
 ## Statistics for Biologists

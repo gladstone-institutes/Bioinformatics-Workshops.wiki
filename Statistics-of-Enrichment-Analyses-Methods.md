@@ -1,0 +1,2 @@
+# Description
+The use of gene set or pathway enrichment methods is ubiquitous among those attempting to assign functional or mechanistic significance to results from high-throughput assays like RNA-sequencing. This workshop will focus on the theory behind some of these methods and also on the interpretation of the associated results. 

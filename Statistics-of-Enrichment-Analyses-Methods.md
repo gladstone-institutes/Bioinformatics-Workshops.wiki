@@ -3,4 +3,4 @@ The use of gene set or pathway enrichment methods is ubiquitous among those atte
 
 ## Material being developed...
 
-This is an intermediate workshop in 
+This is an intermediate workshop in both the Biostats series and the Pathway Analysis series

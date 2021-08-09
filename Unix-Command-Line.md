@@ -24,7 +24,7 @@ This is an introductory workshop in the [Computer Skills series](Home#computer-s
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)
 * **Part 2 (Intermediate/Advanced)** 
 
-The second part will cover more of tar/gzip, cat/cut/head/tail, awk, Perl one-liners, and other more advanced commands. [[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2019-11-05-Unix_command-line_tools_-_Gladstone_part2.pdf)]
+The second part will cover more of tar/gzip, cat/cut/head/tail, awk, Perl one-liners, and other more advanced commands. [[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2021-08-05-Unix_command-line_tools_-_Gladstone_part2.pdf)]
 
 
 ## Materials

@@ -14,3 +14,4 @@ All the material can be downloaded here in one zipped folder. The material consi
 3. A [html file]() with the output produced after "knitting" the above R markdown file.
 4. A [RDS file]() that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
 5. A [RDS file]() that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.
+6. A [folder]() with the results from all association analyses (gene expression, gene set/pathway association using each of 6 different methods).

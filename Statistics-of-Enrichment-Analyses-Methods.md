@@ -7,7 +7,7 @@ This is an intermediate workshop in both the Biostats series and the Pathway Ana
 
 ## Material
 
-All the material can be downloaded here in one zipped folder. The material consists of
+All the material can be downloaded here in one zipped [folder](). The material consists of
 
 1. [Slides]() which the instructor will go over.
 2. A [R markdown file]() describing the implementation of the different methods starting from raw count data.
@@ -15,3 +15,7 @@ All the material can be downloaded here in one zipped folder. The material consi
 4. A [RDS file]() that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
 5. A [RDS file]() that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.
 6. A [folder]() with the results from all association analyses (gene expression, gene set/pathway association using each of 6 different methods).
+
+## Pre-workshop instructions
+
+Participants interested in running the code in the provided R markdown file will need to have [R]() on their computer and have/install the following R packages - [tidyverse](),[magrittr](), [rSEA]() and the following [Bioconductor]() packages - [clusterProfiler](), [DESeq2](), [EnhancedVolcano](), [SAFE](), [PADOG](), [GSEABenchmarkeR](). *Note:* Participants are not expected to run the code during the session though of course they are welcome to do so. A demonstration of the different methods will be provided.

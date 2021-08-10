@@ -7,7 +7,7 @@ This is an intermediate workshop in both the Biostats series and the Pathway Ana
 
 ## Material
 
-All the material can be downloaded here in one zipped [folder](https://www.dropbox.com/s/4t6lvhgwpwvqa98/Stats_Enrich_Analyses_Materials_August_2021.zip?dl=0). The material consists of
+All the material can be downloaded here in one [folder](https://www.dropbox.com/s/4t6lvhgwpwvqa98/Stats_Enrich_Analyses_Materials_August_2021.zip?dl=0). Note, the files in the folder will be up-to-date. The material consists of
 
 1. [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/Stats_Enrich_Analyses.pptx) which the instructor will go over.
 2. A [R markdown file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/Illustration_of_Enrichment_Analyses.Rmd) describing the implementation of the different methods starting from raw count data.

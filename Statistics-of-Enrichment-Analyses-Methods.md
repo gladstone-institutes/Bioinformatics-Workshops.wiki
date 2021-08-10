@@ -9,13 +9,13 @@ This is an intermediate workshop in both the Biostats series and the Pathway Ana
 
 All the material can be downloaded here in one [folder](https://www.dropbox.com/s/4t6lvhgwpwvqa98/Stats_Enrich_Analyses_Materials_August_2021.zip?dl=0). Note, the files in the folder will be up-to-date. The material consists of
 
-1. [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/Stats_Enrich_Analyses.pptx) which the instructor will go over.
-2. A [R markdown file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/Illustration_of_Enrichment_Analyses.Rmd) describing the implementation of the different methods starting from raw count data.
-3. A [html file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/Illustration_of_Enrichment_Analyses.html) with the output produced after "knitting" the above R markdown file.
-4. A [RDS file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/bladder_cancer_tcga_summarized_experiment.rds) that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
-5. A [RDS file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/bladder_cancer_tcga_summarized_experiment_w_de_results.rds) that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.
-6. A [RData file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/statistics-enrichment-analysis/databases.RData) with information on three gene set databases - [Gene Ontology](http://geneontology.org), [WikiPathways](https://www.wikipathways.org/index.php/WikiPathways) and [PFOCR](https://gladstone-bioinformatics.shinyapps.io/shiny-25years/).
-7. A [folder](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/statistics-enrichment-analysis/association_results) with the results from all association analyses (gene expression, gene set/pathway association using each of 6 different methods).
+1. [Slides]() which the instructor will go over.
+2. A [R markdown file]() describing the implementation of the different methods starting from raw count data.
+3. A [html file]() with the output produced after "knitting" the above R markdown file.
+4. A [RDS file]() that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
+5. A [RDS file]() that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.
+6. A [RData file]() with information on three gene set databases - [Gene Ontology](http://geneontology.org), [WikiPathways](https://www.wikipathways.org/index.php/WikiPathways) and [PFOCR](https://gladstone-bioinformatics.shinyapps.io/shiny-25years/).
+7. A [folder]() with the results from all association analyses (gene expression, gene set/pathway association using each of 6 different methods).
 
 ## Pre-workshop instructions
 

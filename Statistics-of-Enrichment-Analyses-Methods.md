@@ -6,3 +6,11 @@ The use of gene set or pathway enrichment methods is ubiquitous among those atte
 This is an intermediate workshop in both the Biostats series and the Pathway Analysis series. The demos session will be conducted in R. The participants will be expected to have a basic understanding of statistics and experimental design, awareness of high-dimensional assays like RNA-seq, Mass Spectrometry etc., and also some familiarity with R code. 
 
 ## Material
+
+All the material can be downloaded here in one zipped folder. The material consists of
+
+1. [Slides]() which the instructor will go over.
+2. A [R markdown file]() describing the implementation of the different methods starting from raw count data.
+3. A [html file]() with the output produced after "knitting" the above R markdown file.
+4. A [RDS file]() that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
+5. A [RDS file]() that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.

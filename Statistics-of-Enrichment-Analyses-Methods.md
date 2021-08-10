@@ -18,4 +18,4 @@ All the material can be downloaded here in one zipped [folder](). The material c
 
 ## Pre-workshop instructions
 
-Participants interested in running the code in the provided R markdown file will need to have [R]() on their computer and have/install the following R packages - [tidyverse](), [magrittr](), [rSEA]() and the following [Bioconductor]() packages - [clusterProfiler](),  [DESeq2](), [EnhancedVolcano](), [SAFE](), [PADOG](), [GSEABenchmarkeR](). *Note:* Participants are not expected to run the code during the session though of course they are welcome to do so. A demonstration of the different methods will be provided.
+Participants interested in running the code in the provided R markdown file will need to have [R]() on their computer and have/install the following R packages - [tidyverse](), [magrittr](), [rSEA]() and the following [Bioconductor]() packages - [clusterProfiler](),  [DESeq2](), [EnhancedVolcano](),  [SAFE](),  [PADOG](),  [GSEABenchmarkeR](). *Note:* Participants are not expected to run the code during the session though of course they are welcome to do so. 

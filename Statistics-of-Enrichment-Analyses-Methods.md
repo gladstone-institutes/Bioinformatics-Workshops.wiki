@@ -10,7 +10,7 @@ The use of gene set or pathway enrichment methods is ubiquitous among those atte
 All the material can be downloaded here in one [folder](https://www.dropbox.com/s/4t6lvhgwpwvqa98/Stats_Enrich_Analyses_Materials_August_2021.zip?dl=0). Note, the files in the folder will be up-to-date. The material consists of
 
 1. [Slides](https://www.dropbox.com/s/zpnp0ebmd2ras75/Stats_Enrich_Analyses.pptx?dl=0) which the instructor will go over.
-2. A [R markdown file]() describing the implementation of the different methods starting from raw count data.
+2. A [R markdown file](https://www.dropbox.com/s/3lq5eb2tj2m3nup/Illustration_of_Enrichment_Analyses.Rmd?dl=0) describing the implementation of the different methods starting from raw count data.
 3. A [html file]() with the output produced after "knitting" the above R markdown file.
 4. A [RDS file]() that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
 5. A [RDS file]() that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.

@@ -3,7 +3,7 @@ The use of gene set or pathway enrichment methods is ubiquitous among those atte
 
 ## Learning Path
 
-This is an intermediate workshop in both the Biostats series and the Pathway Analysis series. The demos session will be conducted in R. The participants will be expected to have a basic understanding of statistics and experimental design, awareness of high-dimensional assays like RNA-seq, Mass Spectrometry etc., and also some familiarity with R code. 
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in both the Biostats series and the Pathway Analysis series. The demos session will be conducted in R. The participants will be expected to have a basic understanding of statistics and experimental design, awareness of high-dimensional assays like RNA-seq, Mass Spectrometry etc., and also some familiarity with R code. 
 
 ## Material
 

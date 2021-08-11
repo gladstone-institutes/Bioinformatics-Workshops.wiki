@@ -11,11 +11,11 @@ All the material can be downloaded here in one [folder](https://www.dropbox.com/
 
 1. [Slides](https://www.dropbox.com/s/zpnp0ebmd2ras75/Stats_Enrich_Analyses.pptx?dl=0) which the instructor will go over.
 2. A [R markdown file](https://www.dropbox.com/s/3lq5eb2tj2m3nup/Illustration_of_Enrichment_Analyses.Rmd?dl=0) describing the implementation of the different methods starting from raw count data.
-3. A [html file]() with the output produced after "knitting" the above R markdown file.
-4. A [RDS file]() that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
-5. A [RDS file]() that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.
-6. A [RData file]() with information on three gene set databases - [Gene Ontology](http://geneontology.org), [WikiPathways](https://www.wikipathways.org/index.php/WikiPathways) and [PFOCR](https://gladstone-bioinformatics.shinyapps.io/shiny-25years/).
-7. A [folder]() with the results from all association analyses (gene expression, gene set/pathway association using each of 6 different methods).
+3. A [html file](https://www.dropbox.com/s/ol0h5m1cmx0jh32/Illustration_of_Enrichment_Analyses.html?dl=0) with the output produced after "knitting" the above R markdown file.
+4. A [RDS file](https://www.dropbox.com/s/qg65l8pb2c2v67w/bladder_cancer_tcga_summarized_experiment.rds?dl=0) that stores the SummarizedExperiment object with raw read count data from an RNA-seq experiment
+5. A [RDS file](https://www.dropbox.com/s/i1agxwjdf2wf7kk/bladder_cancer_tcga_summarized_experiment_w_de_results.rds?dl=0) that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.
+6. A [RData file](https://www.dropbox.com/s/1mytgt4esnl7qm7/databases.RData?dl=0) with information on three gene set databases - [Gene Ontology](http://geneontology.org), [WikiPathways](https://www.wikipathways.org/index.php/WikiPathways) and [PFOCR](https://gladstone-bioinformatics.shinyapps.io/shiny-25years/).
+7. A [folder](https://www.dropbox.com/sh/ng9w29ipja4x28j/AAAif5zws90ZaSqvvjsq7wGYa?dl=0) with the results from all association analyses (gene expression, gene set/pathway association using each of 6 different methods).
 
 ## Pre-workshop instructions
 

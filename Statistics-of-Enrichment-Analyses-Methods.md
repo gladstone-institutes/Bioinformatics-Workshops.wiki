@@ -7,7 +7,7 @@ The use of gene set or pathway enrichment methods is ubiquitous among those atte
 
 ## Material
 
-All the material can be downloaded here in one [folder](https://www.dropbox.com/s/4t6lvhgwpwvqa98/Stats_Enrich_Analyses_Materials_August_2021.zip?dl=0). Note, the files in the folder will be up-to-date. The material consists of
+All the material can be downloaded here in one [folder](https://www.dropbox.com/sh/z76jqluqkit2o2u/AAAQUFChyJcijQXX9v1uxcbNa?dl=0). Note, the files in the folder will be up-to-date. The material consists of
 
 1. [Slides](https://www.dropbox.com/s/zpnp0ebmd2ras75/Stats_Enrich_Analyses.pptx?dl=0) which the instructor will go over.
 2. A [R markdown file](https://www.dropbox.com/s/3lq5eb2tj2m3nup/Illustration_of_Enrichment_Analyses.Rmd?dl=0) describing the implementation of the different methods starting from raw count data.

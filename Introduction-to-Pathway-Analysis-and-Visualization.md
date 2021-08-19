@@ -8,7 +8,7 @@ This workshop introduces biologists to functional enrichment analysis and effect
 
 ## Materials
 * [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_Day1.pdf), [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title).
-* [Online Presentation](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit?usp=sharing)
+* Online Presentation (in preparation)
 * Example data (Follow links, then right-click on content and select **Save As**.): [Up-regulated genes](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.up.txt), [Down-regulated genes](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.dn.txt), [GSEA input](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.entrez.gsea.txt), [Full expression data](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.csv).
 
 ## Pre-workshop Instructions
@@ -22,8 +22,8 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
-2. Go through [Enrichment Analysis slides](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit?usp=sharing). 
+2. Go through Enrichment Analysis slides (in preparation). 
 4. For hands-on session 1, refer to [Hands-on session 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_Day1.pdf)
-5. Continue with [Pathway Visualization slides](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit#slide=id.p17). 
+5. Continue with Pathway Visualization slides (in preparation). 
 6. For hands-on session 2, refer to [Hands-on session 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title) . For additional exercises, see [Hands-on session 2: extras](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_Day2_2.pdf)
 7. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly.

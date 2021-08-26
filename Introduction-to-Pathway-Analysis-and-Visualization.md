@@ -7,21 +7,21 @@ This workshop introduces biologists to functional enrichment analysis and effect
 ***
 
 ## Materials
-* [Exercise 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_PathwayAnalysis.pdf), [Exercise 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title).
-* Online Presentation (in preparation)
-* Example data (Follow links, then right-click on content and select **Save As**.): [Up-regulated genes](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.up.txt), [Down-regulated genes](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.dn.txt), [GSEA input](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.entrez.gsea.txt), [Full expression data](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.csv).
+* [Exercise 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_PathwayAnalysis.pdf), [Exercise 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title), Extras (in preparation).
+* [Online Presentation](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit#slide=id.p1)
+* [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/ExampleData.zip) (Follow link, click "Download" or "View raw" to download folder).
 
 ## Pre-workshop Instructions
 
 1. Install [Cytoscape](https://cytoscape.org/download.html).
 2. Launch Cytoscape and go to **Apps->App Manager**. In the App Manager, use the search tool to search for WikiPathways. Select the WikiPathways app and click **Install**.
-3. Download the example data files (Follow links, then right-click on content and select **Save As**.): [Up-regulated genes](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.up.txt), [Down-regulated genes](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.dn.txt), [GSEA input](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.entrez.gsea.txt), [Full expression data](https://raw.githubusercontent.com/gladstone-institutes/Bioinformatics-Workshops/master/intro-pathway-analysis-visualization/lung.expr.csv).
+3. Download the [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/ExampleData.zip) (Follow link, click "Download" or "View raw" to download folder).
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
-2. Go through the slides at your own pace (slideshow in preparation). 
-4. Do the hands-on sessions after the presentation by following instructions for each exercise: [Exercise 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_PathwayAnalysis.pdf), [Exercise 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title), [Extras](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_PathwayVisualizationExtra.pdf).
+2. Go through the [slides](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit#slide=id.p1) at your own pace. 
+4. Do the hands-on sessions after the presentation by following instructions for each exercise: [Exercise 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis-visualization/Hands-on_PathwayAnalysis.pdf), [Exercise 2](https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title), Extras (in preparation).
 7. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly.

@@ -19,7 +19,7 @@ Prerequisites: You should already be familiar with Cytoscape and the fundamental
 ## Pre-workshop Instructions
 Please go through this pre-workshop checklist _**before**_ the class: 
 
-1. Install the latest version of Cytoscape 3.8.2: 
+1. Install the latest version of Cytoscape: 
    * Download from: https://cytoscape.org/download.html
    * Launch installer and complete installation
 2. (Optional) If you are facing a network visualization challenge with your current data, bring it to the workshop!

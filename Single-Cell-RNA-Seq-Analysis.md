@@ -19,9 +19,7 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 - Some exposure to RNA-seq datasets
 
 ### Learning Path
-![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp; This is an advanced workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). Prior experience with RNA-Seq analysis is required. See introductory and intermediate workshops:
- * [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
- * [Intermediate RNA-Seq Analysis Using R](../wiki/Intermediate-R-RNA-Seq-Analysis) 
+![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp; This is an advanced workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). Prior experience with RNA-Seq analysis is required. See introductory and intermediate workshops in the [RNA-Seq Analysis series](Home#rna-seq-analysis).
 
 ## Materials
 

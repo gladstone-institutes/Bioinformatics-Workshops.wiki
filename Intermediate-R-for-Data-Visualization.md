@@ -11,13 +11,26 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop Instructions
 
-Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `tidyverse`, `reshape2`, `cowplot` and `ggplot2` packages in R.
-
-```{r, include = FALSE}
+1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) on your laptops.
+2. Install [tidyverse](https://www.tidyverse.org/packages/) package in RStudio:
+```
 install.packages("tidyverse")
+library(tidyverse)
+```
+3. Install the [reshape2] (https://github.com/hadley/reshape/tree/v1.4.4) package in RStudio:
+```
 install.packages("reshape2")
+library(reshape2)
+```
+4. Install the [cowplot] (https://wilkelab.org/cowplot/) package in RStudio:
+```
 install.packages("cowplot")
-install.packages("ggplot2")
+library(cowplot)
+```
+5. Install the [gplots] (https://github.com/talgalili/gplots) package in RStudio:
+```
+install.packages("gplots")
+library(gplots)
 ```
 
 ## Online Learning

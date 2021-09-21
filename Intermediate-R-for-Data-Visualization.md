@@ -17,7 +17,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 install.packages("tidyverse")
 library(tidyverse)
 ```
-3. Install the [reshape2] (https://github.com/hadley/reshape/tree/v1.4.4) package in RStudio:
+3. Install [reshape2](https://github.com/hadley/reshape/tree/v1.4.4/) package in RStudio:
 ```
 install.packages("reshape2")
 library(reshape2)

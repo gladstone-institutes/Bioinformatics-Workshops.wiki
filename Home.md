@@ -39,7 +39,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 
 ## RNA-Seq Analysis
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate RNA-Seq Analysis Using R](../wiki/Intermediate-R-RNA-Seq-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate RNA-Seq Analysis Using R](../wiki/Intermediate-RNA-Seq-Analysis-Using-R) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell RNA-Seq analysis](../wiki/Single-Cell-RNA-Seq-Analysis) 
 
 ## Whole Genome and Exome Analysis

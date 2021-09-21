@@ -1,5 +1,5 @@
 ### Description
-The high-level language of R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop is designed for folks who have some experience in using R and are looking to take their R skills to the next level. We shall learn how to generate high-quality and publication-ready data visualizations using ggplot2. A beginner-level knowledge of R is required. Bring your laptop with R and RStudio installed.
+The high-level language of R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop is designed for folks who have some experience in using R and are looking to take their R skills to the next level. We shall learn how to generate high-quality and publication-ready data visualizations using using R packages (such as ggplot2). A beginner-level knowledge of R is required. Bring your laptop with R and RStudio installed.
 
 ### Learning Path
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [R Scripting series](Home#data-analysis-using-r). Prior experience with R is required. See introductory workshop:
@@ -11,7 +11,14 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop Instructions
 
-Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `tidyverse`, `reshape2`, `cowplot` and `gplots` packages in R.
+Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `tidyverse`, `reshape2`, `cowplot` and `ggplot2` packages in R.
+
+```{r, include = FALSE}
+install.packages("tidyverse")
+install.packages("reshape2")
+install.packages("cowplot")
+install.packages("ggplot2")
+```
 
 ## Online Learning
 

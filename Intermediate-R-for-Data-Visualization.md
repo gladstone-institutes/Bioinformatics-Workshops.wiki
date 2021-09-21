@@ -22,12 +22,12 @@ library(tidyverse)
 install.packages("reshape2")
 library(reshape2)
 ```
-4. Install the [cowplot] (https://wilkelab.org/cowplot/) package in RStudio:
+4. Install [cowplot](https://wilkelab.org/cowplot/) package in RStudio:
 ```
 install.packages("cowplot")
 library(cowplot)
 ```
-5. Install the [gplots] (https://github.com/talgalili/gplots) package in RStudio:
+5. Install [gplots](https://github.com/talgalili/gplots/) package in RStudio:
 ```
 install.packages("gplots")
 library(gplots)

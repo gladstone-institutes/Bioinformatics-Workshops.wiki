@@ -24,14 +24,14 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 ## Materials
 
 #### Sessions 1-2: 
-1. The slides for this session can be found [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/single-cell-analysis/Sessions_1-2).
+1. The slides for this session can be found [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/single-cell-analysis/Sessions_1-2/Sessions_1-2.pptx).
 1. There is a zip file with code and data at [this link](https://www.dropbox.com/sh/175caaess2l307v/AADBb3chB1tFedBuz3qE4i_3a?dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. Select “Save File” and press OK. 
 4. Unzip the zip file.
 
 #### Session 3
-1. The slides for this session can be found [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/single-cell-analysis/Session_3/Sessions_3.pptx).
+1. The slides for this session can be found [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/single-cell-analysis/Session_3/Sessions_3.pptx).
 2. The Rmarkdown file along with the support data and R code can downloaded in this zip [file](https://www.dropbox.com/sh/3g5ztx6xkxpe3br/AACR7EWQQmmJD5TWGVQoEGEwa?dl=0).
 3. Follow the instructions above to unzip this file.
 

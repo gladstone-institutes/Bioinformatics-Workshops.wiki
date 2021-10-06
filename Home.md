@@ -29,6 +29,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Advanced Unix command line - part II](../wiki/Unix-Command-Line)
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using git and GitHub](../wiki/Using-Git-and-GitHub)
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC](../wiki/Working-on-Wynton-HPC) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Working with Biomedical Graph Databases](../wiki/Graph-Databases)
 
 ## Machine Learning
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Machine Learning](../wiki/Machine-Learning)

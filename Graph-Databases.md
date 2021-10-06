@@ -3,9 +3,9 @@ Scientific databases are a critical resource for modern biomedical researchers a
 
 The topics that we'll cover are listed below.
 
-* What a graph database is
+* What makes a graph database 
 * Why it is effective for biomedical knowledge
-* When to use graph databases
+* When to use a graph database
 * How to use SPOKE-UCSF and Wikidata
   * Contents and connections
   * Demonstration of queries and interpretation

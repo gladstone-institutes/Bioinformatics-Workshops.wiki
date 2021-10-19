@@ -18,9 +18,9 @@ The topics that we'll cover are listed below.
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; No prior experience required. 
 
 ## Materials
-Coming soon...
+ * [Slides](https://docs.google.com/presentation/d/1zhGzVK11qEp9oizjsNVjPI2uJ49c_f-RQbkij82ZARM/edit?usp=sharing)
 
 
 ## Pre-workshop Instructions
-Coming soon...
+None
 

@@ -35,7 +35,7 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 3. Follow the instructions above to unzip this file.
 
 #### Session 4
-1. Here are the [slides](https://docs.google.com/presentation/d/1ll7wNyUAyfA52gj5A5w3TTA3lCw4ufcllTWCzIJLKPk/edit?usp=sharing) we will be going through.
+1. The slides for this session can be found [here](https://docs.google.com/presentation/d/1ll7wNyUAyfA52gj5A5w3TTA3lCw4ufcllTWCzIJLKPk/edit?usp=sharing).
 2. Here are R notebooks you can check out _(Download from the browser: Code > Download Rmd)_:
  * [Use case #1: scNetViz with public atlas data](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-1.nb.html)
  * [Use case #2: scNetViz with your own data](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-2.nb.html)

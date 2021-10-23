@@ -36,7 +36,9 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 
 #### Session 4
 1. Here are the [slides](https://docs.google.com/presentation/d/1ll7wNyUAyfA52gj5A5w3TTA3lCw4ufcllTWCzIJLKPk/edit?usp=sharing) we will be going through.
-2. Here is the [Rmd file](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-1.nb.html) we will be running. _Download from your browser using Code > Download Rmd_
+2. Here are R notebooks you can check out _(Download from the browser: Code > Download Rmd)_:
+ * [Use case #1: scNetViz with public atlas data](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-1.nb.html)
+ * [Use case #2: scNetViz with your own data](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-2.nb.html)
 
 ## Pre-workshop Instructions
 
@@ -89,9 +91,10 @@ If your installations were successful, RStudio will run all the steps and compil
 
 #### Session 4
 1. Follow the [installation steps for Cytoscape and RCy3](https://cytoscape.org/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/). Skip the steps for R and RStudio if you already have those installed and up-to-date.
-2. Launch Cytoscape and then visit these two pages to install Cytoscape apps:
+2. Launch Cytoscape and then visit these pages to install Cytoscape apps:
 * https://apps.cytoscape.org/apps/scnetviz
 * https://apps.cytoscape.org/apps/stringapp
+* https://apps.cytoscape.org/apps/largestsubnetwork
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

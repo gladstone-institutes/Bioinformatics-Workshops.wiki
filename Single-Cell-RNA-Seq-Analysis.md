@@ -38,9 +38,9 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 2. Here are notebooks you can download as well:
  * **R notebooks** _(Click button in upper-right: Code > Download Rmd)_:
    * [Use case #1: scNetViz with public atlas data in R](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-1.nb.html)
-   * [Use case #2: scNetViz with your own data in Python](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-2.nb.html)   
+   * [Use case #2: scNetViz with your own data in R](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-2.nb.html)   
  * **Python notebooks** _(Click "Open in Colab" or click Raw to download)_
-   * [Use case #1: scNetViz with public atlas data in R](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_1.ipynb)
+   * [Use case #1: scNetViz with public atlas data in Python](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_1.ipynb)
    * [Use case #2: scNetViz with your own data in Python](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_2.ipynb) 
 
 ## Pre-workshop Instructions

@@ -30,7 +30,7 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 4. Unzip the zip file.
 
 #### Session 3
-1. The Rmarkdown file along with the support data and R code can downloaded in this zip [file](https://www.dropbox.com/sh/3g5ztx6xkxpe3br/AACR7EWQQmmJD5TWGVQoEGEwa?dl=0).
+1. The Rmarkdown file along with the support data and R code can downloaded in this zip [file](https://www.dropbox.com/s/gnetdoojcy1chjb/Session_3.zip?dl=0).
 2. Follow the instructions above to unzip this file.
 
 #### Session 4

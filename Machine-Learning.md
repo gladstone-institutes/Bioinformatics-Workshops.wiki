@@ -38,7 +38,11 @@ Please install following R packages before joining the workshop:
 
  library(rpart)
 
+ library(rpart.plot)
+
  library(partykit)
+
+ library(SamSPECTRAL)
 
 Corresponding commands:
 
@@ -52,7 +56,11 @@ Corresponding commands:
 
  install.packages("rpart")
 
+ install.packages("rpart.plot")
+
  install.packages("partykit")
+
+ BiocManager::install("SamSPECTRAL")
 
 You might have to install this package as well:
  install.packages("e1071")

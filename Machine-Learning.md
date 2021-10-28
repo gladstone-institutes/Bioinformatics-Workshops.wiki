@@ -11,9 +11,6 @@ The topics that we'll cover are listed below.
 * Nearest Neighbors (+ practice)
 * K-means clustering (+ practice)
 * Decision Tree (+ practice)
-* Support Vector Machines 
-* (Random Forest)
-* (Neural Network)
 
 
 
@@ -41,8 +38,6 @@ Please install following R packages before joining the workshop:
 
  library(rpart)
 
- library(rpart.plot) 
-
  library(partykit)
 
 Corresponding commands:
@@ -56,8 +51,6 @@ Corresponding commands:
  install.packages("factoextra")
 
  install.packages("rpart")
-
- install.packages("rpart.plot")
 
  install.packages("partykit")
 

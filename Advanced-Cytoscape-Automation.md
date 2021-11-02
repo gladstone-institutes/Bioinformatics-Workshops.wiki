@@ -30,7 +30,6 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the [pre-workshop instruction steps](https://cytoscape.org/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/)
-2. Access the [online slides](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2019-mu.html).
+2. Access the [online slides](https://github.com/cytoscape/cytoscape-tutorials/wiki#automation).
 3. Go through the slides at your own pace. Speaker notes are available for non-obvious slides. Press 's' to pop-up the speaker view. Navigate the slides by 'spacebar' or 'down arrow' to go through each module.
-4. Three hands-on exercises are recommended at the end of the presentation, starting [here](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2019-mu.html#/11).
-5. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly. For Cytoscape-specific questions, you can access a larger community of help [here](https://www.biostars.org/t/cytoscape/).
+4. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly. For Cytoscape-specific questions, you can access a larger community of help [here](https://www.biostars.org/t/cytoscape/).

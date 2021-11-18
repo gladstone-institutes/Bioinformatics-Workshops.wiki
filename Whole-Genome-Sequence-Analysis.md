@@ -39,7 +39,7 @@ Now you are good to go!
 1. Download VirtualBox (https://www.virtualbox.org/wiki/Downloads) for your operating system (Windows hosts or OS X hosts)
 
 
-2. Download the OVA file ("WGS_workshop_July2019.ova"), which is the image of a Linux machine (CentOS) with the tools and data we are going to use: (http://bit.ly/WGSworkshopOVA)
+2. Download the OVA file ("WGS_workshop_VM.ova"), which is the image of a Linux machine (CentOS) with the tools and data we are going to use: (https://www.dropbox.com/s/yrlt4ggfgymvo4t/WGS_workshop_VM.ova?dl=0)
 
 
 3. Download IGV (https://software.broadinstitute.org/software/igv/download), this is for visualizing the alignment data
@@ -51,9 +51,9 @@ Now you are good to go!
 5. Install VirtualBox following the instruction prompted. Please note: the Mac machine may ask you for security permission. You will be able to install VirtualBox only after you grant permission.
 
 
-6. Load the "WGS_workshop_2019.ova" file that contains everything you need for the course:
+6. Load the "WGS_workshop_VM.ova" file that contains everything you need for the course:
 
-Open VirtualBox, click "File" -> "Import Appliance", select the file "WGS_workshop_2019.ova" and click "Import".
+Open VirtualBox, click "File" -> "Import Appliance", select the file "WGS_workshop_VM.ova" and click "Import".
 
 
 7. Start the virtual machine:
@@ -61,7 +61,7 @@ Open VirtualBox, click "File" -> "Import Appliance", select the file "WGS_worksh
 ![Virtual Box](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/whole-genome-analysis/virtual_box.png)
 
 Start it headless:
-* Right-click on the virtual machine  ("WGS_workshop_Wil" on the left of the menu as shown above)
+* Right-click on the virtual machine  ("WGS_workshop_VW" on the left of the menu as shown above)
 * "Start"
 * "Headless Start"
 * Then use your terminal (on Mac) or Putty (on Windows) to connect to the virtual machine via ssh.

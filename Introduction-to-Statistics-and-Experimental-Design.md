@@ -7,7 +7,7 @@ No background in statistics is required.
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Biostats series](Home#statistics-for-biologists) . No prior experience required. No prerequisites.
 
 ## Materials
-* [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2021.pdf): We will go over these slides during this workshop.
+* [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroStatsExpDesign_113021.pdf): We will go over these slides during this workshop.
 * [Tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2021.pdf): Longer text version of what I want to convey to you. This also has some examples that we will go over.
 * [Summary](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Summary_IntroToExpDesignStatistics.pdf): Shorter text version of the main messages of this workshop.
 
@@ -24,6 +24,6 @@ You will find the materials including a presentation, a write-up and a summary o
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2021.pdf).
+1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroStatsExpDesign_113021.pdf).
 2. Read the [tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2021.pdf) and work through through the examples at the end.
 3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) if you have any questions.

@@ -7,11 +7,11 @@ The learning objectives for this workshop include: 1) How to go from a matrix of
 
 ## Materials
 
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intermediate-r-rna-seq/Intermediate_RNA-seq.zip) to download the materials.
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2021Dec_intermediatRNAseq_practice.zip) to download the materials.
 
 ## Pre-workshop Instructions
 
-Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `vioplot` packages in R.
+Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
 
 ## Online Learning
 

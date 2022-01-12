@@ -9,7 +9,7 @@ This course is a complement to â€œIntroduction to Network Biology and Cytoscapeâ
 Prerequisites: You should already be familiar with Cytoscape and the fundamentals of network analysis (see prior course). Bring a laptop with the latest version of Cytoscape installed.
 
 ### Learning Path
-![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Network Analysis and Visualization series](Home#network-analysis-and-visualization). You should already be familiar with Cytoscape **_prior to attending this workshop_**. See introductory courses:
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Network Analysis and Visualization series](Home#network-analysis-and-visualization). You should already be familiar with Cytoscape **_prior to attending this workshop_**. See introductory course:
  * [Introduction to Cytoscape and Network Biology](../wiki/Introduction-to-Cytoscape-and-Network-Biology)
 
 ## Materials

@@ -18,14 +18,14 @@ The topics that we'll cover are listed below.
 * Plotting data.
 * Data structures available in R.
 
-No background in statistics or computing necessary. Bring your laptop with RStudio and R installed.
+No background in statistics or computing is necessary. Bring your laptop with RStudio and R installed.
 
 ### Learning Path
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [R Scripting series](Home#data-analysis-using-r). No prior experience with programming or R/RStudio is required for this course. No prerequisites. **Absolute beginners are especially welcome!** 
 
 ## Materials
 
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) to download the workshop materials.
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) to download the workshop materials or click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-r-data-analysis) to access individual files.
 
 ## Pre-workshop Instructions
 

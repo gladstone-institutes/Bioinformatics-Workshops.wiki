@@ -6,7 +6,7 @@ In this course, we will demonstrate the integration of Cytoscape into programmat
  * Compose your own complex network analysis workflows
  * Pull together various tools and resources into a single script. 
 
-Prerequisites: You should already be familiar with Cytoscape and the fundamentals of network analysis (see prior courses). You should already have experience with R or Python and scripting bioinformatics analyses. Bring a laptop with the latest version of Cytoscape installed. .
+Prerequisites: You should already be familiar with Cytoscape and the fundamentals of network analysis (see prior courses). You should already have experience with R or Python and scripting bioinformatics analyses. Bring a laptop with the latest version of Cytoscape installed.
 
 ### Learning Path
 ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)

@@ -1,6 +1,6 @@
 ### Description
 
-This workshop will focus on the analysis of single-cell RNA-seq data starting from the raw counts matrices. You'll learn about quality control of the raw data, normalization, feature selection, dimensionality reduction, clustering, finding marker genes, trajectory analysis, and network analysis of single-cell datasets. You'll analyze data using R, except for the network analysis using Cytoscape. 
+This workshop will focus on the analysis of single-cell RNA-seq data starting from the raw counts matrices. You'll learn about quality control of the raw data, normalization, feature selection, dimensionality reduction, clustering, finding marker genes, and batch correction. You'll analyze data using R. 
 
 **The discussions are organized in four sessions:**
 
@@ -8,9 +8,8 @@ This workshop will focus on the analysis of single-cell RNA-seq data starting fr
 
 * *Session 2*: Dimensionality reduction (continued), clustering, finding marker genes.
 
-* *Session 3*: Advanced discussion on normalization, differential analysis, and batch-correction.
+* *Session 3*: Advanced discussion on normalization, differential analysis, batch-correction, Q&A.
 
-* *Session 4*: Network analysis of single-cell data, Q&A.
 
 _Note: Attendance in all four sessions is highly recommended. Each session builds upon prior sessions._
 
@@ -33,16 +32,6 @@ _Note: Attendance in all four sessions is highly recommended. Each session build
 1. The slides for this session can be found [here](https://www.dropbox.com/s/wxwvzzk8sppyhjc/Sessions_3.pptx?dl=0)
 1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/sh/3g5ztx6xkxpe3br/AACR7EWQQmmJD5TWGVQoEGEwa?dl=0).
 2. Follow the instructions above to unzip this file.
-
-#### Session 4
-1. The slides for this session can be found [here](https://docs.google.com/presentation/d/1ll7wNyUAyfA52gj5A5w3TTA3lCw4ufcllTWCzIJLKPk/edit?usp=sharing).
-2. Here are notebooks you can download as well:
- * **R notebooks** _(Click button in upper-right: Code > Download Rmd)_:
-   * [Use case #1: scNetViz with public atlas data in R](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-1.nb.html)
-   * [Use case #2: scNetViz with your own data in R](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-2.nb.html)   
- * **Python notebooks** _(Click "Open in Colab" or click Raw to download)_
-   * [Use case #1: scNetViz with public atlas data in Python](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_1.ipynb)
-   * [Use case #2: scNetViz with your own data in Python](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_2.ipynb) 
 
 ## Pre-workshop Instructions
 
@@ -92,13 +81,6 @@ Note: If you see a warning about installing from source, respond with ‘y’ fo
 
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “Session3.html” in the workshop materials. It may take some time to run through all the steps.
 
-
-#### Session 4
-1. Follow the [installation steps for Cytoscape and RCy3](https://cytoscape.org/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/). Skip the steps for R and RStudio if you already have those installed and up-to-date.
-2. Launch Cytoscape and then visit these pages to install Cytoscape apps:
-* https://apps.cytoscape.org/apps/scnetviz
-* https://apps.cytoscape.org/apps/stringapp
-* https://apps.cytoscape.org/apps/largestsubnetwork
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

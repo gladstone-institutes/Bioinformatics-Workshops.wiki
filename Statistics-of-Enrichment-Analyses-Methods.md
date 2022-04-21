@@ -16,6 +16,7 @@ All the material can be downloaded here in one [folder](https://www.dropbox.com/
 5. A [RDS file](https://www.dropbox.com/s/i1agxwjdf2wf7kk/bladder_cancer_tcga_summarized_experiment_w_de_results.rds?dl=0) that stores a list of SummarizedExperiment objects. This list has only one element made up of the object referred to above. Additional information for the differential expression analyses are added to this object.
 6. A [RData file](https://www.dropbox.com/s/1mytgt4esnl7qm7/databases.RData?dl=0) with information on three gene set databases - [Gene Ontology](http://geneontology.org), [WikiPathways](https://www.wikipathways.org/index.php/WikiPathways) and [PFOCR](https://gladstone-bioinformatics.shinyapps.io/shiny-25years/).
 7. A [folder](https://www.dropbox.com/sh/ng9w29ipja4x28j/AAAif5zws90ZaSqvvjsq7wGYa?dl=0) with the results from all association analyses (gene expression, gene set/pathway association using each of 6 different methods).
+8. A [decision flow-chart](https://www.dropbox.com/s/0cz2zxp9den60rk/Enrichment%20Analyses%20Flowchart.pdf?dl=0) guiding the choice of the right method to use for your own enrichment analyses. This will probably make sense only after you go over the material or attend the workshop.
 
 ## Pre-workshop instructions
 

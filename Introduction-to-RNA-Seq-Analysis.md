@@ -12,7 +12,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop instructions
 
-RNA-seq data can be analyzed on the [Galaxy platform](https://usegalaxy.org/), or on other systems as well as locally on your own computer. Before the workshop, create an account on Galaxy using the link [here](https://usegalaxy.org/login). If you are affiliated with UCSF or are an external collaborator to a UCSF PI, create an account on UCSF Wynton HPC cluster by requesting access at [this link](https://wynton.ucsf.edu/hpc/about/join.html).
+RNA-seq data can be analyzed on the [Galaxy platform](https://usegalaxy.org/), or on other systems as well as locally on your own computer using containerization software such as [Docker](https://www.docker.com/). Before the workshop, download and install Docker Desktop by clicking [here](https://docs.docker.com/get-docker/). If you are affiliated with UCSF or are an external collaborator to a UCSF PI, create an account on UCSF Wynton HPC cluster by requesting access at [this link](https://wynton.ucsf.edu/hpc/about/join.html).
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

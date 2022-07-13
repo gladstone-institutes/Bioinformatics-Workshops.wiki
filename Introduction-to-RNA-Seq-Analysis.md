@@ -20,9 +20,9 @@ Here's how:
 
 1. Download the materials [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) and unzip the contents. 
 
-2. Inside the downloaded folder is a slide deck that contains notes below each slide where you can find links to recommended reading material, including a link to get started with Galaxy. 
+2. Inside the downloaded folder is a slide deck that contains notes below each slide where you can find links to recommended reading material. 
 
-3. Each section contains relevant background on the tools/tech and describes files that should be used as input to tools on Galaxy. Please go through these step-by-step and read the suggested reading material.
+3. Each section contains relevant background on the tools/tech and describes files that should be used as input to the tools. Please go through these step-by-step and read the suggested reading material.
 
 ## Additional materials after completion
 

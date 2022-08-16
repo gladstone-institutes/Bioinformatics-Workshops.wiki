@@ -7,8 +7,8 @@ As we attempt to make discoveries, we test new hypotheses using experimental dat
 
 ## Materials
 * [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting.pptx): We will go over these slides during this workshop.
-* [Code to go over](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting_GladstoneBIonformaticsCore.Rmd): We will work through this code during the workshop.
-* [Code output](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting_GladstoneBIonformaticsCore.html): The output of the above code is generated in this file.
+* [Code to go over](https://www.dropbox.com/s/gnetusgyncs1jef/HypothesisTesting_GladstoneBIonformaticsCore.Rmd?dl=0): We will work through this code during the workshop.
+* [Code output](https://www.dropbox.com/s/gnetusgyncs1jef/HypothesisTesting_GladstoneBIonformaticsCore.Rmd?dl=0): The output of the above code is generated in this file.
 * [Primer on testing](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/MuckeLabStatisticsPrimer_2019.docx): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.
 
 

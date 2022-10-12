@@ -6,5 +6,5 @@ In this course, we will go over the motivation for the use of these models, the 
 ## Materials
 We will go over [these slides](https://www.dropbox.com/s/jl9brklidqtv9oc/intro-linear-mixed-effects-models.pptx?dl=0) during the workshop today
 
-##Other Resources
+## Other Resources
 Our core led the development of an R package, (RMeDPower)[https://github.com/gladstone-institutes/RMeDPower] that can be used to design and appropriately power studies involving repeated measures. This is specifically relevant to the designs of cellular assays. The relevant functions we developed are based on linear mixed effects models. This is a (biorxiv manuscript)[https://www.biorxiv.org/content/10.1101/2022.07.18.500490v1] describing the tool. Please feel free to use this package in your own work and give us feedback, ask questions etc.

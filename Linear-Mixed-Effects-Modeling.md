@@ -4,4 +4,4 @@ We, more often than not, work on experiments involving repeated measures. Exampl
 In this course, we will go over the motivation for the use of these models, the underlying description and assumptions behind them, example scenarios where they can be used and code going over the implementation and interpretation of these models in R.  
 
 ## Materials
-We will go over [these slides]() during the workshop today
+We will go over [these slides](https://www.dropbox.com/s/jl9brklidqtv9oc/intro-linear-mixed-effects-models.pptx?dl=0) during the workshop today

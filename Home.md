@@ -23,7 +23,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Introduction to Statistics and Experimental Design](../wiki/Introduction-to-Statistics-and-Experimental-Design) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Hypothesis Testing](../wiki/Hypothesis-Testing) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Statistics of Enrichment Analyses Methods](../wiki/Statistics-of-Enrichment-Analyses-Methods) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to Linear Mixed Effects Models](../wiki/Statistics-of-Enrichment-Analyses-Methods)
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to Linear Mixed Effects Models](../wiki/Linear-Mixed-Effects-Modeling)
 
 ## Computer Skills for Data Science
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Unix command line - part I](../wiki/Unix-Command-Line) 

@@ -20,7 +20,7 @@ The topics that we'll cover are listed below.
  * [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
 
 ## Materials
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro_machine_learning/2022spring_ML.zip) to download the materials.
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro_machine_learning/2022_fall_machine_learning.zip) to download the materials.
 
 
 ## Pre-workshop Instructions

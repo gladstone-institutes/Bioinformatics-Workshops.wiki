@@ -18,7 +18,7 @@ This is an advanced workshop in the [Network Analysis and Visualization series](
 
 ## Materials
 
- * [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2022-ucsf.html)
+ * [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2022-ucsf-b.html)
 
 ## Pre-workshop Instructions
 

@@ -7,7 +7,9 @@ _Note: Attendance in both sessions is required. Each session builds upon prior s
 
  
 **Required experience:**
-Prior attendance to scRNA-seq/ bulk RNA-seq workshop is required.
+Prior attendance to scRNA-seq/ bulk RNA-seq workshops or experience with analysis of transcriptomics data
+Familiarity with R and RStudio (e.g., reading in files, working with lists and dataframes)
+
 
 ### Learning Path
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis Part I](../wiki/Single-Cell-ATAC-Seq-Analysis-Part-I) 

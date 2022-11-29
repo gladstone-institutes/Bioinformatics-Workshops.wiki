@@ -2,7 +2,7 @@
 
 This workshop will focus on the analysis of single-cell RNA-seq data starting from the raw counts matrices. You'll learn about quality control of the raw data, normalization, feature selection, dimensionality reduction, clustering, finding marker genes, and batch correction. You'll analyze data using R. 
 
-**The discussions are organized in four sessions:**
+**The discussions are organized in three sessions:**
 
 * *Session 1*: Load the data, quality control, normalization, feature selection, dimensionality reduction.
 
@@ -11,7 +11,7 @@ This workshop will focus on the analysis of single-cell RNA-seq data starting fr
 * *Session 3*: Advanced discussion on normalization, differential analysis, batch-correction, Q&A.
 
 
-_Note: Attendance in all four sessions is highly recommended. Each session builds upon prior sessions._
+_Note: Attendance in all three sessions is highly recommended. Each session builds upon prior sessions._
 
 **Required experience:**
 - Familiarity with R and RStudio (e.g., reading in files, working with lists and dataframes)

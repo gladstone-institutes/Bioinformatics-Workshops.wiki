@@ -26,38 +26,38 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to Linear Mixed Effects Models](../wiki/Linear-Mixed-Effects-Modeling)
 
 ## Computer Skills for Data Science
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Unix command line - part I](../wiki/Unix-Command-Line) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Advanced Unix command line - part II](../wiki/Unix-Command-Line)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using git and GitHub](../wiki/Using-Git-and-GitHub)
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC](../wiki/Working-on-Wynton-HPC) 
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp; [Working with Biomedical Graph Databases](../wiki/Working-with-Biomedical-Graph-Databases)
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Unix command line - part I](../wiki/Unix-Command-Line) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Advanced Unix command line - part II](../wiki/Unix-Command-Line)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using git and GitHub](../wiki/Using-Git-and-GitHub)
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC](../wiki/Working-on-Wynton-HPC) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [Working with Biomedical Graph Databases](../wiki/Working-with-Biomedical-Graph-Databases)
 
 ## Machine Learning
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Machine Learning](../wiki/Machine-Learning)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Machine Learning](../wiki/Machine-Learning)
 
 ## Data Analysis Using R
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for data visualization](../wiki/Intermediate-R-for-Data-Visualization) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for data visualization](../wiki/Intermediate-R-for-Data-Visualization) 
 
 ## RNA-Seq Analysis
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate RNA-Seq Analysis Using R](../wiki/Intermediate-RNA-Seq-Analysis-Using-R) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell RNA-Seq analysis](../wiki/Single-Cell-RNA-Seq-Analysis) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate RNA-Seq Analysis Using R](../wiki/Intermediate-RNA-Seq-Analysis-Using-R) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell RNA-Seq analysis](../wiki/Single-Cell-RNA-Seq-Analysis) 
 
 ## ATAC-Seq Analysis
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis](../wiki/Single-Cell-ATAC-Seq-Analysis) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis](../wiki/Single-Cell-ATAC-Seq-Analysis) 
 
 
 ## Whole Genome and Exome Analysis
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequence Analysis](../wiki/Whole-Genome-Sequence-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequence Analysis](../wiki/Whole-Genome-Sequence-Analysis) 
 
 
 ## Network Analysis and Visualization
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology](../wiki/Introduction-to-Cytoscape-and-Network-Biology)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Omics Data Visualization](../wiki/Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced Cytoscape Automation](../wiki/Advanced-Cytoscape-Automation) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology](../wiki/Introduction-to-Cytoscape-and-Network-Biology)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Omics Data Visualization](../wiki/Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced Cytoscape Automation](../wiki/Advanced-Cytoscape-Automation) 
 
 ## Pathway Analysis and Modeling
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis](../wiki/Introduction-to-Pathway-Analysis)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Using R](../wiki/Introduction-to-Pathway-Analysis-Using-R)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png "Intermediate") [Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Pathway-Modeling) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis](../wiki/Introduction-to-Pathway-Analysis)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Using R](../wiki/Introduction-to-Pathway-Analysis-Using-R)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png "Intermediate") [Introduction to Pathway Modeling](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Pathway-Modeling) 

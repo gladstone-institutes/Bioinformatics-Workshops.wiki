@@ -2,7 +2,7 @@
 This workshop introduces biologists to functional enrichment analysis of high-throughput data. The workshop is focused on gaining practical hands-on experience using existing tools as well as interpreting and utilizing the results. Background on different enrichment analysis methods will be covered at an introductory level. No programming experience is required.
 
 ### Learning Path
-![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Pathway Analysis series](Home#pathway-analysis-and-modeling). No prior experience is required. No prerequisites.
+![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Pathway Analysis series](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki#pathway-analysis-and-modeling). No prior experience is required. No prerequisites.
 
 ***
 

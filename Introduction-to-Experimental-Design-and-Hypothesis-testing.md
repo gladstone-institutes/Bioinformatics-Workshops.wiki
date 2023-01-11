@@ -1,5 +1,5 @@
 ### Description
-Why do we perform experiments? What conclusions would we like to be able to draw from these experiments? Who are we trying to convince? How does the “magic” of statistics help us reach conclusions? This talk, by Reuben Thomas and Michela Traglia of the Bioinformatics Core, is open to anyone interested in learning more about experimental design, biological and technical aspect to consider, confounding factors and power analysis.
+Why do we perform experiments? What conclusions would we like to be able to draw from these experiments? Who are we trying to convince? How does the “magic” of statistics help us reach conclusions? This talk, by Reuben Thomas and Michela Traglia of the Bioinformatics Core, is open to anyone interested in learning how the concepts underlying statistics inform effective design of your experiments and enable the objective testing of different scientific hypotheses of interest.
 
 No background in statistics is required.
 

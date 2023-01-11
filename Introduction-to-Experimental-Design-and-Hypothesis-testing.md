@@ -1,5 +1,5 @@
 ### Description
-Why do we perform experiments? What conclusions would we like to be able to draw from these experiments? Who are we trying to convince? How does the “magic” of statistics help us reach conclusions? This talk, by Reuben Thomas and Michela Traglia of the Bioinformatics Core, is open to anyone interested in learning how the concepts underlying statistics inform effective design of your experiments and enable the objective testing of different scientific hypotheses of interest.
+Why do we perform experiments? What conclusions would we like to be able to draw from these experiments? Who are we trying to convince? How does the “magic” of statistics help us reach conclusions? This 3 days talk, by Reuben Thomas and Michela Traglia of the Bioinformatics Core, is open to anyone interested in learning how the concepts underlying statistics inform effective design of your experiments and enable the objective testing of different scientific hypotheses of interest.
 
 No background in statistics is required.
 
@@ -7,7 +7,7 @@ No background in statistics is required.
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Biostats series](Home#statistics-for-biologists) . No prior experience required. No prerequisites.
 
 ## Materials
-* [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/): We will go over these slides during this workshop. 
+* [Presentations](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/): We will go over these slides during this workshop. 
 * [Tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2021.pdf): Longer text version of what I want to convey to you. This also has some examples that we will go over.
 * [Summary](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Summary_IntroToExpDesignStatistics.pdf): Shorter text version of the main messages of this workshop.
 

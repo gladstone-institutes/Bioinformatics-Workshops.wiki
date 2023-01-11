@@ -7,13 +7,13 @@ No background in statistics is required.
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Biostats series](Home#statistics-for-biologists) . No prior experience required. No prerequisites.
 
 ## Materials
-* [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2022.pptx): We will go over these slides during this workshop. 
+* [Presentation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/): We will go over these slides during this workshop. 
 * [Tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2021.pdf): Longer text version of what I want to convey to you. This also has some examples that we will go over.
 * [Summary](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Summary_IntroToExpDesignStatistics.pdf): Shorter text version of the main messages of this workshop.
 
 
 ## Pre-workshop Instructions
-You will find the materials including a presentation, a write-up and a summary of what I will be talking about at this [link](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Statistics-and-Experimental-Design). I am going to assign you homework before the session tomorrow: Be ready share the answers to the following four questions with the rest of us! 
+You will find the materials including a presentation, a write-up and a summary of what I will be talking about at this [link](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Experimental-Design-and-Hypothesis-testing/). I am going to assign you homework before the session tomorrow: Be ready share the answers to the following four questions with the rest of us! 
 
   1. What is a (or the) scientific question that you are currently working on?
   2. What kind of experiment would you (or are you) perform(ing) to answer this question?
@@ -24,6 +24,6 @@ You will find the materials including a presentation, a write-up and a summary o
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/IntroToStatisticsExpDesign_Feb2022.pptx).
+1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing).
 2. Read the [tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2021.pdf) and work through through the examples at the end.
-3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) if you have any questions.
+3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) or [Michela](mailto:michela.traglia@gladstone.ucsf.edu) if you have any questions.

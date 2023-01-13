@@ -12,8 +12,9 @@ No background in statistics is required.
 
 ## Materials
 * [Presentations](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/): We will go over these slides during this workshop. 
-* [Tutorial](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Tutorial_ExperimentalDesign_Feb2021.pdf): Longer text version of what I want to convey to you. This also has some examples that we will go over.
-* [Summary](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design/Summary_IntroToExpDesignStatistics.pdf): Shorter text version of the main messages of this workshop.
+* [Code to go over](https://www.dropbox.com/s/gnetusgyncs1jef/HypothesisTesting_GladstoneBIonformaticsCore.Rmd?dl=0): We will work through this code during the workshop.
+* [Code output](https://www.dropbox.com/s/mdt243q31z68jqi/HypothesisTesting_GladstoneBIonformaticsCore.html?dl=0): The output of the above code is generated in this file.
+* [Primer on testing](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/MuckeLabStatisticsPrimer_2019.docx): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.
 
 
 ## Pre-workshop Instructions

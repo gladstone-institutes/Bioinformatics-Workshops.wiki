@@ -12,9 +12,9 @@ No background in statistics is required.
 
 ## Materials
 * [Presentations](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/): We will go over these slides during this workshop. 
-* [Code to go over](https://www.dropbox.com/s/gnetusgyncs1jef/HypothesisTesting_GladstoneBIonformaticsCore.Rmd?dl=0): We will work through this code during the workshop.
-* [Code output](https://www.dropbox.com/s/mdt243q31z68jqi/HypothesisTesting_GladstoneBIonformaticsCore.html?dl=0): The output of the above code is generated in this file.
-* [Primer on testing](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/MuckeLabStatisticsPrimer_2019.docx): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.
+* [Code to go over](https://www.dropbox.com/s/gqh2cji5nqb0s67/IntroStatsExpDesignHT_011723_demo_day3.Rmd?dl=0): We will work through this code during the workshop.
+* [Code output](https://www.dropbox.com/s/ku3rh1hmr50lt1r/IntroStatsExpDesignHT_011723_demo_day3.html?dl=0): The output of the above code is generated in this file.
+* [Primer on testing](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.
 
 
 ## Pre-workshop Instructions
@@ -23,7 +23,7 @@ Please download the materials for this workshop
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting.pptx).
-2. Work through the code in the R markdown [file](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/HypothesisTesting_GladstoneBIonformaticsCore.Rmd). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer. You will need to install the dplyr, onewaytests, pwr, ggplot2, multtest packages to be able to run all the lines of the code.
-3. As and when you need to test different hypotheses in your research and need guidance, try and consult the [primer](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/hypothesis-testing/MuckeLabStatisticsPrimer_2019.docx)
+1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing).
+2. Work through the code in the R markdown [file](https://www.dropbox.com/s/gqh2cji5nqb0s67/IntroStatsExpDesignHT_011723_demo_day3.Rmd?dl=0). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer. You will need to install the dplyr, onewaytests, pwr, ggplot2, multtest packages to be able to run all the lines of the code.
+3. As and when you need to test different hypotheses in your research and need guidance, try and consult the [primer](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0)
 3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) or [Michela](mailto:michela.traglia@gladstone.ucsf.edu) if you have any questions.

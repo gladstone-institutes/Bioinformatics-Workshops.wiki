@@ -8,7 +8,7 @@ This workshop introduces biologists to functional enrichment analysis of high-th
 
 ## Materials
 * [Exercise](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/Hands-on_PathwayAnalysis.pdf) (follow link and download the pdf).
-* [Online Presentation](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit#slide=id.p1)
+* Online Presentation: in progress
 * [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/ExampleData.zip) (Follow link, click "Download" or "View raw" to download folder).
 
 ## Pre-workshop Instructions

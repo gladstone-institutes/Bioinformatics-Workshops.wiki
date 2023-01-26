@@ -8,7 +8,7 @@ This workshop introduces biologists to functional enrichment analysis of high-th
 
 ## Materials
 * [Exercise](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/Hands-on_PathwayAnalysis.pdf) (follow link and download the pdf).
-* Online Presentation: in progress
+* [Online Presentation](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit?usp=sharing)
 * [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/ExampleData.zip) (Follow link, click "Download" or "View raw" to download folder).
 
 ## Pre-workshop Instructions
@@ -20,6 +20,6 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
-2. Go through the [slides](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit#slide=id.p1) at your own pace. 
+2. Go through the [slides](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit?usp=sharing) at your own pace. 
 4. Do the hands-on sessions after the presentation by following instructions for each exercise: [Exercise](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/Hands-on_PathwayAnalysis.pdf) (follow the link and download the pdf).
 7. Contact bioinformatics@gladstone.ucsf.edu with any questions you have and we will reply promptly.

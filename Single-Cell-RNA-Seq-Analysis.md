@@ -51,7 +51,7 @@ library(Seurat)
 ```
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 
-4. Open the “hands_on_component.Rmd” file in RStudio.
+4. Open the “hands_on_component.Rmd” file (download [here](https://www.dropbox.com/s/gsel8hxoyps1tlc/Sessions_1-2.zip?dl=0)) in RStudio.
 5. Press the Knit button.
 
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
@@ -78,7 +78,7 @@ install.packages('gdata')
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 
-2. Open the “Session3.Rmd” file in RStudio.
+2. Open the “Session3.Rmd” file (download [here](https://www.dropbox.com/s/83xur22ywlg2lwr/Session_3.zip?dl=0)) in RStudio.
 3. Press the Knit button.
 
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “Session3.html” in the workshop materials. It may take some time to run through all the steps.

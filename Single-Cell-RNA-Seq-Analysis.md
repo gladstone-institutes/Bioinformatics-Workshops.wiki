@@ -30,7 +30,7 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 
 #### Session 3
 1. The slides for this session can be found [here](https://www.dropbox.com/s/iuwetofihy213u9/Sessions_3.pptx?dl=0)
-1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/s/lx4e0ltqelzg78j/Session_3.zip?dl=0).
+1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/s/83xur22ywlg2lwr/Session_3.zip?dl=0).
 2. Follow the instructions above to unzip this file.
 
 ## Pre-workshop Instructions

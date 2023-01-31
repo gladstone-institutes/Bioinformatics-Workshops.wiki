@@ -28,7 +28,7 @@ familiarity with R and RStudio (e.g., reading in files, working with lists and d
 if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 
-BiocManager::install("BSgenome.Hsapiens.UCSC.hg19")
+BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 
 install.packages('knitr', dependencies = TRUE)
 

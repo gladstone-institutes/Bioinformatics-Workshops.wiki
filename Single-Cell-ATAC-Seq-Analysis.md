@@ -12,4 +12,29 @@ familiarity with R and RStudio (e.g., reading in files, working with lists and d
 
 
 ### Learning Path
-![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp; This is an advanced workshop building upon the [RNA-Seq Analysis series](Home#rna-seq-analysis). Prior experience with scRNA-seq or bulk RNA-seq is required. See introductory and intermediate workshops in the [RNA-Seq Analysis series](Home#rna-seq-analysis).
+![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp; This is an advanced workshop building upon the [RNA-Seq Analysis series](Home#rna-seq-analysis). Prior experience with scRNA-seq or bulk RNA-seq is required. See introductory and intermediate workshops in the [RNA-Seq Analysis series](Home#rna-seq-analysis).  
+
+## Materials
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/).
+2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
+3. The zip file download should start. 
+4. Unzip the zip file.
+
+## Pre-workshop Instructions
+1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
+2. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
+3. Install the required packages in RStudio:
+```
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("BSgenome.Hsapiens.UCSC.hg19")
+install.packages('knitr', dependencies = TRUE)
+```
+4. Open the “ArchR_demo_1_preprocessing_data.Rmd” file (download [here](https://www.dropbox.com/) in RStudio.
+5. Press the Knit button.
+
+Note: If you see a warning about installing from source, respond with ‘y’ for yes
+
+If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “ArchR_demo_1_preprocessing_data.html” in the workshop materials. It may take some time to run through all the steps.
+

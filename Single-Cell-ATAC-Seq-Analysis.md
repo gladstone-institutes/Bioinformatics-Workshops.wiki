@@ -29,9 +29,11 @@ if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 
 BiocManager::install("BSgenome.Hsapiens.UCSC.hg19")
+
 install.packages('knitr', dependencies = TRUE)
+
 ```
-4. Open the “ArchR_demo_1_preprocessing_data.Rmd” file (download [here](https://www.dropbox.com/) in RStudio.
+4. Restart RStudio and open the “ArchR_demo_1_preprocessing_data.Rmd” file (download [here](https://www.dropbox.com/) in RStudio.
 5. Press the Knit button.
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes

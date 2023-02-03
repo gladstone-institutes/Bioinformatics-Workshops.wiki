@@ -7,7 +7,7 @@ This workshop introduces biologists to functional enrichment analysis of high-th
 ***
 
 ## Materials
-* [Presentation Slides](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit?usp=sharing)
+* [Presentation Slides](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit?usp=sharing)
 * [Functional Enrichment Analysis Tools overview](https://cytoscape.org/cytoscape-tutorials/protocols/functional-enrichment-analysis/#/title). This is also linked to in the Presentation Slides.
 * [Hands-on instructions](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit#slide=id.p15)
 * [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/ExampleData.zip) (Follow link, click "Download" or "View raw" to download folder).
@@ -22,7 +22,7 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Perform the pre-workshop instruction steps [above](#pre-workshop-instructions).
-2. Go through the [presentation slides](https://docs.google.com/presentation/d/1OoMyRoA5Kad93CY3tBXiEo3066MBRD8I1BnYGKhIBWM/edit?usp=sharing) at your own pace. 
+2. Go through the [presentation slides](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit?usp=sharing) at your own pace. 
 3. Go through the [tools overview slides](https://cytoscape.org/cytoscape-tutorials/protocols/functional-enrichment-analysis/#/title).
 4. Do the hands-on sessions by following instructions for each exercise: [Hands-on instructions](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit#slide=id.p15).
 5. Contact bioinformatics@gladstone.ucsf.edu with any questions you have.

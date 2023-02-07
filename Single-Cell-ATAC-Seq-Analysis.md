@@ -40,5 +40,5 @@ install.packages('knitr', dependencies = TRUE)
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 
-If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “ArchR_demo_1_create_arrow_files.html” in the "intermediate_files" folder of the workshop materials. It may take some time to run through all the steps.
+If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “ArchR_demo_1_create_arrow_files.html” in the workshop materials. It may take some time to run through all the steps.
 

@@ -36,6 +36,7 @@ install.packages('knitr', dependencies = TRUE)
 4. Restart RStudio.
 5. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/s/xprqh5dj0spjhlw/hands-on.zip?dl=0) as explained above) in RStudio.
 6. Press the Knit button.
+7. Install MACS2 using the instructions [here](https://github.com/macs3-project/MACS/wiki/Install-macs2). This step is not required but good to have. If you face installation issues, please skip this step. 
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 

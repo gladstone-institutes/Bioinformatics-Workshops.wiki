@@ -38,7 +38,8 @@ devtools::install_github("GreenleafLab/chromVARmotifs")
 4. Restart RStudio.
 5. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.
 6. Press the Knit button.
-7. Install MACS2 using the instructions [here](https://github.com/macs3-project/MACS/wiki/Install-macs2). This step is not required but good to have. If you face installation issues, please skip this step. 
+7. Install MACS2 using the instructions [here](https://github.com/macs3-project/MACS/wiki/Install-macs2). This step is not required but good to have. If you face installation issues, please skip this step, you can use the default peak caller from ArchR.
+8. If you have access to Wynton, you can alternatively follow [these instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/edit/master/intro-sc-atac-seq/wynton_launch_instructions.txt) to get ready to run the demo.
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 

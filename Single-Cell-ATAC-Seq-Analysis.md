@@ -15,7 +15,7 @@ familiarity with R and RStudio (e.g., reading in files, working with lists and d
 ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp; This is an advanced workshop building upon the [RNA-Seq Analysis series](Home#rna-seq-analysis). Prior experience with scRNA-seq or bulk RNA-seq is required. See introductory and intermediate workshops in the [RNA-Seq Analysis series](Home#rna-seq-analysis).  
 
 ## Materials
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/s/xprqh5dj0spjhlw/hands-on.zip?dl=0).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.
@@ -34,7 +34,7 @@ install.packages('knitr', dependencies = TRUE)
 
 ```
 4. Restart RStudio.
-5. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/s/xprqh5dj0spjhlw/hands-on.zip?dl=0) as explained above) in RStudio.
+5. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.
 6. Press the Knit button.
 7. Install MACS2 using the instructions [here](https://github.com/macs3-project/MACS/wiki/Install-macs2). This step is not required but good to have. If you face installation issues, please skip this step. 
 

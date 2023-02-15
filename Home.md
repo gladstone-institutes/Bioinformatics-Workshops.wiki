@@ -52,7 +52,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 
 
 ## Network Analysis and Visualization
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology](.[./](https://github.com/gladstone-institutes/Bioinformatics-Workshops/)wiki/Introduction-to-Cytoscape-and-Network-Biology)
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Cytoscape-and-Network-Biology)
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Omics Data Visualization](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced Cytoscape Automation](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Advanced-Cytoscape-Automation) 
 

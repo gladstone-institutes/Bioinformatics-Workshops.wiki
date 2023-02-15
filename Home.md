@@ -45,7 +45,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 
 ## ATAC-Seq Analysis
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis Part 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-1) 
-## ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis Part 2](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-2) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis Part 2](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-2) 
 
 
 ## Whole Genome and Exome Analysis

@@ -13,7 +13,32 @@ This hands-on workshop will provide an introduction to integrating single-cell A
 
 
 ## Materials
-Coming soon!
+Note: The download materials for this workshop are huge. Please make sure you have ~10GB of space of your computer before downloading these materials.
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/).
+2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
+3. The zip file download should start. 
+4. Unzip the zip file.
 
 ## Pre-workshop Instructions
-Coming soon!
+1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
+2. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
+3. Install the required packages in RStudio:
+```
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
+install.packages('knitr', dependencies = TRUE)
+install.packages('Seurat', dependencies = TRUE)
+install.packages('tidyverse', dependencies = TRUE)
+install.packages('patchwork', dependencies = TRUE)
+devtools::install_github("GreenleafLab/chromVARmotifs")
+
+```
+4. Restart RStudio.
+5. Open the “1_preprocess_scRNAseqdata.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.
+6. Press the Knit button.
+7. Repeat steps 5-6 for "2_create_arrow_files_scATACseqdata.Rmd" and "3_ArchR_analysis_scATACseqdata.Rmd".
+
+Note: If you see a warning about installing from source, respond with ‘y’ for yes
+
+If your installations were successful, RStudio will run all the steps and compile an HTML document - one for each of the 3 Rmd files that were knit. It may take some time to run through all the steps.

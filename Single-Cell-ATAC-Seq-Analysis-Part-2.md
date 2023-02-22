@@ -28,9 +28,10 @@ if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 install.packages('knitr', dependencies = TRUE)
-install.packages('Seurat', dependencies = TRUE)
-install.packages('tidyverse', dependencies = TRUE)
-install.packages('patchwork', dependencies = TRUE)
+install.packages('Seurat')
+install.packages('tidyverse')
+install.packages('patchwork')
+install.packages('magrittr')
 devtools::install_github("GreenleafLab/chromVARmotifs")
 
 ```

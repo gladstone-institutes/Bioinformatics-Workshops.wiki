@@ -13,7 +13,7 @@ This hands-on workshop will provide an introduction to integrating single-cell A
 
 
 ## Materials
-Note: The download materials for this workshop are huge. Please make sure you have ~10GB of space of your computer before downloading these materials.
+Note: The download materials for this workshop are huge. Please make sure you have 10-15 GB of space of your computer before downloading these materials.
 1. There is a zip file with code and data at [this link](https://www.dropbox.com/).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
@@ -33,7 +33,6 @@ install.packages('tidyverse')
 install.packages('patchwork')
 install.packages('magrittr')
 devtools::install_github("GreenleafLab/chromVARmotifs")
-
 ```
 4. Restart RStudio.
 5. Open the “1_preprocess_scRNAseqdata.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.

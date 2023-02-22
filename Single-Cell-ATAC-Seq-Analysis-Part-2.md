@@ -14,7 +14,7 @@ This hands-on workshop will provide an introduction to integrating single-cell A
 
 ## Materials
 Note: The download materials for this workshop are huge. Please make sure you have ~10-15 GB of free space on your computer before downloading these materials.
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/s/tvc1yapr3znttff/hands-on.zip?dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.
@@ -35,7 +35,7 @@ install.packages('magrittr')
 devtools::install_github("GreenleafLab/chromVARmotifs")
 ```
 4. Restart RStudio.
-5. Open the “1_preprocess_scRNAseqdata.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.
+5. Open the “1_preprocess_scRNAseqdata.Rmd” file (download [here](https://www.dropbox.com/s/tvc1yapr3znttff/hands-on.zip?dl=0) as explained above) in RStudio.
 6. Press the Knit button.
 7. Repeat steps 5-6 for "2_create_arrow_files_scATACseqdata.Rmd" and "3_ArchR_analysis_scATACseqdata.Rmd".
 

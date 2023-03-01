@@ -1,22 +1,24 @@
 ### Description
-The scripting language R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop will help you get started using R to analyze your datasets and create graphs for visualization. You'll do hands-on exercises to demystify data analysis using R. 
+The scripting language R is considered one of the most powerful languages for quantitative analysis, statistics, and graphics. This workshop will help you get started using R to analyze your datasets and create graphs for visualization. You'll do hands-on exercises to demystify data analysis using R. This workshop is designed for those who have no background whatsoever in programming/R.
 
-From our previous experience in teaching this workshop, we know that some of the folks register with an expectation to learn how to use ggplot2, seurat, dplyr, etc. but most registrants come absolutely uninitiated. This workshop is designed for those who have no background whatsoever in programming/R. We'll not cover ggplot2, seurat, dplyr, etc. but some of these will be covered in our intermediate-level workshops. 
+---
 
-The topics that we'll cover are listed below.
+Part 1: The R language and RStudio
+-   What is R and why should you use it?
+-   The RStudio interface
+-   Troubleshooting error messages
+-   Variables
+-   Types & data structures
+-   Math and logic operations
+-   Functions and libraries
+-   Reading data into R 
 
-* RStudio interface.
-* Addition, subtraction, basic math operations.
-* Assigning values to variables.
-* Commenting in a script.
-* Logical operators.
-* Intro to functions and libraries.
-* Reading data.
-* Troubleshooting error messages.
-* Exploring data. (Basic summaries such as mean, median, etc.)
-* Selecting subsets of data.
-* Plotting data.
-* Data structures available in R.
+Part 2: Hands-on Data Analysis in R
+-   Filtering and reformating data 
+-   Exploring data (Basic summaries such as mean, median, etc.)
+-   Plotting data
+-   R markdown report generation
+
 
 No background in statistics or computing is necessary. Bring your laptop with RStudio and R installed.
 
@@ -29,7 +31,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop Instructions
 
-Before the workshop, please make sure to install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) on your laptops. 
+Before the workshop, follow the instructions in sections 1.1 and 1.2 on [this](https://intro2r.com/install_r.html) page to install R and RStudio on your computer.
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
@@ -47,4 +49,12 @@ Here's how:
 
 3. A searchable list of [RStudio webinars and conference talks](https://resources.rstudio.com/)
 
-4. Free online book: [Hands-on programming with R](https://rstudio-education.github.io/hopr/)
+4. Free online books:  
+Beginner:  
+[Hands-on programming with R](https://rstudio-education.github.io/hopr/)   
+[Intro to R](https://intro2r.com/)   
+Intermediate:   
+[R for Data Science](https://r4ds.hadley.nz/)     
+[ggplot2: elegant graphics for data analysis](https://ggplot2-book.org/)    
+Advanced:   
+[Advanced R](https://adv-r.hadley.nz/)

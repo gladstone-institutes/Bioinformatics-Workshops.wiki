@@ -10,7 +10,7 @@ Part 1: The R language and RStudio
 -   Variables
 -   Types & data structures
 -   Math and logic operations
--   Functions and libraries
+-   Functions and packages
 -   Reading data into R 
 
 Part 2: Hands-on Data Analysis in R

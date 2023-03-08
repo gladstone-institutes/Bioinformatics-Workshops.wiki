@@ -17,7 +17,6 @@ Part 2 (Intermediate):
 - Other helpful commands
 - AWK - advanced text manipulation
 
-And more!
 
 ### Learning Path
 

@@ -14,7 +14,7 @@ Part 1: The R language and RStudio
 -   Reading data into R 
 
 Part 2: Hands-on Data Analysis in R
--   Filtering and reformating data 
+-   Filtering and reformatting data 
 -   Exploring data (Basic summaries such as mean, median, etc.)
 -   Plotting data
 -   R markdown report generation

@@ -1,12 +1,21 @@
 ### Description
-Knowing how to use the command line of your computer can save you a lot of time. In these workshops, you will learn how to navigate the Unix terminal, process files, set permissions, etc. The only thing you need is a Mac or Linux laptop (you can use Windows if you can’t access a Linux machine).
-Topics to be covered include:
-- File manipulation (ls, pwd, mv, mkdir, cat, sort, uniq)
-- File system (which, df, du)
-- Slicing text files (cut, head, tail, split, column)
-- Compression/decompression (tar, gzip, zcat, zless)
-- Other helpful commands (date, echo, alias)
-- System variables ($HOME, $PWD, $USER)
+Knowing how to use the command line of your computer can save you a lot of time. In these workshops, you will learn how to navigate the Unix terminal, process files, set permissions, etc. The only thing you need is a Mac or Linux laptop (you can use Windows if you can’t access a Linux machine).   
+
+Part 1 (Introductory):
+- What is the command line?   
+- Navigating the file system
+- Installing software
+- Files & permissions
+- Downloading files from the internet
+- Manipulating and searching text files 
+
+
+Part 2 (Intermediate):
+- File Compression/decompression
+- System variables
+- Shell scripting
+- Other helpful commands
+- AWK - advanced text manipulation
 
 And more!
 
@@ -24,18 +33,24 @@ This is an introductory workshop in the [Computer Skills series](Home#computer-s
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)
 * **Part 2 (Intermediate/Advanced)** 
 
-The second part will cover more of tar/gzip, cat/cut/head/tail, awk, Perl one-liners, and other more advanced commands. [[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2021-08-05-Unix_command-line_tools_-_Gladstone_part2.pdf)]
+The second part will cover more advanced commands and shell scripting. [[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2021-08-05-Unix_command-line_tools_-_Gladstone_part2.pdf)]
 
 
 ## Materials
 
-## Pre-workshop Instructions
+## Pre-workshop Instructions  
 
-As this workshop was developed for Unix, you would have to use a Linux or Mac machine (or use a Linux Virtual Machine). To open your terminal on your Mac, just press Cmd + Space and type "terminal". The next step is to follow the commands on the slides.
+**Mac/Linux**   
 
-![Terminals](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/Unix_Mac_terminal.png)
+No need to install anything, these operating systems are UNIX based. To open your terminal on your Mac, just press Cmd + Space and type "terminal". On Linux just press Ctrl+Alt+T.
+
+![Terminals](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/Unix_Mac_terminal.png)   
+
+**Windows**  
+
+Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line. This allows you to run a virtual machine on your PC that runs the Ubuntu OS. Follow the instructions on [this page](https://learn.microsoft.com/en-us/windows/wsl/install) to install WSL2 on your PC. If you run into any issues, contact us at the emails on the bottom of this page. 
 
 ## Online Learning
-You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides (usually with a different font). Type each command in your terminal and press "enter"/"return".
+You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides (avoid copying and pasting which can cause errors). Type each command in your terminal and press "enter"/"return".
 
-If you have any questions, please contact Leandro Lima (leandro.lima@gladstone.ucsf.edu) or the Bioinformatics Core (bioinformatics@gladstone.ucsf.edu).
+If you have any questions, please contact Natalie Elphick (natalie.elphick@gladstone.ucsf.edu) or the Bioinformatics Core (bioinformatics@gladstone.ucsf.edu).

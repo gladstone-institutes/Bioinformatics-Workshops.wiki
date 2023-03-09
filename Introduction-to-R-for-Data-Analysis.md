@@ -56,5 +56,6 @@ Beginner:
 Intermediate:   
 [R for Data Science](https://r4ds.hadley.nz/)     
 [ggplot2: elegant graphics for data analysis](https://ggplot2-book.org/)    
+[R Markdown: The Definitive Guide](https://bookdown.org/yihui/rmarkdown/)   
 Advanced:   
 [Advanced R](https://adv-r.hadley.nz/)

@@ -37,9 +37,9 @@ Before the workshop, follow the instructions in sections 1.1 and 1.2 on [this](h
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Download the [materials](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) and unzip the contents. 
+1. Download the [materials](https://www.dropbox.com/sh/lbjc8zvhb7tbhkz/AADycEJgN3ZX_6NzJyq2T35Ga?dl=0). 
 
-2. Inside the downloaded folder is a slide deck that describes some of the essential terms and concepts. Please go through these and practice the commands on the slides in RStudio. Note that direct copying from slides to RStudio may result in errors because of formatting differences. The commands on the slides are also available in R scripts (also inside the downloaded folder) with relevant explanations.
+2. Inside the downloaded folder is a PDF slide deck that describes some of the essential terms and concepts. Please go through these and do the exercises using the .R and .Rmd files, refering back to the slides at the end of each exercise. Note that direct copying from slides to RStudio may result in errors because of formatting differences.   
 
 ## Additional recommended materials for online learning
 

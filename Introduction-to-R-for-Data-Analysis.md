@@ -27,7 +27,7 @@ No background in statistics or computing is necessary. Bring your laptop with R
 
 ## Materials
 
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-r-data-analysis/Intro_to_R_materials.zip?raw=true) to download the workshop materials or click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-r-data-analysis) to access individual files.
+Click [here](https://www.dropbox.com/sh/lbjc8zvhb7tbhkz/AADycEJgN3ZX_6NzJyq2T35Ga?dl=0) to download the workshop materials.
 
 ## Pre-workshop Instructions
 

@@ -47,7 +47,7 @@ No need to install anything, these operating systems are UNIX based. To open you
 
 **Windows**  
 
-Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line. This allows you to run a virtual machine on your PC that runs the Ubuntu OS. Follow the instructions on [this page](https://learn.microsoft.com/en-us/windows/wsl/install) to install WSL2 on your PC. If you run into any issues, contact us at the emails on the bottom of this page. 
+Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line. This allows you to run a virtual machine on your PC that runs the Ubuntu OS. Follow the instructions on [this page](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview) to install WSL2 on your PC. If you run into any issues, contact us at the emails on the bottom of this page. 
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides (avoid copying and pasting which can cause errors). Type each command in your terminal and press "enter"/"return".

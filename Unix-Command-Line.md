@@ -35,8 +35,6 @@ This is an introductory workshop in the [Computer Skills series](Home#computer-s
 The second part will cover more advanced commands and shell scripting. [[slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-unix-command-line/2021-08-05-Unix_command-line_tools_-_Gladstone_part2.pdf)]
 
 
-## Materials
-
 ## Pre-workshop Instructions  
 
 **Mac/Linux**   
@@ -49,7 +47,17 @@ No need to install anything, these operating systems are UNIX based. To open you
 
 Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line. This allows you to run a virtual machine on your PC that runs the Ubuntu OS. Follow the instructions on [this page](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview) to install WSL2 on your PC, step 5 is optional. If you run into any issues, contact us at the emails on the bottom of this page. 
 
+
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides (avoid copying and pasting which can cause errors). Type each command in your terminal and press "enter"/"return".
 
 If you have any questions, please contact Natalie Elphick (natalie.elphick@gladstone.ucsf.edu) or the Bioinformatics Core (bioinformatics@gladstone.ucsf.edu).
+
+
+## Additional recommended materials for online learning
+
+1. Software carpentry provides a self paced course: [The Unix Shell](https://swcarpentry.github.io/shell-novice/)
+
+2. Free online books:
+- [The Unix Workbench](https://seankross.com/the-unix-workbench/index.html)
+- [The Linux Command Line](http://linuxcommand.org/tlcl.php)

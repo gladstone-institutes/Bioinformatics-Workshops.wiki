@@ -11,14 +11,14 @@ Prerequisites: You should already be familiar with Cytoscape and the fundamental
 ### Learning Path
 ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)
 This is an advanced workshop in the [Network Analysis and Visualization series](Home#network-analysis-and-visualization). You should already be familiar with both Cytoscape and R **_prior to attending this workshop_**. See introductory and intermediate courses:
- * [Introduction to Cytoscape and Network Biology for Biologists](../wiki/Introduction-to-Cytoscape-and-Network-Biology)
+ * [Introduction to Cytoscape and Network Biology](../wiki/Introduction-to-Cytoscape-and-Network-Biology)
  * [Intermediate Cytoscape for Omics Data Visualization](../wiki/Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
- * [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
- * [Intermediate R for data visualization](../wiki/Intermediate-R-for-Data-Visualization) 
+ * [Introduction to R for Data Analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
+ * [Intermediate R for Data Visualization](../wiki/Intermediate-R-for-Data-Visualization) 
 
 ## Materials
 
- * [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2022-ucsf-b.html)
+ * [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2023-ucsf.html)
 
 ## Pre-workshop Instructions
 

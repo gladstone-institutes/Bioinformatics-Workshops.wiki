@@ -1,7 +1,7 @@
 ### Description
 Gene expression is central to cell biology. Disease pathways often involve changes in the expression levels of at least some genes. RNA-seq has become one of the most popular experimental methods to quantify gene expression levels. This 2-day hands-on workshop will provide an introduction to a typical bulk RNA-seq protocol and focus on the data analysis steps for recovering actionable insights.
 
-You’ll learn how to perform quality check of the raw data in the typical format provided by sequencing centers, process it by trimming adapters, map trimmed reads to a reference genome, and tally gene-wise counts. You’ll learn to analyze high-throughput data using docker and using a high-performance compute (HPC) cluster, learn about various methods of quality control at each step, and interpret data formats such as FASTQ, BAM, and GFF. No prior RNA-seq experience is required.
+You’ll learn how to perform quality check of the raw data in the typical format provided by sequencing centers, process it by trimming adapters, map trimmed reads to a reference genome, and tally gene-wise counts. You’ll learn to analyze high-throughput data using docker, learn about various methods of quality control at each step, and interpret data formats such as FASTQ, BAM, and GFF. No prior RNA-seq experience is required.
 
 ### Learning Path
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). No prior experience required. No prerequisites.
@@ -12,7 +12,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop instructions
 
-RNA-seq data can be analyzed using online tool like the [Galaxy platform](https://usegalaxy.org/), or on other systems like a high-performance compute (HPC) cluster, as well as locally on your own computer using containerization software such as [docker](https://www.docker.com/). Before the workshop, download and install Docker Desktop by clicking [here](https://docs.docker.com/get-docker/). If you are affiliated with UCSF or are an external collaborator to a UCSF PI, create an account on UCSF Wynton HPC cluster by requesting access at [this link](https://wynton.ucsf.edu/hpc/about/join.html).
+RNA-seq data can be analyzed using online tool like the [Galaxy platform](https://usegalaxy.org/), or on other systems like a high-performance compute (HPC) cluster, as well as locally on your own computer using containerization software such as [docker](https://www.docker.com/). Before the workshop, download and install Docker Desktop by clicking [here](https://docs.docker.com/get-docker/).
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

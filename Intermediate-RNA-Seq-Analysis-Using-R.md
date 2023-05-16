@@ -17,22 +17,29 @@ Follow this instructions:
 2. Enter the commands below. If the installation is completed, when uploading the library with library(package_name) should upload the library without errors. 
 
 install.packages("magrittr")
+
 library(magrittr)
 
 install.packages("statmod") 
+
 library(statmod)
 
 install.packages("BiocManager")
+
 BiocManager::install("edgeR")
+
 library(edgeR)
 
 BiocManager::install("org.Mm.eg.db")
+
 library(org.Mm.eg.db)
 
 install.packages("tidyverse")
+
 library(tidyverse)
 
 install.packages("ggplot2")
+
 library(ggplot2)
 
 

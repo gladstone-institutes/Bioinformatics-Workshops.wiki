@@ -22,7 +22,6 @@ library(magrittr)
 install.packages("statmod") 
 library(statmod)
 
-if (!requireNamespace("BiocManager", quietly = TRUE))
 install.packages("BiocManager")
 BiocManager::install("edgeR")
 library(edgeR)

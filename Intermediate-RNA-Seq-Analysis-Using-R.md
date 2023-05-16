@@ -12,7 +12,10 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/bl
 ## Pre-workshop Instructions
 
 Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
-Follow this instructions
+Follow this instructions:
+1. Open Rstudio
+2. Enter the command below. If the installation is completed, when uploading the library with library(package_name) should upload the library without errors. 
+
 install.packages("magrittr")
 library(magrittr)
 

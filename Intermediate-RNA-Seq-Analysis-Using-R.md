@@ -14,34 +14,32 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/bl
 Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
 Follow this instructions:
 1. Open Rstudio
-2. Enter the commands below. If the installation is completed, when uploading the library with library(package_name) should upload the library without errors. 
+2. Enter the commands below to install the required packages. 
 
 install.packages("magrittr")
 
-library(magrittr)
-
 install.packages("statmod") 
-
-library(statmod)
 
 install.packages("BiocManager")
 
 BiocManager::install("edgeR")
 
-library(edgeR)
-
 BiocManager::install("org.Mm.eg.db")
-
-library(org.Mm.eg.db)
 
 install.packages("tidyverse")
 
-library(tidyverse)
-
 install.packages("ggplot2")
 
-library(ggplot2)
 
+3. Verify the correct installation uploading the library with library(package_name)
+
+
+library(magrittr)
+library(statmod)
+library(edgeR)
+library(org.Mm.eg.db)
+library(tidyverse)
+library(ggplot2)
 
 ## Online Learning
 

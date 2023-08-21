@@ -1,7 +1,7 @@
 ### Description
 Why do we perform experiments? What conclusions would we like to be able to draw from these experiments? Who are we trying to convince? How does the “magic” of statistics help us reach conclusions? 
 
-This workshop, held in three sessions, will in part attempt to answer the above questions. It is open to anyone interested in learning more about the basics of statistics, experimental design, and the fundamentals of hypothesis testing. The first two sessions will lay out the foundational concepts, while the last session will concentrate on the practical implementation of some basic hypothesis tests and on performing statistical power analyses in R.
+This workshop, held in three sessions, will in part attempt to answer the above questions. It is open to anyone interested in learning more about the basics of statistics, experimental design, and the fundamentals of hypothesis testing. The first session will lay out the foundational concepts in statistical hypothesis testing, the second one will concentrate on the practical implementation of some basic hypothesis tests and on performing statistical power analyses in R while the last one will elaborate of principles underlying experimental design.
 
 No background in statistics is required.
 

@@ -18,13 +18,13 @@ Bring your laptop. Instructions on installing Cytoscape will be provided prior t
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Network Analysis and Visualization series](Home#network-analysis-and-visualization). No prior experience required. No prerequisites.
 
 ## Materials
- * [Online Slides](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2023-ucsf.html#/)
+ * [Online Slides](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2023b-ucsf.html#/)
 
 ## Pre-workshop Instructions
 Please go through this pre-workshop checklist _**before**_ the class: 
 
 1. Install the latest version of Cytoscape: 
-   * Download new beta version of 3.10: https://cytoscape-builds.ucsd.edu/cytoscape-builds/Cytoscape-3.10.0/beta1/
+   * Download latest version of 3.10.1: https://cytoscape.org/download.html
    * Launch installer and complete installation
 2. That’s it! You’re ready for the workshop.
 

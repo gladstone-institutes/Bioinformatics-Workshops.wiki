@@ -23,7 +23,7 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 ## Materials
 
 #### Sessions 1-2: 
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/s/gsel8hxoyps1tlc/Sessions_1-2.zip?dl=0).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/26wau4mvb335vwp920mgi/Sessions_1-2.zip?rlkey=os214qakllzzjhc86vwnl89j1&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.

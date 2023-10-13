@@ -23,7 +23,7 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 ## Materials
 
 #### Sessions 1-2: 
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/vzlk4470zjzjndjmgk5tb/Workshop_Oct_2023-scRNAseq-Sessions_1-2.pdf?rlkey=6o8qxq9b4a50ymkjgnut09sxn&dl=0).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/wmrq3trbaqvsk4itdyq6b/Sessions_1-2.zip?rlkey=cah9ddgmcq0yjue1h54uvxxxr&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.

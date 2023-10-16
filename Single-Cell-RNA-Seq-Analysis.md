@@ -30,7 +30,7 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 
 #### Session 3
 1. The slides for this session can be found [here](https://www.dropbox.com/s/iuwetofihy213u9/Sessions_3.pptx?dl=0)
-1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/s/83xur22ywlg2lwr/Session_3.zip?dl=0).
+1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/sh/3g5ztx6xkxpe3br/AACR7EWQQmmJD5TWGVQoEGEwa?dl=0).
 2. Follow the instructions above to unzip this file.
 
 ## Pre-workshop Instructions
@@ -78,7 +78,7 @@ install.packages('ssizeRNA')
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 
-2. Open the “Session3.Rmd” file (download [here](https://www.dropbox.com/s/83xur22ywlg2lwr/Session_3.zip?dl=0)) in RStudio.
+2. Open the “Session3.Rmd” file (download [here](https://www.dropbox.com/scl/fi/q5gqcsltua9c935dlzoxl/Session3.Rmd?rlkey=kfyath3j157x64j8yoop5vsr9&dl=0)) in RStudio.
 3. Press the Knit button.
 
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “Session3.html” in the workshop materials. It may take some time to run through all the steps.

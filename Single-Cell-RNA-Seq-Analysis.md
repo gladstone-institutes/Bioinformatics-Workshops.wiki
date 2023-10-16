@@ -73,7 +73,7 @@ BiocManager::install("SummarizedExperiment")
 install.packages('magrittr')
 install.packages('lme4')
 install.packages('gdata')
-
+install.packages('ssizeRNA')
 ```
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes

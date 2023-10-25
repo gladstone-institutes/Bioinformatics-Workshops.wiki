@@ -48,7 +48,9 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single Cell ATAC-Seq Analysis, Part 2](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-2) 
 
 
-## Whole Genome and Exome Analysis
+## Computational Genomics
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  
+ [Genome-wide Association and Polygenic Risk Score Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Whole-Genome-Sequence-Analysis) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequence Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Whole-Genome-Sequence-Analysis) 
 
 

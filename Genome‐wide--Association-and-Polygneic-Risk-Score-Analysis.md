@@ -1,4 +1,5 @@
 **Description**
+
 After the human reference genome release, genome wide association studies (GWAS) have been performed to quantify the statistical association between common genetic variation and disease outcomes or quantitative traits, risk factors for diseases.
 Thousands of single nucleotide polymorphisms (SNPs) associated with hundreds of risk factors and diseases have been published, but the biological mechanisms underlying most of the diseases are still unknown. 
 

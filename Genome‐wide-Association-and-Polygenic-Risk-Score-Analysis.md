@@ -11,5 +11,5 @@ Is it possible to predict the individual population-wide disease risk?
 These are some of the challenges of the Post-GWAS Era that we will discuss during this two-day workshop. The sessions will alternate foundational concepts of genomics and population genetics and practical analyses using genetic tools to perform genome-wide linear and logistic models, and to visualize the results using a Manhattan and quantile-quantile plots using online resources and R.
 
 ### Learning Path
-![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the Computational Genomics series. No prior experience or prerequisites are required. Understanding of simple statistical concepts and basics of R is required.
+![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the Computational Genomics series. No prior experience is required. Understanding of simple statistical and genetics concepts and R basics is required.
 

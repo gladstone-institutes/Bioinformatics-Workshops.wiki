@@ -45,6 +45,8 @@ install.packages('knitr', dependencies = TRUE)
 
 devtools::install_github("GreenleafLab/chromVARmotifs")
 
+devtools::install_github("immunogenomics/presto")
+
 ```
 5. Restart RStudio.
 6. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.

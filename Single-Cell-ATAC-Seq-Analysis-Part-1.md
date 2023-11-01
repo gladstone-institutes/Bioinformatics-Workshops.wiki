@@ -37,6 +37,8 @@ BiocManager::install("motifmatchr")
 3. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
 4. Install the required packages in RStudio:
 ```
+install.packages(c('Rcpp', 'RcppArmadillo'))
+
 BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 
 install.packages('knitr', dependencies = TRUE)

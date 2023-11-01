@@ -15,7 +15,7 @@ familiarity with R and RStudio (e.g., reading in files, working with lists and d
 ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/advanced.png)&nbsp;&nbsp; This is an advanced workshop building upon the [RNA-Seq Analysis series](Home#rna-seq-analysis). Prior experience with scRNA-seq or bulk RNA-seq is required. See introductory and intermediate workshops in the [RNA-Seq Analysis series](Home#rna-seq-analysis).  
 
 ## Materials
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/4q4y9cvskqxmk5zwktg6n/hands-on.zip?rlkey=1487j2s360uuvosoxgaqq89pb&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.

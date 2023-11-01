@@ -22,12 +22,21 @@ familiarity with R and RStudio (e.g., reading in files, working with lists and d
 
 ## Pre-workshop Instructions
 1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
-2. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
-3. Install the required packages in RStudio:
+2. Install the packages required by ArchR:
 ```
 if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 
+BiocManager::install("CNEr")
+
+BiocManager::install("TFBSTools")
+
+BiocManager::install("motifmatchr")
+
+```
+3. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
+4. Install the required packages in RStudio:
+```
 BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 
 install.packages('knitr', dependencies = TRUE)
@@ -35,11 +44,11 @@ install.packages('knitr', dependencies = TRUE)
 devtools::install_github("GreenleafLab/chromVARmotifs")
 
 ```
-4. Restart RStudio.
-5. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.
-6. Press the Knit button.
-7. Install MACS2 using the instructions [here](https://github.com/macs3-project/MACS/wiki/Install-macs2). This step is not required but good to have. If you face installation issues, please skip this step, you can use the default peak caller from ArchR.
-8. If you have access to Wynton, you can alternatively follow [these instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/edit/master/intro-sc-atac-seq/wynton_launch_instructions.txt) to get ready to run the demo.
+5. Restart RStudio.
+6. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/s/4d4heooz0u9p721/hands-on.zip?dl=0) as explained above) in RStudio.
+7. Press the Knit button.
+8. Install MACS using the instructions [here](https://github.com/macs3-project/MACS/blob/master/docs/INSTALL.md). This step is not required but good to have. If you face installation issues, please skip this step, you can use the default peak caller from ArchR.
+9. If you have access to Wynton, you can alternatively follow [these instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/edit/master/intro-sc-atac-seq/wynton_launch_instructions.txt) to get ready to run the demo.
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes
 

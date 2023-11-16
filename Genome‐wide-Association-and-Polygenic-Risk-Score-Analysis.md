@@ -21,10 +21,13 @@ Unzip the zip file (~900 Mb).
 
 ### Pre-workshop instructions
 Please install [PLINK2](https://www.cog-genomics.org/plink/2.0/) on your laptop 
+1. Download the version from 'binary downloads' session - column 'Development (30 Oct)'
+2. Double click on the zip folder
+3. Click on the unzipped file 'plink2' and click open
 
-## Pre-workshop Instructions
-1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
-2. Install the packages required:
+Please install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
+1. Open Rstudio
+2. Install the package required:
 ```
 install.packages("qqman")
 

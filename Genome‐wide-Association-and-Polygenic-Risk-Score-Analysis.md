@@ -15,8 +15,11 @@ These are some of the challenges of the Post-GWAS Era that we will discuss durin
 
 ### Materials
 There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/nvzbrv636sa5ssk1qn5gj/handson_plink.zip?rlkey=iuppwgdr5zhis2apmksy2l5ce&dl=0).
+
 Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up.
+
 The zip file download should start.
+
 Unzip the zip file (~900 Mb).
 
 ### Pre-workshop instructions

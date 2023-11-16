@@ -16,17 +16,15 @@ These are some of the challenges of the Post-GWAS Era that we will discuss durin
 ### Materials
 There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/nvzbrv636sa5ssk1qn5gj/handson_plink.zip?rlkey=iuppwgdr5zhis2apmksy2l5ce&dl=0).
 
-Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up.
-
-The zip file download should start.
-
-Unzip the zip file (~900 Mb).
+1.Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up.
+2. The zip file download should start.
+3. Unzip the zip file (~900 Mb).
 
 ### Pre-workshop instructions
 Please install [PLINK2](https://www.cog-genomics.org/plink/2.0/) on your laptop 
 1. Download the version from 'binary downloads' session - column 'Development (30 Oct)'
 2. Double click on the zip folder
-3. Click on the unzipped file 'plink2' and click open
+3. Click on the unzipped file 'plink2' and click open 
 
 Please install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
 1. Open Rstudio

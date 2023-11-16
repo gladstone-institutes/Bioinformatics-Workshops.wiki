@@ -13,13 +13,13 @@ These are some of the challenges of the Post-GWAS Era that we will discuss durin
 ### Learning Path
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the Computational Genomics series. No prior experience is required. Understanding of simple statistical and genetics concepts and R basics is required.
 
-###Materials
-There is a zip file with code and data at [this link]().
+### Materials
+There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/nvzbrv636sa5ssk1qn5gj/handson_plink.zip?rlkey=iuppwgdr5zhis2apmksy2l5ce&dl=0).
 Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up.
 The zip file download should start.
 Unzip the zip file.
 
-###Pre-workshop instructions
+### Pre-workshop instructions
 Please install [PLINK2] (https://www.cog-genomics.org/plink/2.0/) on your laptop 
 
 ## Pre-workshop Instructions

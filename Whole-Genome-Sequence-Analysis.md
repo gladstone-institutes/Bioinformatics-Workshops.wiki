@@ -3,7 +3,7 @@ This course will be both theoretical and hands-on. We will learn the main tools 
 
 ### Learning Path
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Computational Genomics series](Home#computational-genomics). Prior experience with command-line programming is required. See introductory workshop:
- * [Introduction to Unix Command Line](../wiki/Introduction-to-Unix-Command-Line)
+ * [Introduction to Unix Command Line](../wiki/Unix-Command-Line)
 
 ## Materials
 

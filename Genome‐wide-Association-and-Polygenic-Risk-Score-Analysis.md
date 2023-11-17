@@ -18,13 +18,18 @@ There is a zip file with code and data at [this link](https://www.dropbox.com/sc
 
 1. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up.
 2. The zip file download should start.
-3. Unzip the zip file (~900 Mb).
+3. Unzip the zip folder (handson_plink ~900 Mb).
+4. Please move the handson_plink/ folder to Desktop or to a preferred location
 
 ### Pre-workshop instructions
 Please install [PLINK2](https://www.cog-genomics.org/plink/2.0/) on your laptop 
-1. Download the version from 'binary downloads' session - column 'Development (30 Oct)'
-2. Double click on the zip folder
-3. Click on the unzipped file 'plink2' and click open 
+1. Download the version based on your OS from 'binary downloads' session - column 'Development (30 Oct)'
+2. Double click on the zip folder - if asked about opening an app from an unidentified developer, please click 'open'
+3. Click on the unzipped executable file 'plink2' and click open.
+4. Please copy plink2 executable file to ~/Desktop/handson_plink/ (or preferred location) 
+
+Please note that the hands-ons part has only been tested on macs or linux machines.
+
 
 Please install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
 1. Open Rstudio

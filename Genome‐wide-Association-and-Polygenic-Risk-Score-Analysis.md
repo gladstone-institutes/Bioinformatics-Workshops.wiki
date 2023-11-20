@@ -15,6 +15,7 @@ These are some of the challenges of the Post-GWAS Era that we will discuss durin
 
 ### Outline
 Day1: Genetic concepts and demo I: genotypes QC, population stratification and visualization
+
 Day2: Methodology concepts and demo II: GWAS for qt and binary traits, visualization and PRS estimation
 
 ### Materials
@@ -27,6 +28,7 @@ There is a zip file with code and data at [this link](https://www.dropbox.com/sc
 
 The folder include scripts and input files the we will be using in both session:
 Day 1: step01 and step02
+
 Day2: step03 through step06
 
 ### Pre-workshop instructions

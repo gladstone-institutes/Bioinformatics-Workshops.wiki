@@ -14,9 +14,9 @@ These are some of the challenges of the Post-GWAS Era that we will discuss durin
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the Computational Genomics series. No prior experience is required. Understanding of simple statistical and genetics concepts and bash/R basics is required.
 
 ### Outline
-Day1: Genetic concepts and demo I: genotypes QC, population stratification and visualization
+Day1: Genetic concepts and demo I: genotypes QC, population stratification and visualization.
 
-Day2: Methodology concepts and demo II: GWAS for qt and binary traits, visualization and PRS estimation
+Day2: Methodology concepts and demo II: GWAS for qt and binary traits, visualization and PRS estimation.
 
 ### Materials
 There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/nvzbrv636sa5ssk1qn5gj/handson_plink.zip?rlkey=iuppwgdr5zhis2apmksy2l5ce&dl=0).
@@ -27,13 +27,15 @@ There is a zip file with code and data at [this link](https://www.dropbox.com/sc
 4. Please move the handson_plink/ folder to Desktop or to a preferred location
 
 The folder include scripts and input files the we will be using in both session:
+
 Day 1: step01 and step02
 
 Day2: step03 through step06
 
 ### Pre-workshop instructions
-The demo will use PLINK2 command line and simple R scripts
-Please note that the hands-ons part has only been tested on macs or linux machines
+The demo will use PLINK2 command line and simple R scripts.
+
+Please note that the hands-ons part has only been tested on macs or linux machines.
 
 Please install [PLINK2](https://www.cog-genomics.org/plink/2.0/) on your laptop 
 1. Download the version based on your OS from 'binary downloads' session - column 'Development (30 Oct)'
@@ -47,11 +49,9 @@ Please install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com
 2. Install the package required:
 ```
 install.packages("qqman")
-
 ```
 3. Verify the qqman installation
 ```
 library("qqman")
-
 ```
 No error/warning message

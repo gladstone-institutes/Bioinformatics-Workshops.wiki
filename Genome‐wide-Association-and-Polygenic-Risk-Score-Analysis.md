@@ -14,7 +14,6 @@ These are some of the challenges of the Post-GWAS Era that we will discuss durin
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the Computational Genomics series. No prior experience is required. Understanding of simple statistical and genetics concepts and bash/R basics is required.
 
 ### Outline
-
 Day1: Genetic concepts and demo I: genotypes QC, population stratification and visualization
 Day2: Methodology concepts and demo II: GWAS for qt and binary traits, visualization and PRS estimation
 

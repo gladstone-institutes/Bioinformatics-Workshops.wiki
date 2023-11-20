@@ -24,6 +24,7 @@ There is a zip file with code and data at [this link](https://www.dropbox.com/sc
 2. The zip file download should start.
 3. Unzip the zip folder (handson_plink ~900 Mb).
 4. Please move the handson_plink/ folder to Desktop or to a preferred location
+
 The folder include scripts and input files the we will be using in both session:
 Day 1: step01 and step02
 Day2: step03 through step06

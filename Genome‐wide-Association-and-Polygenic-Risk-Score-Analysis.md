@@ -19,7 +19,7 @@ Day1: Genetic concepts and demo I: genotypes QC, population stratification and v
 Day2: Methodology concepts and demo II: GWAS for qt and binary traits, visualization and PRS estimation.
 
 ### Materials
-There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/nvzbrv636sa5ssk1qn5gj/handson_plink.zip?rlkey=iuppwgdr5zhis2apmksy2l5ce&dl=0).
+There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/yu1ppu6ohiiheul98jd11/handson_plink.zip?rlkey=ali405k5no6e96b66omclexez&dl=0).
 
 1. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up.
 2. The zip file download should start.

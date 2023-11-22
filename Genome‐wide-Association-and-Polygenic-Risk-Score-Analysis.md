@@ -54,4 +54,4 @@ install.packages("qqman")
 ```
 library("qqman")
 ```
-No error/warning message
+No error/warning message returned

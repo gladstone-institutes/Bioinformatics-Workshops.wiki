@@ -38,7 +38,7 @@ The demo will use PLINK2 command line and simple R scripts.
 Please note that the hands-ons part has only been tested on macs or linux machines.
 
 Please install [PLINK2](https://www.cog-genomics.org/plink/2.0/) on your laptop 
-1. Download the version based on your OS from 'binary downloads' session - column 'Development (30 Oct)'
+1. Download the version based on your OS from 'binary downloads' session - column 'Development (21 Nov)'
 2. Double click on the zip folder - if asked about opening an app from an unidentified developer, please click 'open'
 3. Click on the unzipped executable file 'plink2' and click open.
 4. Please copy plink2 executable file to ~/Desktop/handson_plink/ (or preferred location) 

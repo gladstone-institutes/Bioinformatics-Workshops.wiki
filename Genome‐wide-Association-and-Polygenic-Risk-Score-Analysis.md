@@ -21,7 +21,7 @@ Day2: Methodology concepts and demo II: GWAS for qt and binary traits, visualiza
 ### Materials
 The slides are [here](https://www.dropbox.com/scl/fi/o9bo200s6mc4c7xj0zc7t/Workshop-GWAS-and-polygenic-risk-score-2023.pdf?rlkey=8qxt79zwd3odp3jnu8lwz7ixr&dl=0).
 
-There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/yu1ppu6ohiiheul98jd11/handson_plink.zip?rlkey=ali405k5no6e96b66omclexez&dl=0).
+There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/ap6z2gwcf0bk783ocyiv2/handson_plink.zip?rlkey=fh19njd02pgpdbaqkfjavrljy&dl=0).
 
 1. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up.
 2. The zip file download should start.

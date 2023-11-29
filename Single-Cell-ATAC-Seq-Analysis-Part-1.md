@@ -16,7 +16,7 @@ familiarity with R and RStudio (e.g., reading in files, working with lists and d
 
 ## Materials
 
-The slides for Part1: Session 1 and 2 are [here]().
+The slides for Part1: Session 1 and 2 are [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-sc-atac-seq/Introduction%20to%20scATAC-seq%20data%20analysis%20with%20ArchR%20-%20Dec%204%20-5.pdf).
 
 1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/4q4y9cvskqxmk5zwktg6n/hands-on.zip?rlkey=1487j2s360uuvosoxgaqq89pb&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 

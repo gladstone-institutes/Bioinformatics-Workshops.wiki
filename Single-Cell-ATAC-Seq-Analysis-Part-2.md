@@ -24,14 +24,16 @@ Note: The download materials for this workshop are huge. Please make sure you ha
 2. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
 3. Install the required packages in RStudio:
 ```
-if (!require("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
+BiocManager::install(version = "3.17", force=TRUE)
 BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 install.packages('knitr', dependencies = TRUE)
+install.packages("hdf5r")
 install.packages('Seurat')
 install.packages('tidyverse')
 install.packages('patchwork')
 install.packages('magrittr')
+install.packages("Matrix", type = "source")
+install.packages("irlba", type = "source")
 devtools::install_github("GreenleafLab/chromVARmotifs")
 ```
 4. Restart RStudio.

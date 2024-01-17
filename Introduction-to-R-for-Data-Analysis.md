@@ -31,7 +31,7 @@ Click [here](https://www.dropbox.com/sh/lbjc8zvhb7tbhkz/AADycEJgN3ZX_6NzJyq2T35G
 
 ## Pre-workshop Instructions
 
-Before the workshop, follow the instructions in sections 1.1 and 1.2 on [this](https://intro2r.com/install_r.html) page to install R and RStudio on your computer.
+Before the workshop, complete [lesson 0](https://natalie-elphick.shinyapps.io/lesson_0/#section-introduction) to install R, RStudio, and the required packages. Please email the instructor if you have any questions or issues.
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

@@ -2,8 +2,8 @@
 This course will be both theoretical and hands-on. We will learn the main tools used to do the alignment, variant calling, annotation, and visualization. We will start with raw FASTQ reads and get to annotated variants (VCF files).
 
 ### Learning Path
-![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Whole Genome and Exome Analysis series](Home#whole-genome-and-exome-analysis). Prior experience with command-line programming is required. See introductory workshop:
- * [Introduction to Unix Command Line](../wiki/Introduction-to-Unix-Command-Line)
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [Computational Genomics series](Home#computational-genomics). Prior experience with command-line programming is required. See introductory workshop:
+ * [Introduction to Unix Command Line](../wiki/Unix-Command-Line)
 
 ## Materials
 

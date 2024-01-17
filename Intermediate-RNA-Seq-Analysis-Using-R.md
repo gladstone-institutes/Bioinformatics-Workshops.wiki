@@ -7,11 +7,44 @@ The learning objectives for this workshop include: 1) How to go from a matrix of
 
 ## Materials
 
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq//2022Sept_intermediatRNAseq.zip) to download the materials and the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/Intermediate_RNA-seq_091322.pdf).
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2023Sep_intermediatRNAseq.zip) to download the materials and the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/Intermediate%20RNA-seq%20data%20analysis%20using%20R%20-%20Fall%202023.pdf).
 
 ## Pre-workshop Instructions
 
 Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
+Follow this instructions:
+1. Open Rstudio
+2. Enter the commands below to install the required packages. 
+
+install.packages("magrittr")
+
+install.packages("statmod") 
+
+install.packages("BiocManager")
+
+BiocManager::install("edgeR")
+
+BiocManager::install("org.Mm.eg.db")
+
+install.packages("tidyverse")
+
+install.packages("ggplot2")
+
+
+3. Verify the correct installation uploading the library with library(package_name)
+
+
+library(magrittr)
+
+library(statmod)
+
+library(edgeR)
+
+library(org.Mm.eg.db)
+
+library(tidyverse)
+
+library(ggplot2)
 
 ## Online Learning
 

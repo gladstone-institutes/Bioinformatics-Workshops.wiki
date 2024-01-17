@@ -21,13 +21,13 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 
 ## Statistics for Biologists
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Introduction to Experimental Design and Hypothesis Testing](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Experimental-Design-and-Hypothesis-testing) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Statistics of Enrichment Analyses Methods](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Statistics-of-Enrichment-Analyses-Methods) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Statistics of Enrichment Analysis Methods](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Statistics-of-Enrichment-Analysis-Methods) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to Linear Mixed Effects Models](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Linear-Mixed-Effects-Modeling)
 
 ## Computer Skills for Data Science
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Unix command line - part I](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Unix-Command-Line) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Advanced Unix command line - part II](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Unix-Command-Line)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using git and GitHub](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Using-Git-and-GitHub)
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Unix Command Line - part I](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Unix-Command-Line) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Advanced Unix Command Line - part II](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Unix-Command-Line)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using Git and GitHub](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Using-Git-and-GitHub)
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Working-on-Wynton-HPC) 
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [Working with Biomedical Graph Databases](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Working-with-Biomedical-Graph-Databases)
 
@@ -35,20 +35,21 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Machine Learning](../wiki/Machine-Learning)
 
 ## Data Analysis Using R
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for data analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for data visualization](../wiki/Intermediate-R-for-Data-Visualization) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for Data Analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for Data Visualization](../wiki/Intermediate-R-for-Data-Visualization) 
 
 ## RNA-Seq Analysis
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-RNA-Seq-Analysis)
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate RNA-Seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Intermediate-RNA-Seq-Analysis-Using-R) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell RNA-Seq analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-RNA-Seq-Analysis) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single Cell RNA-Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-RNA-Seq-Analysis) 
 
 ## ATAC-Seq Analysis
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis Part 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-1) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single cell ATAC-Seq analysis Part 2](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-2) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single Cell ATAC-Seq Analysis, Part 1](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-1) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single Cell ATAC-Seq Analysis, Part 2](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-ATAC-Seq-Analysis-Part-2) 
 
 
-## Whole Genome and Exome Analysis
+## Computational Genomics
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Genome-wide Association and Polygenic Risk Score Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Genome%E2%80%90wide-Association-and-Polygenic-Risk-Score-Analysis) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequence Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Whole-Genome-Sequence-Analysis) 
 
 

@@ -14,7 +14,7 @@ This hands-on workshop will provide an introduction to integrating single-cell A
 
 ## Materials
 Note: The download materials for this workshop are huge. Please make sure you have ~10-15 GB of free space on your computer before downloading these materials.
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/s/tvc1yapr3znttff/hands-on.zip?dl=0).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/088v2hhpv0b050ee9unjw/hands-on.zip?rlkey=2k50r84yzw3vqc1u2p2wsb15l&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.
@@ -24,18 +24,20 @@ Note: The download materials for this workshop are huge. Please make sure you ha
 2. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
 3. Install the required packages in RStudio:
 ```
-if (!require("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
+BiocManager::install(version = "3.17", force=TRUE)
 BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 install.packages('knitr', dependencies = TRUE)
+install.packages("hdf5r")
 install.packages('Seurat')
 install.packages('tidyverse')
 install.packages('patchwork')
 install.packages('magrittr')
+install.packages("Matrix", type = "source")
+install.packages("irlba", type = "source")
 devtools::install_github("GreenleafLab/chromVARmotifs")
 ```
 4. Restart RStudio.
-5. Open the “1_preprocess_scRNAseqdata.Rmd” file (download [here](https://www.dropbox.com/s/tvc1yapr3znttff/hands-on.zip?dl=0) as explained above) in RStudio.
+5. Open the “1_preprocess_scRNAseqdata.Rmd” file (download [here](https://www.dropbox.com/scl/fi/088v2hhpv0b050ee9unjw/hands-on.zip?rlkey=2k50r84yzw3vqc1u2p2wsb15l&dl=0) as explained above) in RStudio.
 6. Press the Knit button.
 7. Repeat steps 5-6 for "2_create_arrow_files_scATACseqdata.Rmd" and "3_ArchR_analysis_scATACseqdata.Rmd".
 

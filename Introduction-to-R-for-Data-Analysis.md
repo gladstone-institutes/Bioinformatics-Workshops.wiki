@@ -27,7 +27,7 @@ No background in statistics or computing is necessary. Bring your laptop with R
 
 ## Materials
 
-Click [here](https://www.dropbox.com/sh/lbjc8zvhb7tbhkz/AADycEJgN3ZX_6NzJyq2T35Ga?dl=0) to download the workshop materials.
+Click [here](https://www.dropbox.com/scl/fi/cvcdg8oi6ii6kix5fdqy4/Intro_to_R_workshop_materials.zip?rlkey=bfhp884w0zgdexms8yl6vjiau&dl=1) to download the workshop materials.
 
 ## Pre-workshop Instructions
 
@@ -37,9 +37,11 @@ Before the workshop, complete [lesson 0](https://natalie-elphick.shinyapps.io/le
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Download the [materials](https://www.dropbox.com/sh/lbjc8zvhb7tbhkz/AADycEJgN3ZX_6NzJyq2T35Ga?dl=0). 
+1. Download the [materials](https://www.dropbox.com/scl/fi/cvcdg8oi6ii6kix5fdqy4/Intro_to_R_workshop_materials.zip?rlkey=bfhp884w0zgdexms8yl6vjiau&dl=1). 
 
-2. Inside the downloaded folder is a PDF slide deck that describes some of the essential terms and concepts. Please go through these and do the exercises using the .R and .Rmd files, refering back to the slides at the end of each exercise. Note that direct copying from slides to RStudio may result in errors because of formatting differences.   
+2. Slides for [Part 1](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R_data_analysis_part_1.html)
+
+3. Slides for [Part 2](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R_data_analysis_part_2.html)
 
 ## Additional recommended materials for online learning
 

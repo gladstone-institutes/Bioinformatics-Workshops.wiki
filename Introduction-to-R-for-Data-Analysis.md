@@ -27,7 +27,7 @@ No background in statistics or computing is necessary. Bring your laptop with R
 
 ## Materials
 
-Click [here](https://www.dropbox.com/scl/fi/cvcdg8oi6ii6kix5fdqy4/Intro_to_R_workshop_materials.zip?rlkey=bfhp884w0zgdexms8yl6vjiau&dl=1) to download the workshop materials.
+Click [here](https://www.dropbox.com/scl/fi/b2gbsws4iqeuy80saz1ih/Intro_to_R_workshop_materials.zip?rlkey=li6xfuxva1np5ryoq03dgrc49&dl=1) to download the workshop materials.
 
 ## Pre-workshop Instructions
 
@@ -37,7 +37,7 @@ Before the workshop, complete [lesson 0](https://natalie-elphick.shinyapps.io/le
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Download the [materials](https://www.dropbox.com/scl/fi/cvcdg8oi6ii6kix5fdqy4/Intro_to_R_workshop_materials.zip?rlkey=bfhp884w0zgdexms8yl6vjiau&dl=1). 
+1. Download the [materials](https://www.dropbox.com/scl/fi/b2gbsws4iqeuy80saz1ih/Intro_to_R_workshop_materials.zip?rlkey=li6xfuxva1np5ryoq03dgrc49&dl=1). 
 
 2. Slides for [Part 1](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R_data_analysis_part_1.html)
 

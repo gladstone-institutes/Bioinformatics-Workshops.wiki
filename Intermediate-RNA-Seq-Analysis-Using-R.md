@@ -7,7 +7,7 @@ The learning objectives for this workshop include: 1) How to go from a matrix of
 
 ## Materials
 
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2024Feb_intermediatRNAseq.zip) to download the materials and the [slides](https://docs.google.com/presentation/d/1EVISn1-NftVEPL2a6oEh6OjsYWWaEDK-g8sDMno5tMA/edit#slide=id.g267204b358d_1_50).
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2024Feb_intermediatRNAseq.zip) to download the materials and the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/Intermediate%20RNA-seq%20data%20analysis%20using%20R%20-%20Feb%202024.pdf).
 
 ## Pre-workshop Instructions
 

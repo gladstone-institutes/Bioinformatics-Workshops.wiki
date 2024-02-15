@@ -1,9 +1,9 @@
 ### Description
 Why do we perform experiments? What conclusions would we like to be able to draw from these experiments? Who are we trying to convince? How does the “magic” of statistics help us reach conclusions? 
 
-As we attempt to make discoveries, we test new hypotheses using experimental data and hope that a sceptical and discerning person would start to believe the claims we make. Hypothesis testing, a branch of statistics, is a step we can rely on to bolster our claims. 
+As we attempt to make discoveries, we test new hypotheses using experimental data and hope that a skeptical and discerning person would start to believe the claims we make. Hypothesis testing, a branch of statistics, is a step we can rely on to bolster our claims. 
 
-This 3 days talk, by Reuben Thomas and Michela Traglia of the Bioinformatics Core, is open to anyone interested in learning how the concepts underlying statistics inform effective design of your experiments and enable the objective testing of different scientific hypotheses of interest. You will gain a fundamental understanding of common hypothesis-testing concepts and terms, such as null hypothesis, alternative hypothesis, type I error, type II error, p-value, and power.
+This 3-day workshop is open to anyone interested in learning how the concepts underlying statistics inform effective design of your experiments and enable the objective testing of different scientific hypotheses of interest. You will gain a fundamental understanding of common hypothesis-testing concepts and terms, such as null hypothesis, alternative hypothesis, type I error, type II error, p-value, and power.
 
 No background in statistics is required.
 

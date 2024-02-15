@@ -1,7 +1,7 @@
 # Gladstone Bioinformatics Workshops
-All training materials are free to use by anyone at any time. Instructors regularly present these workshops at Gladstone and the UCSF Mission Bay Campus. Follow these links for upcoming [Gladstone](https://gladstone.org/connect/events) and [Bakar](https://bakarinstitute.ucsf.edu/events/) sponsored events.
+All training materials are free to use by anyone at any time. Instructors regularly present these workshops at Gladstone and the UCSF Mission Bay Campus. Follow Gladstone's [Data Science Training Program](https://gladstone.org/events?series=data-science-training-program) for upcoming events.
 
-![sponsors](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/gladstone_bakar.jpeg)
+![sponsors](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/BCworkshops_logo_blue.png)
 
 # Learning Paths
 Explore these curated sets of workshops to find the right path for you. Note that intermediate and advanced workshops require completion of earlier workshops before enrolling.

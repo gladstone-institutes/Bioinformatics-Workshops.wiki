@@ -1,7 +1,7 @@
 ### Description
 Knowing how to use the command line of your computer can save you a lot of time. In these workshops, you will learn how to navigate the Unix terminal, process files, set permissions, etc. The only thing you need is a Mac or Linux laptop (you can use Windows if you can’t access a Linux machine).   
 
-Part 1 (Introductory):
+Part I (Introductory):
 - What is the command line?   
 - Navigating the file system
 - Installing software
@@ -10,7 +10,7 @@ Part 1 (Introductory):
 - Manipulating and searching text files 
 
 
-Part 2 (Intermediate):
+Part II (Intermediate):
 - File Compression/decompression
 - System variables
 - Shell scripting
@@ -23,14 +23,14 @@ Part 2 (Intermediate):
 The two workshops in this series are divided into novice and intermediate/advanced.
 
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)
-* **Part 1 (Introductory)**
+* **Part I (Introductory)**
 
 This is an introductory workshop in the [Computer Skills series](Home#computer-skills-for-data-science). No prior experience required. No prerequisites. Click [here](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix_Part_1.html) to access the workshop slides.
 
 
 
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)
-* **Part 2 (Intermediate/Advanced)** 
+* **Part II (Intermediate)** 
 
 The second part will cover more advanced commands and shell scripting. This workshop is intended for those who have completed the Introductory workshop. Click [here](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix_Part_2.html) to access the workshop slides.
 

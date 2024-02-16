@@ -1,7 +1,7 @@
 ### Description
 We commonly work on experiments involving repeated measures. Examples include responses measured in cellular assays where the repeated measures may occur over multiple experimental batches, multiple plates, multiple wells within a plate etc. Data derived from behavior of mice assayed over consecutive trials would be another example of experiments involving repeated measures. The distinctions between biological and technical replicates become less clear in these scenarios. Standard statistical tests like t-tests, ANOVA are not applicable. Instead it requires the use of more sophisticated approaches, such as Linear Mixed Effect Modeling. 
 
-In this course, we will go over the motivation for the use of these models, the underlying description and assumptions behind them, example scenarios where they can be used and code going over the implementation and interpretation of these models in R.  
+In this course, we will go over the motivation for the use of these models, the underlying description and assumptions behind them, example scenarios and code using R.  
 
 ## Materials
 We will go over [these slides](https://www.dropbox.com/s/jl9brklidqtv9oc/intro-linear-mixed-effects-models.pptx?dl=0) during the workshop. The code used to fit the various linear mixed effects models discussed in the slides is in this [RMarkdown file](https://www.dropbox.com/s/qc2vb9wbsdq8v1z/LMM.Rmd?dl=0) and the corresponding "knitted" html version is [here](https://www.dropbox.com/s/dy9ydb1ypt7cfqc/LMM.html?dl=0). 

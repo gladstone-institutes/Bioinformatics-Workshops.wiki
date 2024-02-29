@@ -13,7 +13,7 @@ Prerequisites: You should already be familiar with Cytoscape and the fundamental
  * [Introduction to Cytoscape and Network Biology](../wiki/Introduction-to-Cytoscape-and-Network-Biology)
 
 ## Materials
-* [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2023b-ucsf.html#/)
+* [Online slides](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2024-ucsf.html#/)
 
 ## Pre-workshop Instructions
 Please go through this pre-workshop checklist _**before**_ the class: 

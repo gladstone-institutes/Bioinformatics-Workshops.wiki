@@ -39,17 +39,31 @@ The second part will cover more advanced commands and shell scripting. This work
 
 **Mac/Linux**   
 
-No need to install anything, these operating systems are UNIX based. To open your terminal on your Mac, just press Cmd + Space and type "terminal". On Linux just press Ctrl+Alt+T.
-
-![Terminals](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/Unix_Mac_terminal.png)   
+- No need to install anything, these operating systems are UNIX based. 
+- To open your terminal on your Mac, just press Cmd + Space and type "terminal". On Linux just press Ctrl+Alt+T.
+- This workshop will be taught using the bash shell. 
+- Check which shell your terminal is set to by typing `echo $0` and pressing enter/return.
+- If it is not set to bash, you can change it by typing `chsh -s /bin/bash` and pressing enter/return. You will need to restart your terminal for the changes to take effect.
 
 **Windows**  
 
-Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line. This allows you to run a virtual machine on your PC that runs the Ubuntu OS. Follow the instructions on [this page](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview) to install WSL2 on your PC, step 5 is optional. If you run into any issues, contact us at the emails on the bottom of this page. 
+Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line. This allows you to run a virtual machine on your PC that runs the Ubuntu OS (UNIX based).
+
+- Open the Microsoft Store and search for "Ubuntu 22.04.3 LTS".
+- Click on the "Ubuntu 22.04.3 LTS" app and click "Get" to install it.
+- Once installed, click "Launch" to open the Ubuntu terminal.
+- You will be prompted to create a username and password for your Ubuntu account (can be different from your Windows user account).
+- Open the app to access terminal
+- Open the properties of the Ubuntu terminal by right clicking on the title bar and selecting "Properties".
+- In the "Options" tab, check the box next to "Use Ctrl+Shift+C/V as Copy/Paste" and click OK.
+- Note that copy and paste in the Ubuntu terminal is done using Ctrl+Shift+C and Ctrl+Shift+V, respectively.
+- You are now ready to use the UNIX command line on your Windows machine.
+
+If you run into any issues, contact us at the emails on the bottom of this page. 
 
 
 ## Online Learning
-You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides (avoid copying and pasting which can cause errors). Type each command in your terminal and press "enter"/"return".
+You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides. Type each command in your terminal and press enter/return.
 
 If you have any questions, please contact Natalie Elphick (natalie.elphick@gladstone.ucsf.edu) or the Bioinformatics Core (bioinformatics@gladstone.ucsf.edu).
 

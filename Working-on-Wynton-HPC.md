@@ -14,14 +14,22 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 
 ## Materials
 
-* [Online Slides for introductory tour and Q&A](https://docs.google.com/presentation/d/12vTdCAqvJ1YddSaEzmL9lP0kTRF00tNxuQHvG5DtDbA/edit?usp=sharing)
-* [Wynton tutorials](https://github.com/ucsf-wynton/tutorials/wiki)
-* [Additional Wynton docs](https://wynton.ucsf.edu/hpc/get-started/access-cluster.html)
+- [Part 1 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton_Part_1.html)
+- [Part 2 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton_Part_2.html)
+- [Official Wynton Website](https://wynton.ucsf.edu)
 
 ## Pre-workshop Instructions
- 1. Make sure you have a [Wynton account and can log in](https://github.com/ucsf-wynton/tutorials/wiki/Getting-Started#getting-a-wynton-hpc-account)
+1. Follow the instructions at this link to create a Wynton account if you do not have one:
+https://wynton.ucsf.edu/hpc/about/join.html
+
+**Note: You must put your PI or supervisor as the approver. If you are unsure of who to list as your approver please contact [Wynton support](https://wynton.ucsf.edu/hpc/support/index.html) directly.**
+
+2. To ensure that you can connect to Wynton during the workshop:
+
+-   Connect to the UCSF or Gladstone VPNs. For additional information, please contact your IT department.
+-   [Enable 2 factor authentication](https://wynton.ucsf.edu/hpc/get-started/duo-signup.html) on Wynton if you are using the Gladstone VPN. If you have the UCSF VPN set up then 2FA is already enabled.
+
 
 ## Online Learning
-The bulk of the material is hosted on the UCSF-Wynton tutorials wiki. You can navigate multiple pages of documentation, starting from https://github.com/ucsf-wynton/tutorials/wiki
-
-You can find additional Wynton documentation by starting at https://wynton.ucsf.edu/hpc/get-started/access-cluster.html
+- [Official Wynton Documentation](https://wynton.ucsf.edu/hpc/index.html)
+- Please see the slides for additional resources

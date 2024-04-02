@@ -10,7 +10,7 @@ This workshop introduces biologists to functional enrichment analysis of high-th
 * [Presentation Slides](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit?usp=sharing)
 * [Functional Enrichment Analysis Tools overview](https://cytoscape.org/cytoscape-tutorials/protocols/functional-enrichment-analysis/#/title). This is also linked to in the Presentation Slides.
 * [Hands-on instructions](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit#slide=id.p15)
-* [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/ExampleData.zip) (Follow link, click "Download" or "View raw" to download folder).
+* [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-pathway-analysis/ExampleData.zip)
 
 ## Pre-workshop Instructions
 

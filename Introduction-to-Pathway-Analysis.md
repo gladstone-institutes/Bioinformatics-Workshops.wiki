@@ -14,8 +14,8 @@ This workshop introduces biologists to functional enrichment analysis of high-th
 
 ## Pre-workshop Instructions
 
-* Download the [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-pathway-analysis/ExampleData.zip) (Follow the link, click "Download" or "View raw" to download folder).
-* For the Interactive Enrichment Analysis tool, [Install the latest versions of R and RStudio](https://posit.co/download/rstudio-desktop/). 
+* Download the [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-pathway-analysis/ExampleData.zip)
+* For the Interactive Enrichment Analysis tool, [Install the latest versions of R and RStudio](https://posit.co/download/rstudio-desktop/) 
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

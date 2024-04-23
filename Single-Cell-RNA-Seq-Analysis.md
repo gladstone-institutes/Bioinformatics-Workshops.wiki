@@ -37,22 +37,29 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 
 #### Sessions 1-2
 1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
-2. Install [tidyverse](https://www.tidyverse.org/packages/) in RStudio:
-
+2. Install the below packages in RStudio:
 ```
+# Install tidyverse (https://www.tidyverse.org/packages/) 
 install.packages("tidyverse")
 library(tidyverse)
-```
 
-3. Install [Seurat](https://satijalab.org/seurat/install.html#cran) in RStudio:
-```
+# Install Seurat (https://satijalab.org/seurat/install.html#cran)
 install.packages('Seurat')
 library(Seurat)
-```
-Note: If you see a warning about installing from source, respond with ‘y’ for yes
 
-4. Open the “hands_on_component.Rmd” file (download [here](https://www.dropbox.com/s/gsel8hxoyps1tlc/Sessions_1-2.zip?dl=0)) in RStudio.
-5. Press the Knit button.
+# Note: If you see a warning about installing from source, respond with ‘y’ for yes
+
+# Install sctransform from CRAN
+install.packages("sctransform")
+library(sctransform)
+
+# Install patchwork from CRAN
+install.packages('patchwork')
+library(patchwork)
+```
+
+3. Open the “hands_on_component.Rmd” file (download [here](https://www.dropbox.com/scl/fi/skewf2wzz9e500u4rbahr/Sessions_1-2_hands_on_materials.zip?rlkey=r9t2z5htlzwnr6reu2mn5ufr5&dl=0)) in RStudio.
+4. Press the Knit button.
 
 If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
 

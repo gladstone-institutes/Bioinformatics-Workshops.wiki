@@ -23,6 +23,7 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 ## Materials
 
 #### Sessions 1-2: 
+The slides are [here] (https://www.dropbox.com/s/tizytow4zon0b2f/Workshop_April_2024_%20scRNAseq%20-%20Sessions_1-2.pdf?dl=0) .
 1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/skewf2wzz9e500u4rbahr/Sessions_1-2_hands_on_materials.zip?rlkey=r9t2z5htlzwnr6reu2mn5ufr5&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 

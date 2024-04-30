@@ -30,7 +30,7 @@ The slides are [here](https://www.dropbox.com/s/tizytow4zon0b2f/Workshop_April_2
 4. Unzip the zip file.
 
 #### Session 3
-1. The slides for this session can be found [here](https://www.dropbox.com/s/iuwetofihy213u9/Sessions_3.pptx?dl=0)
+1. The slides for this session can be found [here](https://www.dropbox.com/scl/fi/1a2c0lgdhvsrxobgjqjcc/Sessions_3.pptx?rlkey=d0nan1bm2fgurb6a4ectukcjt&dl=1)
 1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/sh/3g5ztx6xkxpe3br/AACR7EWQQmmJD5TWGVQoEGEwa?dl=0).
 2. Follow the instructions above to unzip this file.
 

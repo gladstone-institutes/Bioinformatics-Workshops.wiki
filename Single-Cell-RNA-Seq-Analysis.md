@@ -63,6 +63,7 @@ if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 
 BiocManager::install("glmGamPoi")
+
 ```
 
 3. Open the “hands_on_component.Rmd” file (download [here](https://www.dropbox.com/scl/fi/skewf2wzz9e500u4rbahr/Sessions_1-2_hands_on_materials.zip?rlkey=r9t2z5htlzwnr6reu2mn5ufr5&dl=0)) in RStudio.
@@ -80,6 +81,7 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
 
 BiocManager::install("muscat")
 BiocManager::install("SummarizedExperiment")
+BiocManager::install("harmony")
 ```
 2. Install the following R packages
 

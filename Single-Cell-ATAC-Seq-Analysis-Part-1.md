@@ -48,9 +48,15 @@ BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 
 install.packages('knitr', dependencies = TRUE)
 
+require(devtools)
+
 devtools::install_github("GreenleafLab/chromVARmotifs")
 
 devtools::install_github("immunogenomics/presto")
+
+# install ggplot2 version 3.4.4 
+# newer versions of ggplot2 are not compatible with ArchR package
+install_version("ggplot2", version = "3.4.4", repos = "http://cran.us.r-project.org") 
 
 ```
 5. Restart RStudio.

@@ -24,7 +24,7 @@ Note: The download materials for this workshop are huge. Please make sure you ha
 2. Install ArchR in RStudio using the instructions [here](https://www.archrproject.com//index.html).
 3. Install the required packages in RStudio:
 ```
-BiocManager::install(version = "3.17", force=TRUE)
+BiocManager::install(version = "3.19", force=TRUE)
 BiocManager::install("BSgenome.Hsapiens.UCSC.hg38")
 install.packages('knitr', dependencies = TRUE)
 install.packages("hdf5r")
@@ -34,7 +34,10 @@ install.packages('patchwork')
 install.packages('magrittr')
 install.packages("Matrix", type = "source")
 install.packages("irlba", type = "source")
+require(devtools)
 devtools::install_github("GreenleafLab/chromVARmotifs")
+# install ggplot2 version 3.4.4 newer versions of ggplot2 are not compatible with ArchR package
+install_version("ggplot2", version = "3.4.4", repos = "http://cran.us.r-project.org") 
 ```
 4. Restart RStudio.
 5. Open the “1_preprocess_scRNAseqdata.Rmd” file (download [here](https://www.dropbox.com/scl/fi/088v2hhpv0b050ee9unjw/hands-on.zip?rlkey=2k50r84yzw3vqc1u2p2wsb15l&dl=0) as explained above) in RStudio.

@@ -21,16 +21,16 @@ No background in statistics is required.
 ## Pre-workshop Instructions
 Please download the materials for this workshop
 Please open Rstudio and install the following R packages copying and pasting the following commands:
-install.packages("dplyr")
-install.packages("onewaytests")
-install.packages("pwr")
-install.packages("ggplot2")
+install.packages("dplyr").
+install.packages("onewaytests").
+install.packages("pwr").
+install.packages("ggplot2").
 
 Check if the installation was successful copying and pasting the following commands to upload the libraries in R:
-library(dplyr)
-library(onewaytests)
-library(pwr)
-library(ggplot2)
+library(dplyr).
+library(onewaytests).
+library(pwr).
+library(ggplot2).
 
 
 

@@ -14,7 +14,7 @@ No background in statistics is required.
 ## Materials
 We will go over these slides during this workshop:
 * [Stats and HT presentation](https://www.dropbox.com/scl/fo/0n284boz0u640sazrw0co/h?rlkey=w6u087o0x4a69yyy9hkcpy4uu&dl=0)
-* [Experimental design presentations] (https://www.dropbox.com/scl/fi/q2cwdtht7karl9ze2z72o/Intro-to-experimental-design-and-HT-Session-I_II-September-2024.pdf?rlkey=0va5q6qgpsnff8sex5aarnmro&dl=0)
+* [Experimental design presentations](https://www.dropbox.com/scl/fi/q2cwdtht7karl9ze2z72o/Intro-to-experimental-design-and-HT-Session-I_II-September-2024.pdf?rlkey=0va5q6qgpsnff8sex5aarnmro&dl=0)
 * [Code to go over](https://www.dropbox.com/scl/fi/d8swdjid49cwo02hsun7o/IntroStatsExpDesignHT_082323_demo_day3.Rmd?rlkey=ntd8ukrxyx7ui2injvvb2wiau&dl=0): We will work through this code during the workshop.
 * [Code output](https://www.dropbox.com/scl/fi/5orsl2k3fbtlaz76pd6b3/IntroStatsExpDesignHT_082323_demo_day3.html?rlkey=vtcdh73ux0cskehg8e0lhgnlh&dl=0): The output of the above code is generated in this file.
 * [Primer on testing](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.

@@ -30,6 +30,8 @@ install.packages("pwr")
 
 install.packages("ggplot2")
 
+install.packages("multtest")
+
 Check if the installation was successful copying and pasting the following commands to upload the libraries in R:
 
 library(dplyr)
@@ -40,6 +42,7 @@ library(pwr)
 
 library(ggplot2)
 
+library(multtest)
 
 
 ## Online Learning
@@ -47,6 +50,6 @@ You can access these materials remotely at any time and go through them at your 
 Here's how:
 
 1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing).
-2. Work through the code in the R markdown [file](https://www.dropbox.com/s/gqh2cji5nqb0s67/IntroStatsExpDesignHT_011723_demo_day3.Rmd?dl=0). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer. You will need to install the dplyr, onewaytests, pwr, ggplot2, multtest packages to be able to run all the lines of the code.
+2. Work through the code in the R markdown [file](https://www.dropbox.com/s/gqh2cji5nqb0s67/IntroStatsExpDesignHT_011723_demo_day3.Rmd?dl=0). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer. You will need to install the dplyr, onewaytests, pwr, ggplot2, multtest packages to be able to run all the lines of the code. Please refer to the workshop instructions above.
 3. As and when you need to test different hypotheses in your research and need guidance, try and consult the [primer](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0)
 3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) or [Michela](mailto:michela.traglia@gladstone.ucsf.edu) if you have any questions.

@@ -12,7 +12,9 @@ No background in statistics is required.
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [Biostats series](Home#statistics-for-biologists) . No prior experience required. No prerequisites.
 
 ## Materials
-* [Presentations](https://www.dropbox.com/scl/fo/0n284boz0u640sazrw0co/h?rlkey=w6u087o0x4a69yyy9hkcpy4uu&dl=0)and (https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design-hypothesis-testing/Sept2024/Intro%20to%20experimental%20design%20-%20Michela%20%20Session%20I_II%20-%20September%202024.pptx): We will go over these slides during this workshop. 
+We will go over these slides during this workshop:
+* [Stats and HT presentation](https://www.dropbox.com/scl/fo/0n284boz0u640sazrw0co/h?rlkey=w6u087o0x4a69yyy9hkcpy4uu&dl=0)
+* [Experimental design presentations] (https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-experimental-design-hypothesis-testing/Sept2024/Intro%20to%20experimental%20design%20-%20Michela%20%20Session%20I_II%20-%20September%202024.pptx): 
 * [Code to go over](https://www.dropbox.com/scl/fi/d8swdjid49cwo02hsun7o/IntroStatsExpDesignHT_082323_demo_day3.Rmd?rlkey=ntd8ukrxyx7ui2injvvb2wiau&dl=0): We will work through this code during the workshop.
 * [Code output](https://www.dropbox.com/scl/fi/5orsl2k3fbtlaz76pd6b3/IntroStatsExpDesignHT_082323_demo_day3.html?rlkey=vtcdh73ux0cskehg8e0lhgnlh&dl=0): The output of the above code is generated in this file.
 * [Primer on testing](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.

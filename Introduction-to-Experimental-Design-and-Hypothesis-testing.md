@@ -31,7 +31,10 @@ install.packages("pwr")
 
 install.packages("ggplot2")
 
-install.packages("multtest")
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("multtest")
 
 Check if the installation was successful copying and pasting the following commands to upload the libraries in R:
 

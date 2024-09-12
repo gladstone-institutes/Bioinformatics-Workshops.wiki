@@ -48,6 +48,9 @@ library(tidyverse)
 install.packages('Seurat')
 library(Seurat)
 
+# Please make sure that you have Seurat version 4 or higher installed by running the below command
+packageVersion("Seurat")
+
 # Note: If you see a warning about installing from source, respond with ‘y’ for yes
 
 # Install sctransform from CRAN

@@ -1,16 +1,16 @@
 ### Description
-This three-session hands-on workshop will provide an introduction to a typical single-cell ATAC-seq protocol and focus on the data analysis steps to address unique computational challenges before the downstream analysis.
+This 2-session hands-on workshop will provide an introduction to a typical single-cell ATAC-seq protocol and focus on the data analysis steps to address unique computational challenges before the downstream analysis.
  
-In the first two sessions (Part1) , you’ll learn how to perform quality checks of raw data in the typical format provided by sequencing centers, how to process the data, perform dimensionality reduction for visualization, clustering and cell type annotation, generate a gene score matrix to identify cell types, and perform motif and peak enrichment using ArchR. 
+You’ll learn how to perform quality checks of raw data in the typical format provided by sequencing centers, how to process the data, perform dimensionality reduction for visualization, clustering and cell type annotation, generate a gene score matrix to identify cell types, and perform motif and peak enrichment using ArchR. 
 
-The third session (Part2) will include some additional advance analysis and an introduction to integrating single cell ATAC-seq data and single cell RNA-seq data.
+Prior experience with transcriptomics data or attendance at an scRNA-seq or bulk RNA-seq workshop is required. 
 
-_Note: Attendance in all three sessions is highly recommended. Each session builds upon prior sessions._
+_Note: Attendance at both sessions is highly recommended. Each session builds upon prior sessions._
 
  
 **Required experience:**
-Prior attendance to scRNA-seq, bulk RNA-seq workshops or experience with analysis of transcriptomics data, as well as
-familiarity with R and RStudio (e.g., reading in files, working with lists and dataframes)
+* Prior attendance at an scRNA-seq or bulk RNA-seq workshop, or experience with analysis of transcriptomics data
+* Familiarity with R and RStudio (e.g., reading in files, working with lists and dataframes)
 
 
 ### Learning Path

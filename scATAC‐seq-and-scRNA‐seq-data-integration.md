@@ -4,7 +4,7 @@ This hands-on workshop will provide an introduction to integrating single-cell A
  
 **Required experience:**
 1. Prior attendance to scRNA-seq, bulk RNA-seq workshops or experience with analysis of transcriptomics data
-1. Prior attendance at the scATAC-seq data analysis Part 1 workshop, or experience with analysis of scATAC-seq data
+1. Prior attendance at the [Introduction to scATAC-seq data analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-scATAC%E2%80%90seq-data-analysis) workshop, or experience with analysis of scATAC-seq data
 1. Familiarity with R and RStudio (e.g., reading in files, working with lists and dataframes)
 
 

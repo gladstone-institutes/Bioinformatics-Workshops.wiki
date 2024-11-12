@@ -62,7 +62,7 @@ install_version("ggplot2", version = "3.4.4", repos = "http://cran.us.r-project.
 5. Restart RStudio.
 6. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/scl/fi/4q4y9cvskqxmk5zwktg6n/hands-on.zip?rlkey=1487j2s360uuvosoxgaqq89pb&dl=0) as explained above) in RStudio.
 7. Press the Knit button.
-8. Install MACS using the instructions [here](https://github.com/macs3-project/MACS/blob/master/docs/INSTALL.md). This step is not required but good to have. If you face installation issues, please skip this step, you can use the default peak caller from ArchR.
+8. Install MACS using the instructions [here](https://macs3-project.github.io/MACS/docs/INSTALL.html). This step is not required but good to have. If you face installation issues, please skip this step, you can use the default peak caller from ArchR.
 9. If you have access to Wynton, you can alternatively follow [these instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/edit/master/intro-sc-atac-seq/wynton_launch_instructions.txt) to get ready to run the demo.
 
 Note: If you see a warning about installing from source, respond with ‘y’ for yes

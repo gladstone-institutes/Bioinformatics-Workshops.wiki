@@ -28,7 +28,7 @@ The slides are [here](https://github.com/gladstone-institutes/Bioinformatics-Wor
 ## Pre-workshop Instructions
 1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
 
-For Mac users, install the necessary [mandatory build tools](https://mac.r-project.org/tools/) before proceeding with the installation of R packages.
+For Mac users, install the necessary [mandatory tools](https://mac.r-project.org/tools/) before proceeding with the installation of R packages.
 
 2. Install the packages required by ArchR:
 ```

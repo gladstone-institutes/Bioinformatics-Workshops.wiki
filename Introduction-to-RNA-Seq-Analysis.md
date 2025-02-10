@@ -11,49 +11,38 @@ You’ll learn how to perform quality check of the raw data in the typical forma
 Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) to download the materials.
 
 ## Pre-workshop instructions
+1. Download and install Docker Desktop from [**the official website**](https://www.docker.com/products/docker-desktop/).
 
-To ensure a smooth hands-on experience, please install the following tools before the workshop. These tools will allow you to perform quality control, trimming, alignment, and gene quantification.
+2. **macOS/Linux setup instructions:**
+   * Open the Docker Dekstop and make sure it is running
+   * Open a new terminal window and run the below commands:
+     ```
+     # the below command will print out the docker version if docker is running
+     docker --version
 
-**Required Software**
-1. FastQC – Quality control tool for high-throughput sequencing data
-2. Cutadapt – Trimming adapters and low-quality sequences
-3. HISAT2 (version 2.1.0) – Read alignment program for RNA-seq data
-4. FeatureCounts – Assigning sequence reads to genomic features
+     # get the docker image from https://hub.docker.com/r/nfcore/rnaseq/
+     # we will be using this image for all the analyses
+     docker pull nfcore/rnaseq 
 
-**Installation Steps**
-1. FastQC (Quality Control)
-   * 🔗 Download & Installation: [https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc](https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
-   * Important Notes for FastQC Installation
-     * Download the zipped version (not an installer) for your operating system.
-     * This ensures you can run FastQC from the command line in non-interactive mode (required for the workshop).
-     * The fastqc wrapper script must be executable.
-   * After Installation:
-     * Linux/macOS:
-       `#Unzip the downloaded file, open the terminal and navigate to the FastQC directory:
-       cd /path/to/FastQC
-       #Make the script executable:
-       chmod +x fastqc
-       #Run a test to ensure it works non-interactively:
-       ./fastqc --help`
-       
-Windows:
+     # check if the docker image was downloaded successfully
+     docker images
+     ```
 
-Unzip the downloaded FastQC folder.
-Open PowerShell and navigate to the folder:
-powershell
-Copy
-Edit
-cd C:\Path\To\FastQC
-Run FastQC in command-line mode:
-powershell
-Copy
-Edit
-java -jar fastqc example.fastq.gz
-Verify installation by running:
-powershell
-Copy
-Edit
-fastqc --help
+3. **Windows setup instructions:**
+   * Open the Docker Dekstop and make sure it is running. If Docker Desktop gives a pop-up that it requires a newer WSL kernel version, open a new command prompt window and run the below command and then, restart Docker Desktop.
+ 	   `$ wsl --update`	   
+   * Open a new command prompt window and run the below commands:
+     ```
+     # the below command will print out the docker version if docker is running
+     docker --version
+
+     # get the docker image from https://hub.docker.com/r/nfcore/rnaseq/
+     # we will be using this image for all the analyses
+     docker pull nfcore/rnaseq 
+
+     # check if the docker image was downloaded successfully
+     docker images
+     ```
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

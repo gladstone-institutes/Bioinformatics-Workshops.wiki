@@ -14,7 +14,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 1. Download and install Docker Desktop from [**the official website**](https://www.docker.com/products/docker-desktop/).
 
 2. **macOS/Linux setup instructions:**
-   * Open the Docker Dekstop and make sure it is running
+   * Open the Docker Dekstop and make sure it is running (signing in is not required).
    * Open a new terminal window and run the below commands:
      ```
      # the below command will print out the docker version if docker is running
@@ -29,7 +29,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
      ```
 
 3. **Windows setup instructions:**
-   * Open the Docker Dekstop and make sure it is running. If Docker Desktop gives a pop-up that it requires a newer WSL kernel version, open a new command prompt window and run the below command and then, restart Docker Desktop.
+   * Open the Docker Dekstop and make sure it is running (signing in is not required). If Docker Desktop gives a pop-up that it requires a newer WSL kernel version, open a new command prompt window and run the below command and then, restart Docker Desktop.
  	   `$ wsl --update`	   
    * Open a new command prompt window and run the below commands:
      ```

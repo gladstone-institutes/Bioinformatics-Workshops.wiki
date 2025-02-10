@@ -12,7 +12,48 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
 
 ## Pre-workshop instructions
 
-RNA-seq data can be analyzed using online tool like the [Galaxy platform](https://usegalaxy.org/), or on other systems like a high-performance compute (HPC) cluster, as well as locally on your own computer using containerization software such as [docker](https://www.docker.com/). Before the workshop, download and install Docker Desktop by clicking [here](https://docs.docker.com/get-docker/).
+To ensure a smooth hands-on experience, please install the following tools before the workshop. These tools will allow you to perform quality control, trimming, alignment, and gene quantification.
+
+**Required Software**
+1. FastQC – Quality control tool for high-throughput sequencing data
+2. Cutadapt – Trimming adapters and low-quality sequences
+3. HISAT2 (version 2.1.0) – Read alignment program for RNA-seq data
+4. FeatureCounts – Assigning sequence reads to genomic features
+
+**Installation Steps**
+1. FastQC (Quality Control)
+   * 🔗 Download & Installation: [https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc](https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
+   * Important Notes for FastQC Installation
+     * Download the zipped version (not an installer) for your operating system.
+     * This ensures you can run FastQC from the command line in non-interactive mode (required for the workshop).
+     * The fastqc wrapper script must be executable.
+   * After Installation:
+     * Linux/macOS:
+       `#Unzip the downloaded file, open the terminal and navigate to the FastQC directory:
+       cd /path/to/FastQC
+       #Make the script executable:
+       chmod +x fastqc
+       #Run a test to ensure it works non-interactively:
+       ./fastqc --help`
+       
+Windows:
+
+Unzip the downloaded FastQC folder.
+Open PowerShell and navigate to the folder:
+powershell
+Copy
+Edit
+cd C:\Path\To\FastQC
+Run FastQC in command-line mode:
+powershell
+Copy
+Edit
+java -jar fastqc example.fastq.gz
+Verify installation by running:
+powershell
+Copy
+Edit
+fastqc --help
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

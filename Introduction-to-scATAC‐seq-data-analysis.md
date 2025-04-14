@@ -18,9 +18,9 @@ _Note: Attendance at both sessions is highly recommended. Each session builds up
 
 ## Materials
 
-The slides are [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/d0e0818f243872366ad42723f456878c2fc93df1/intro-sc-atac-seq/Introduction%20to%20scATAC-seq%20data%20analysis%20with%20ArchR%20-%20November%2014%20-%2015.pdf).
+The slides are [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-sc-atac-seq/Introduction%20to%20scATAC-seq%20data%20analysis%20with%20ArchR%20(April%2017-18%2C%202025).pdf).
 
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/4q4y9cvskqxmk5zwktg6n/hands-on.zip?rlkey=1487j2s360uuvosoxgaqq89pb&dl=0).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/jp8hssqtmdbbkaofyttnz/hands-on.zip?rlkey=9l5rp4xw8d6y7oc5zdfkz0rwo&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.
@@ -63,7 +63,7 @@ install_version("ggplot2", version = "3.4.4", repos = "http://cran.us.r-project.
 
 ```
 5. Restart RStudio.
-6. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/scl/fi/4q4y9cvskqxmk5zwktg6n/hands-on.zip?rlkey=1487j2s360uuvosoxgaqq89pb&dl=0) as explained above) in RStudio.
+6. Open the “ArchR_demo_1_create_arrow_files.Rmd” file (download [here](https://www.dropbox.com/scl/fi/jp8hssqtmdbbkaofyttnz/hands-on.zip?rlkey=9l5rp4xw8d6y7oc5zdfkz0rwo&dl=0) as explained above) in RStudio.
 7. Press the Knit button.
 8. Install MACS using the instructions [here](https://macs3-project.github.io/MACS/docs/INSTALL.html). This step is not required but good to have. If you face installation issues, please skip this step, you can use the default peak caller from ArchR.
 9. If you have access to Wynton, you can alternatively follow [these instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/edit/master/intro-sc-atac-seq/wynton_launch_instructions.txt) to get ready to run the demo.

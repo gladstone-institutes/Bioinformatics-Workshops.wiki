@@ -49,10 +49,9 @@ Here's how:
 
 2. Software carpentry provides well-organized content to get started with R. [See here](https://swcarpentry.github.io/r-novice-gapminder/). Absolute beginners may want to focus on modules 1-11 and go through them in two or three sessions.
 
-3. A searchable list of [RStudio webinars and conference talks](https://resources.rstudio.com/)
+3. Resources:  
 
-4. Free online books:  
-Beginner:  
+    Beginner:  
 [Hands-on programming with R](https://rstudio-education.github.io/hopr/)   
 [Intro to R](https://intro2r.com/)   
 Intermediate:   

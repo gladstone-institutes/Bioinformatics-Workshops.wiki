@@ -13,9 +13,9 @@ No background in statistics is required.
 
 ## Materials
 
-* [Stats and HT presentation](https://www.dropbox.com/scl/fi/de4duq28124q41l1gly9p/IntroStatsExpDesignHT.pptx?rlkey=gd5xanaehl8g4x6fy0f70hlje&dl=1) and [Experimental design presentations](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/Feb2025): We will go over these slides during this workshop.
-* [Code to go over](https://www.dropbox.com/scl/fi/78mbgmm1jdy84n1tgt0f7/IntroStatsExpDesignHT.Rmd?rlkey=8381geuax8p9fwu0vawi86tnj&dl=1): We will work through this code during the workshop.
-* [Code output](https://www.dropbox.com/scl/fi/kdqnpnzfc5dpr0kdlmq4h/IntroStatsExpDesignHT.html?rlkey=1ddwlhvwaxhsuecns5gzg6m6l&dl=1): The output of the above code is generated in this file.
+* [Stats and HT presentation](https://www.dropbox.com/scl/fi/bbby0v5cwhs6rxwkcnwa3/IntroStatsExpDesignHT.pptx?rlkey=lds3nt8uip8p0p5e7adiwfna8&dl=1) and [Experimental design presentations](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/Feb2025): We will go over these slides during this workshop.
+* [Code to go over](https://www.dropbox.com/scl/fi/bjfhdsudei2poscmpo8f1/IntroStatsExpDesignHT.Rmd?rlkey=l7cs6repghkv8as9ocygebq3d&dl=1): We will work through this code during the workshop.
+* [Code output](https://www.dropbox.com/scl/fi/o7pg5b30pvedvurx48g1p/IntroStatsExpDesignHT.html?rlkey=4ajx8fig8k686iqdowkx75pwv&dl=1): The output of the above code is generated in this file.
 * [Primer on testing](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.
 
 
@@ -53,7 +53,7 @@ library(multtest)
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:
 
-1. Go over the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-experimental-design-hypothesis-testing/Sept2024).
-2. Work through the code in the R markdown [file](https://www.dropbox.com/s/gqh2cji5nqb0s67/IntroStatsExpDesignHT_011723_demo_day3.Rmd?dl=0). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer. You will need to install the dplyr, onewaytests, pwr, ggplot2, multtest packages to be able to run all the lines of the code. Please refer to the workshop instructions above.
+1. Go over the [slides](https://www.dropbox.com/scl/fi/bbby0v5cwhs6rxwkcnwa3/IntroStatsExpDesignHT.pptx?rlkey=lds3nt8uip8p0p5e7adiwfna8&dl=1).
+2. Work through the code in the R markdown [file](https://www.dropbox.com/scl/fi/bjfhdsudei2poscmpo8f1/IntroStatsExpDesignHT.Rmd?rlkey=l7cs6repghkv8as9ocygebq3d&dl=1). You should be able to open it using [RStudio](https://rstudio.com/products/rstudio/) installed on your computer. You will need to install the dplyr, onewaytests, pwr, ggplot2, multtest packages to be able to run all the lines of the code. Please refer to the workshop instructions above.
 3. As and when you need to test different hypotheses in your research and need guidance, try and consult the [primer](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0)
 3. Email [Reuben](mailto:reuben.thomas@gladstone.ucsf.edu) or [Michela](mailto:michela.traglia@gladstone.ucsf.edu) if you have any questions.

@@ -14,10 +14,10 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 
 ## Materials
 
-- [Part 1 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton_Part_1.html)   
-    -   [Part 1 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton_Part_1.html?print-pdf)
-- [Part 2 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton_Part_2.html)
-    -   [Part 2 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton_Part_2.html?print-pdf)
+- [Part 1 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton/Working_on_Wynton_Part_1.html)   
+    -   [Part 1 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton/Working_on_Wynton_Part_1.html?print-pdf)
+- [Part 2 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton/Working_on_Wynton_Part_2.html)
+    -   [Part 2 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Working_on_Wynton/Working_on_Wynton_Part_2.html?print-pdf)
 - [Official Wynton Website](https://wynton.ucsf.edu)
 
 ## Pre-workshop Instructions

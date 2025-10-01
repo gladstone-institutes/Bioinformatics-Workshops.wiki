@@ -1,10 +1,11 @@
 ### Description
 The learning objectives for this workshop include: 1) How to go from a matrix of raw gene expression counts to differentially expressed genes. 2) How to analyze experimental designs that go beyond 2-group comparisons using edgeR’s generalized linear modeling capabilities. 3) Ways to test specific hypotheses using a joint model fit. 
 
-Prerequisites: Previous experience programming in R and have taken the RNAseq Analysis workshop or similar courses. 
 
 ### Learning Path
-![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). Prior experience with R and pre-processing of RNA-Seq data is required. See introductory workshops:
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). 
+
+Prior experience with R and pre-processing of RNA-Seq data is required. See introductory workshops:
  * [Introduction to RNA-Seq Analysis](../wiki/Introduction-to-RNA-Seq-Analysis)
  * [Introduction to R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-R-for-Data-Analysis)
 

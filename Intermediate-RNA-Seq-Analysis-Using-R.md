@@ -48,8 +48,3 @@ library(tidyverse)
 
 library(ggplot2)
 
-## Online Learning
-
-1. Refer to this [tutorial article by Chen et al.](https://f1000research.com/articles/5-1438/v2) for a step-by-guide.
-
-2. Check out the [RNA-Seq Analysis with R Bioconductor module](https://courses.ucsf.edu/course/view.php?id=6137) in the UCSF library's Collaborative Learning Environment.

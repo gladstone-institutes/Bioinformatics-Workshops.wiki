@@ -17,12 +17,14 @@ We will be using the dataset and pipeline described in this [tutorial article by
 
 ## Pre-workshop Instructions
 
-Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
+Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `pheatmap`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
 Follow this instructions:
 1. Open Rstudio
 2. Enter the commands below to install the required packages. 
 
 install.packages("magrittr")
+
+install.packages("statmod")
 
 install.packages("pheatmap") 
 
@@ -40,6 +42,8 @@ install.packages("ggplot2")
 
 
 library(magrittr)
+
+library(statmod)
 
 library(pheatmap)
 

@@ -23,7 +23,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ***
 
 ## Statistics for Biologists
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Introduction to Experimental Design and Hypothesis Testing](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Experimental-Design-and-Hypothesis-testing) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Experimental Design and Hypothesis Testing using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Experimental-Design-and-Hypothesis-testing) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Statistics of Enrichment Analysis Methods](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Statistics-of-Enrichment-Analysis-Methods) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to Linear Mixed Effects Models](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Linear-Mixed-Effects-Modeling)
 

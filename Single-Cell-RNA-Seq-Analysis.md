@@ -51,6 +51,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
     install.packages("Seurat")      # Single-cell RNA-seq analysis
     install.packages("sctransform") # Normalization
     install.packages("patchwork")   # Plot arrangement
+    install.packages("future")      # Parallel processing of tasks
 
     # Check Seurat version
     library(Seurat)

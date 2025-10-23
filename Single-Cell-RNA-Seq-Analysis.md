@@ -36,71 +36,102 @@ The slides are [here](https://www.dropbox.com/s/tizytow4zon0b2f/Workshop_April_2
 
 ## Pre-workshop Instructions
 
-#### Sessions 1-2
-1. Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)
-2. Install the below packages in RStudio:
-```
-# Install tidyverse (https://www.tidyverse.org/packages/) 
-install.packages("tidyverse")
-library(tidyverse)
+Before the workshop, please ensure that R and RStudio are installed, and all required packages are set up. Completing these steps will ensure a smooth experience during the hands-on sessions.
 
-# Install Seurat (https://satijalab.org/seurat/install.html#cran)
-install.packages('Seurat')
-library(Seurat)
+### **Sessions 1–2**
 
-# Please make sure that you have Seurat version 4 or higher installed by running the below command
-packageVersion("Seurat")
+1. **Install [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/)**  
+   (latest stable versions recommended).
 
-# Note: If you see a warning about installing from source, respond with ‘y’ for yes
+2. **Install the following packages in RStudio:**
 
-# Install sctransform from CRAN
-install.packages("sctransform")
-library(sctransform)
+    ```r
+    # Core packages
+    install.packages("tidyverse")   # Data handling and visualization
+    install.packages("Seurat")      # Single-cell RNA-seq analysis
+    install.packages("sctransform") # Normalization
+    install.packages("patchwork")   # Plot arrangement
 
-# Install patchwork from CRAN
-install.packages('patchwork')
-library(patchwork)
+    # Check Seurat version
+    library(Seurat)
+    packageVersion("Seurat")   # Should be 4.0 or higher
 
-# Install glmGamPoi from Bioconductor
-if (!require("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
+    # If prompted to install from source, type 'y' to confirm
 
-BiocManager::install("glmGamPoi")
+    # Bioconductor dependencies
+    if (!requireNamespace("BiocManager", quietly = TRUE))
+        install.packages("BiocManager")
+    BiocManager::install("glmGamPoi")
 
-```
+    # GitHub dependencies (requires devtools)
+    if (!requireNamespace("devtools", quietly = TRUE))
+        install.packages("devtools")
 
-3. Open the “hands_on_component.Rmd” file (download [here](https://www.dropbox.com/scl/fi/skewf2wzz9e500u4rbahr/Sessions_1-2_hands_on_materials.zip?rlkey=r9t2z5htlzwnr6reu2mn5ufr5&dl=0)) in RStudio.
-4. Press the Knit button.
+    devtools::install_github("gladstone-institutes/clustOpt")
+    devtools::install_github("gladstone-institutes/LODopt")
 
-If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “hands_on_component_output.html” in the workshop materials. It may take some time to run through all the steps.
+    # Optional: For handling large datasets efficiently
+    BiocManager::install("BPCells")
+
+    # Verify installations
+    library(clustOpt)
+    packageVersion("clustOpt")
+    library(LODopt)
+    packageVersion("LODopt")
+    ```
+
+3. **Download and open the hands-on materials**  
+   - [Download here](https://www.dropbox.com/scl/fi/skewf2wzz9e500u4rbahr/Sessions_1-2_hands_on_materials.zip?rlkey=r9t2z5htlzwnr6reu2mn5ufr5&dl=0)  
+   - Unzip the folder and open **`hands_on_component.Rmd`** in RStudio.
+
+4. **Click the “Knit” button** in RStudio.  
+   If all installations were successful, the R Markdown file will compile into an HTML report that matches **`hands_on_component_output.html`** included in the materials.  
+   *Note: It may take several minutes to run through all steps.*
+
+If you encounter installation issues with **clustOpt** or **LODopt**, refer to the official troubleshooting guides:  
+- [clustOpt Installation Guide](https://gladstone-institutes.github.io/clustOpt/index.html#troubleshooting-installation)  
+- [LODopt Installation Guide](https://gladstone-institutes.github.io/LODopt/index.html#installation)
 
 
-#### Session 3
-I am assuming you have installed R, RStudio, Seurat and tidyverse per previous session. If not then please follow the instructions above. Then install the packages indicated below. You should be able to knit the associated R markdown file now.
-1. Install the following bioconductor packages [muscat](http://www.bioconductor.org/packages/release/bioc/html/muscat.html), [harmony](https://portals.broadinstitute.org/harmony/articles/quickstart.html) and  [SummarizedExperiment](http://www.bioconductor.org/packages/release/bioc/html/SummarizedExperiment.html) in RStudio:
-```
-if (!requireNamespace("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
+### **Session 3**
 
-BiocManager::install("muscat")
-BiocManager::install("SummarizedExperiment")
-BiocManager::install("harmony")
-```
-2. Install the following R packages
+If you have already installed R, RStudio, **Seurat**, and **tidyverse**, you only need to install the additional packages below.
 
-```
-install.packages('magrittr')
-install.packages('lme4')
-install.packages('gdata')
-install.packages('ssizeRNA')
-```
+1. **Install Bioconductor packages:**
 
-Note: If you see a warning about installing from source, respond with ‘y’ for yes
+    ```r
+    if (!requireNamespace("BiocManager", quietly = TRUE))
+        install.packages("BiocManager")
 
-2. Open the “Session3.Rmd” file (download [here](https://www.dropbox.com/scl/fi/q5gqcsltua9c935dlzoxl/Session3.Rmd?rlkey=kfyath3j157x64j8yoop5vsr9&dl=0)) in RStudio.
-3. Press the Knit button.
+    BiocManager::install("muscat")
+    BiocManager::install("SummarizedExperiment")
+    BiocManager::install("harmony")
+    ```
 
-If your installations were successful, RStudio will run all the steps and compile an HTML document that should look like the file named “Session3.html” in the workshop materials. It may take some time to run through all the steps.
+2. **Install additional R packages:**
+
+    ```r
+    install.packages("magrittr")
+    install.packages("lme4")
+    install.packages("gdata")
+    install.packages("ssizeRNA")
+    ```
+
+    *If prompted to install from source, type ‘y’ to confirm.*
+
+3. **Download and open**  
+   - [Session 3 materials](https://www.dropbox.com/scl/fi/q5gqcsltua9c935dlzoxl/Session3.Rmd?rlkey=kfyath3j157x64j8yoop5vsr9&dl=0)  
+   - Open **`Session3.Rmd`** in RStudio.
+
+4. **Knit the file.**  
+   If the setup is correct, RStudio will generate an HTML document named **`Session3.html`**, which matches the example provided.  
+   *Again, this process may take several minutes.*
+
+
+### ✅ Tips
+
+- Restart R after installing multiple packages to ensure all dependencies load correctly.  
+- If a package fails to install, copy the exact error message and email us before the workshop or bring it to the first workshop session. We will troubleshoot together.
 
 
 ## Online Learning

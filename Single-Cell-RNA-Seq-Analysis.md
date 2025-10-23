@@ -23,8 +23,8 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 ## Materials
 
 #### Sessions 1-2: 
-The slides are [here](https://www.dropbox.com/s/tizytow4zon0b2f/Workshop_April_2024_%20scRNAseq%20-%20Sessions_1-2.pdf?dl=0) .
-1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/skewf2wzz9e500u4rbahr/Sessions_1-2_hands_on_materials.zip?rlkey=r9t2z5htlzwnr6reu2mn5ufr5&dl=0).
+The slides are [here](https://www.dropbox.com/scl/fi/qy03u5u2pzojoil4wk9o9/Workshop_October_2025_-scRNAseq-Sessions_1-2.pptx?rlkey=capgpe4bscvt5b0ie3ws01xud&dl=0) .
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/mizy8h4bu70d1vvyo9p5k/Sessions_1-2_hands_on_materials.zip?rlkey=xnlp9v39fe4bt3h1q1z4h6otd&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 
 3. The zip file download should start. 
 4. Unzip the zip file.
@@ -82,7 +82,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
     ```
 
 3. **Download and open the hands-on materials**  
-   - [Download here](https://www.dropbox.com/scl/fi/skewf2wzz9e500u4rbahr/Sessions_1-2_hands_on_materials.zip?rlkey=r9t2z5htlzwnr6reu2mn5ufr5&dl=0)  
+   - [Download here](https://www.dropbox.com/scl/fi/mizy8h4bu70d1vvyo9p5k/Sessions_1-2_hands_on_materials.zip?rlkey=xnlp9v39fe4bt3h1q1z4h6otd&dl=0)  
    - Unzip the folder and open **`hands_on_component.Rmd`** in RStudio.
 
 4. **Click the “Knit” button** in RStudio.  

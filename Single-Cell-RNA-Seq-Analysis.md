@@ -121,7 +121,7 @@ If you have already installed R, RStudio, **Seurat**, and **tidyverse**, you onl
     *If prompted to install from source, type ‘y’ to confirm.*
 
 3. **Download and open**  
-   - [Session 3 materials](https://www.dropbox.com/scl/fi/q5gqcsltua9c935dlzoxl/Session3.Rmd?rlkey=kfyath3j157x64j8yoop5vsr9&dl=0)  
+   - [Session 3 materials](https://www.dropbox.com/scl/fi/37e2jwtlg24ufhf5qcxas/Session_3.zip?rlkey=ketx3ajsm3v1mccgmdr489l1v&dl=1)  
    - Open **`Session3.Rmd`** in RStudio.
 
 4. **Knit the file.**  

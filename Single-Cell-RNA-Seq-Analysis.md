@@ -31,7 +31,7 @@ The slides are [here](https://www.dropbox.com/scl/fi/qy03u5u2pzojoil4wk9o9/Works
 
 #### Session 3
 1. The slides for this session can be found [here](https://www.dropbox.com/scl/fi/1a2c0lgdhvsrxobgjqjcc/Sessions_3.pptx?rlkey=d0nan1bm2fgurb6a4ectukcjt&dl=1)
-1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/sh/3g5ztx6xkxpe3br/AACR7EWQQmmJD5TWGVQoEGEwa?dl=1).
+1. The Rmarkdown file along with the support data and R code can downloaded in this [folder](https://www.dropbox.com/scl/fi/37e2jwtlg24ufhf5qcxas/Session_3.zip?rlkey=ketx3ajsm3v1mccgmdr489l1v&dl=1).
 2. Follow the instructions above to unzip this file.
 
 ## Pre-workshop Instructions

@@ -26,3 +26,29 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
    - Unzip the folder and open **`README.html`** in a web browser.
    - Follow the instructions in the *Installing Required Packages* section in this html file to install the necessary packages to be able to run the shiny app
 
+### Troubleshooting Installation
+
+If you encounter GitHub authentication issues:
+
+```r
+# Set up Git configuration
+install.packages("usethis")
+usethis::use_git_config(user.name = "YourName", user.email = "your@email.com")
+
+# Generate GitHub token (opens browser)
+usethis::create_github_token()
+
+# Set the token (paste when prompted)
+credentials::set_github_pat()
+
+# Try installation again
+devtools::install_github("gladstone-institutes/RMeDPower2")
+```
+
+For permission or dependency issues:
+```r
+# Install with dependencies
+devtools::install_github("gladstone-institutes/RMeDPower2", dependencies = TRUE)
+
+```
+

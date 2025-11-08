@@ -22,7 +22,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
      ```
 
 3. **Download and open the shiny app materials**  
-   - [Download here](https://www.dropbox.com/scl/fi/zznb50zb82oekhvi6dp94/shiny_config_app.zip?rlkey=jvxmru4minhorx4ydv9g1y0yg&dl=1)  
+   - [Download here](https://www.dropbox.com/scl/fi/ad0f0wuos041pnxsvl7xw/shiny_config_app.zip?rlkey=c7k5cti8c0tziz0wk1pn7xvc3&dl=1)  
    - Unzip the folder and open **`README.html`** in a web browser.
    - Follow the instructions in the *Installing Required Packages* section in this html file to install the necessary packages to be able to run the shiny app
 

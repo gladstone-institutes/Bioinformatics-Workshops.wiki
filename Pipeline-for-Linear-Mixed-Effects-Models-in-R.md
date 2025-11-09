@@ -29,7 +29,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
 4. **Download all the workshop materials here**  
    - [Download here](https://www.dropbox.com/scl/fi/2yvh8hjqgeqcmfd20zupl/RMeDPower2WorkshopMaterialsNov2025.zip?rlkey=wl3utm4hbeofmvxxhcepy8d9g&dl=1)  
    - Unzip the folder
-   - This folder contains the slides we will start the workshop with, a data folder with the data sets we will analyze, a Rmarkdown (Rmd) file with code we will use to analyze these data sets, a html knitted version of this markdown with code output and plots and the same shiny app folder mentioned above
+   - This folder contains the [slides](https://www.dropbox.com/scl/fi/xoh6qlupropovyd61kshu/pipeline-for-mixed-effects-models-in-R.pptx?rlkey=xhks7duoibb7mhn2ifyw21v1v&dl=1) we will start the workshop with, a data folder with the data sets we will analyze, a Rmarkdown (Rmd) file with code we will use to analyze these data sets, a html knitted version of this markdown with code output and plots and the same shiny app folder mentioned above
 
 ### Troubleshooting Installation
 

@@ -25,15 +25,18 @@ The two workshops in this series are divided into novice and intermediate/advanc
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)
 * **Part I (Introductory)**
 
-This is an introductory workshop in the [Computer Skills series](Home#computer-skills-for-data-science). No prior experience required. No prerequisites. Click [here](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix_Part_1.html) to access the workshop slides.
-
-
+This is an introductory workshop in the [Computer Skills series](Home#computer-skills-for-data-science). No prior experience required. No prerequisites.
 
 ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)
 * **Part II (Intermediate)** 
 
-The second part will cover more advanced commands and shell scripting. This workshop is intended for those who have completed the Introductory workshop. Click [here](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix_Part_2.html) to access the workshop slides.
+The second part will cover more advanced commands and shell scripting. This workshop is intended for those who have completed the Introductory workshop.
 
+## Materials
+- [Part 1 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix/Intro_to_Unix_Part_1.html)   
+    -   [Part 1 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix/Intro_to_Unix_Part_1.html?print-pdf)
+- [Part 2 Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix/Intro_to_Unix_Part_2.html)
+    -   [Part 2 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_Unix/Intro_to_Unix_Part_2.html?print-pdf)
 
 ## Pre-workshop Instructions  
 

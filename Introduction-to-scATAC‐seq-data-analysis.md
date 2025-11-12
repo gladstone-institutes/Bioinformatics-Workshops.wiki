@@ -18,7 +18,7 @@ _Note: Attendance at both sessions is highly recommended. Each session builds up
 
 ## Materials
 
-The slides are [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-sc-atac-seq/Introduction%20to%20scATAC-seq%20data%20analysis%20with%20ArchR%20(April%2017-18%2C%202025).pdf).
+The slides are [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/829ea1d1f1b9541e6acb90adcadf9c28e3dccc8e/intro-sc-atac-seq/%5BFALL%202025%5D%20Introduction%20to%20scATAC-seq%20data%20analysis%20with%20ArchR%20(Nov%2017-18%2C%202025).pptx).
 
 1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/jp8hssqtmdbbkaofyttnz/hands-on.zip?rlkey=9l5rp4xw8d6y7oc5zdfkz0rwo&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select “Direct Download” if a menu pops up. 

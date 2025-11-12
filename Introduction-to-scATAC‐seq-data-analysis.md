@@ -55,11 +55,7 @@ require(devtools)
 
 devtools::install_github("GreenleafLab/chromVARmotifs")
 
-devtools::install_github("immunogenomics/presto")
-
-# install ggplot2 version 3.4.4 
-# newer versions of ggplot2 are not compatible with ArchR package
-install_version("ggplot2", version = "3.4.4", repos = "http://cran.us.r-project.org") 
+devtools::install_github("immunogenomics/presto") 
 
 ```
 5. Restart RStudio.

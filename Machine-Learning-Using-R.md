@@ -13,7 +13,7 @@ The hands-on practice will focus on the algorithms:
 * K-means clustering (unsupervised)
 * Random forest (supervised)
 
-**Prior experience with R is required.** See introductory workshop: [Introduction to R for data analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-R-for-Data-Analysis)
+**Prior experience with R is required**, please review the [Introduction to R for data analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-R-for-Data-Analysis)
 
 ---
 

@@ -77,7 +77,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
 
 - If you encounter any errors, please restart RStudio and try re-installing the problematic package(s).
 - **If `caret` installation fails**, you may need to install an additional dependency:
-    ```
+    ```r
     install.packages("e1071")
     ```
 

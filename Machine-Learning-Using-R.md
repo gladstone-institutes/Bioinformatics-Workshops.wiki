@@ -50,6 +50,11 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
    # Clustering packages
    install.packages("cluster")        # Clustering algorithms
    install.packages("factoextra")     # Clustering visualization
+
+   # Bioconductor packages
+   if (!requireNamespace("BiocManager", quietly = TRUE))
+       install.packages("BiocManager")
+   BiocManager::install("SamSPECTRAL") # Spectral clustering
    ```
 3. **Verify installations:**  
    After installation, verify that all packages load correctly by running the following commands.
@@ -63,6 +68,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
    library(randomForest)
    library(cluster)
    library(factoextra)
+   library(SamSPECTRAL)
    ```
 
 ---

@@ -13,7 +13,7 @@ The hands-on practice will focus on the algorithms:
 * K-means clustering (unsupervised)
 * Random forest (supervised)
 
-**Prior experience with R is required.** See introductory workshop:[Introduction to R for data analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-R-for-Data-Analysis)
+**Prior experience with R is required.** See introductory workshop: [Introduction to R for data analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-R-for-Data-Analysis)
 
 ---
 
@@ -37,7 +37,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
 2. **Install Required R Packages**  
    Open RStudio and run the following commands in the console to install all required packages.
    If prompted to install from source, type 'y' to confirm
-   ```
+   ```r
    # Core packages
    install.packages("tidyverse")      # Data manipulation and visualization
    install.packages("skimr")          # Summary statistics
@@ -54,7 +54,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
 3. **Verify installations:**  
    After installation, verify that all packages load correctly by running the following commands.
    If all packages load without errors, you're ready!
-   ```
+   ```r
    # Load all packages to check for errors
    library(tidyverse)
    library(skimr)

@@ -18,7 +18,7 @@ The hands-on practice will focus on the algorithms:
 ---
 
 ### Learning Path
-![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/intermediate.png)&nbsp;&nbsp; 
+![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; 
 
 ---
 

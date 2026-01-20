@@ -39,9 +39,9 @@ Here's how:
 
 1. Download the [materials](https://www.dropbox.com/scl/fi/b2gbsws4iqeuy80saz1ih/Intro_to_R_workshop_materials.zip?rlkey=li6xfuxva1np5ryoq03dgrc49&dl=1). 
 
-2. Slides for [Part 1](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R_data_analysis_part_1.html)
+2. Slides for [Part 1](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R/Intro_to_R_data_analysis_part_1.html)
 
-3. Slides for [Part 2](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R_data_analysis_part_2.html)
+3. Slides for [Part 2](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R/Intro_to_R_data_analysis_part_2.html)
 
 ## Additional recommended materials for online learning
 

@@ -43,6 +43,15 @@ Here's how:
 
 3. Slides for [Part 2](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R/Intro_to_R_data_analysis_part_2.html)
 
+## AI Workshop Tutor
+
+Need help while working through the materials? This AI tutor is tailored to this workshop and can answer your R questions, explain concepts, and point you to relevant sections of the course materials.
+
+**Requirements:** A free [Claude account](https://claude.ai)
+
+<iframe src="https://claude.site/public/artifacts/56727eae-fc90-4f07-9a9e-f65639e19346/embed" title="Claude Artifact" width="100%" height="600" frameborder="0" allow="clipboard-write" allowfullscreen></iframe>
+
+
 ## Additional recommended materials for online learning
 
 1. UCSF library provides an excellent [Intro to R module](https://courses.ucsf.edu/course/view.php?id=5720) in its Collaborative Learning Environment. It has an instructional video to get started with RStudio, descriptive text, and exercises for practice. All of it is available in a user-friendly online environment. We highly recommend checking this out!

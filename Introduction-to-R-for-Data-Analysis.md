@@ -31,7 +31,7 @@ Click [here](https://www.dropbox.com/scl/fi/b2gbsws4iqeuy80saz1ih/Intro_to_R_wor
 
 ## Pre-workshop Instructions
 
-Before the workshop, complete [lesson 0](https://natalie-elphick.shinyapps.io/lesson_0/#section-introduction) to install R, RStudio, and the required packages. Please email the instructor if you have any questions or issues.
+Before the workshop, complete [lesson 0](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_R/Pre_Workshop_Setup.html) to install R, RStudio, and the required packages. Please email the instructor if you have any questions or issues.
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

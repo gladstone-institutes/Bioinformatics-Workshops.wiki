@@ -35,7 +35,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [Working with Biomedical Graph Databases](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Working-with-Biomedical-Graph-Databases)
 
 ## Machine Learning
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Machine Learning Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Machine-Learning-Using-R/)
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [Machine Learning Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Machine-Learning-Using-R/)
 
 ## Data Analysis Using R
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for Data Analysis](../wiki/Introduction-to-R-for-Data-Analysis) 

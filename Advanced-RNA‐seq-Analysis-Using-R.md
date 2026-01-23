@@ -1,7 +1,9 @@
-#Event Description#
+##Event Description
+
 This two session workshop will delve into three concepts/techniques used in the analysis of RNA-seq data. Normalization and batch correction followed by statistical models used for the analyses of RNA-seq data generated under repeated measures scenarios (e.g., longitudinal data) will be covered.
 
-#Requirements#
+##Requirements
+
 Prior attendance at bulk RNA-seq and Linear Mixed Effects Models workshops, or experience with analysis of transcriptomics data and also with data generated under repeated measures scenarios.
 Familiarity with R and RStudio (e.g., reading in files, working with lists and dataframes)
 Visit the [workshop site](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-scATAC%E2%80%90seq-data-analysis) for more details and materials.

@@ -45,11 +45,11 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-RNA-Seq-Analysis)
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate RNA-Seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Intermediate-RNA-Seq-Analysis-Using-R) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single Cell RNA-Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-RNA-Seq-Analysis) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced RNA-seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/scATAC%E2%80%90seq-and-scRNA%E2%80%90seq-data-integration) 
 
 ## ATAC-Seq Analysis
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to scATAC‐seq data analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-scATAC%E2%80%90seq-data-analysis) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [scATAC‐seq and scRNA‐seq data integration](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/scATAC%E2%80%90seq-and-scRNA%E2%80%90seq-data-integration) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced RNA-seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/scATAC%E2%80%90seq-and-scRNA%E2%80%90seq-data-integration) 
 
 
 ## Computational Genomics

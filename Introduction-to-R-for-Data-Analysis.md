@@ -47,7 +47,7 @@ Here's how:
 
 Need help while working through the materials? This AI tutor is tailored to this workshop and can answer your R questions, explain concepts, and point you to relevant sections of the course materials.
 
-**[Launch the AI Tutor](https://claude.site/artifacts/56727eae-fc90-4f07-9a9e-f65639e19346)** (requires a free [Claude account](https://claude.ai))
+**[Launch the AI Tutor](https://claude.ai/public/artifacts/d9689ff6-5ecc-4e7a-a860-35dde09da23c)** (requires a free [Claude account](https://claude.ai))
 
 
 ## Additional recommended materials for online learning

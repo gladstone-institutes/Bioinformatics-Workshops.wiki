@@ -58,11 +58,15 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 
 
 ## Network Analysis and Visualization
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology (not offered currently)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Cytoscape-and-Network-Biology)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Omics Data Visualization (not offered currently)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced Cytoscape Automation (not offered currently)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Advanced-Cytoscape-Automation) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Cytoscape-and-Network-Biology)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate Cytoscape for Omics Data Visualization*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Intermediate-Cytoscape-Networks-and-Omics-Data-Visualization) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced Cytoscape Automation*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Advanced-Cytoscape-Automation) 
+
+**\* Not currently offered**
 
 ## Pathway Analysis and Modeling
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Pathway-Analysis)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Using R (not offered currently)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Pathway-Analysis-Using-R)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png "Intermediate") [Introduction to Pathway Modeling (not offered currently)](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Pathway-Modeling) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp;  [Introduction to Pathway Analysis Using R*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Pathway-Analysis-Using-R)
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png "Intermediate") [Introduction to Pathway Modeling*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Pathway-Modeling)
+
+**\* Not currently offered** 

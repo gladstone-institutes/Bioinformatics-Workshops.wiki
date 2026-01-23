@@ -25,7 +25,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ## Statistics for Biologists
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)  &nbsp;&nbsp;&nbsp;[Experimental Design and Hypothesis Testing using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Experimental-Design-and-Hypothesis-testing-using-R) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Statistics of Enrichment Analysis Methods](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Statistics-of-Enrichment-Analysis-Methods) 
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to Linear Mixed Effects Models](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Linear-Mixed-Effects-Modeling)
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to Linear Mixed Effects Models](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Linear-Mixed-Effects-Models-in-R)
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Pipeline for Linear Mixed Effects Models in R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Pipeline-for-Linear-Mixed-Effects-Models-in-R)
 
 ## Computer Skills for Data Science

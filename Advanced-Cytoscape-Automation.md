@@ -1,3 +1,5 @@
+### _**Note:**_ This workshop is currently not offered by the Bioinformatics core. Instructions for self-guided learning are available in the [Online Learning](#online-learning) section.
+
 ### Description
 In this course, we will demonstrate the integration of Cytoscape into programmatic workflows and pipelines using R or Python. Following a brief review of the goals and capabilities of Cytoscape in network analysis, we will translate these into scriptable use cases for practical applications. The bulk of the course will be a hands-on demonstration of accessing and controlling Cytoscape from R/Python to perform a network analysis of tumor expression and variant data. The principles can be extended to other data types and research questions, as well as to other automation environments. By the end of this course you will be able to: 
  * Command programmatic control over Cytoscape,

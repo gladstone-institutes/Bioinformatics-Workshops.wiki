@@ -1,3 +1,5 @@
+### _**Note:**_ This workshop is currently not offered by the Bioinformatics core. Self-guided instructions are available in the [Online Learning](#online-learning) section.
+
 ### Description
 An introduction to Pathway Modeling for Biologists. We will begin with "why" and "how" to use pathways in research and publication figures. Before the hands-on section, we will provide an overview of pathway drawing, covering tools and curation steps, including PathVisio, WikiPathways, Curation Guidelines and the WikiPathways Curation Process. The hands-on portion will get you familiar with pathway drawing tools. You will then build your own pathways model based on a figure. You can use your own pathway of interest in this exercise.
 

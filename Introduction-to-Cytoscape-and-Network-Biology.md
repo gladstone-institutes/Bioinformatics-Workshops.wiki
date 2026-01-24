@@ -1,3 +1,5 @@
+### _**Note:**_ This workshop is currently not offered by the Bioinformatics core. Instructions for self-guided learning are available in the [Online Learning](#online-learning) section.
+
 ### Description
 The course will introduce the basic concepts of biological network analysis and provide practical instruction on commonly used tools and databases with a focus on Cytoscape to analyze and visualize biological networks. The course will comprise theoretical and practical sessions where course participants will learn how to perform different biological network analyses and how to visualize and interpret the results of such analyses.
 

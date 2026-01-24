@@ -1,3 +1,5 @@
+### _**Note:**_ This workshop is currently not offered by the Bioinformatics core. Instructions for self-guided learning are available in the [Online Learning](#online-learning) section.
+
 ### Description
 This course is a complement to “Introduction to Network Biology and Cytoscape” from the previous day. Following a brief review of the key concepts of network analysis, we will embark on a deep dive into data visualization and advanced Cytoscape features. We will work through three prepared use cases demonstrating various omics data types and strategies. You are encouraged to bring your own data as well. By the end of this course you will be able to: 
  * Know when and how to use Cytoscape in your research

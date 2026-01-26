@@ -1,5 +1,5 @@
 ### Description
-The learning objectives for this workshop include: 1) How to go from a matrix of raw gene expression counts to differentially expressed genes. 2) How to analyze experimental designs that go beyond 2-group comparisons using edgeR’s generalized linear modeling capabilities. 3) Ways to test specific hypotheses using a joint model fit. 
+The learning objectives for this workshop include 1) how to analyze RNA-seq data from raw gene counts, 2) how to model complex experimental designs and testing hypotheses to draw biological conclusions and 3) how to use generalized linear models implemented in R package edgeR.
 
 
 ### Learning Path

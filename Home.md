@@ -53,9 +53,10 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 
 
 ## Computational Genomics
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Genome-wide Association and Polygenic Risk Score Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Genome%E2%80%90wide-Association-and-Polygenic-Risk-Score-Analysis) 
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequence Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Whole-Genome-Sequence-Analysis) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Genome-wide Association and Polygenic Risk Score Analysis*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Genome%E2%80%90wide-Association-and-Polygenic-Risk-Score-Analysis) 
+### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Whole Genome Sequence Analysis*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Whole-Genome-Sequence-Analysis) 
 
+**\* Not currently offered**
 
 ## Network Analysis and Visualization
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to Cytoscape and Network Biology*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-Cytoscape-and-Network-Biology)

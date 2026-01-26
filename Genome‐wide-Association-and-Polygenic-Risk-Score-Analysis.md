@@ -1,3 +1,5 @@
+### _**Note:**_ This workshop is currently not offered by the Bioinformatics core.
+
 ### Description 
 
 After the human reference genome release, genome wide association studies (GWAS) have been performed to quantify the statistical association between common genetic variation and disease outcomes or quantitative traits, risk factors for diseases.

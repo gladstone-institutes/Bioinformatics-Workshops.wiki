@@ -1,3 +1,5 @@
+### _**Note:**_ This workshop is currently not offered by the Bioinformatics core. Instructions for self-guided learning are available in the [Online Learning](#online-learning) section.
+
 ### Description
 
 ### Learning Path

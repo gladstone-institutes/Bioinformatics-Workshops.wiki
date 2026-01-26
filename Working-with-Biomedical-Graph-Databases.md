@@ -1,3 +1,5 @@
+### _**Note:**_ This workshop is currently not offered by the Bioinformatics core.
+
 ### Description
 Scientific databases are a critical resource for modern biomedical researchers and practitioners. Graph databases are a specialized type of database the offer distinct advantages for storing and representing biomedical knowledge. Major NIH initiatives are funding the development of new biomedical graph databases to support advanced queries and reasoning not possible with traditional relational databases. Learn when graph databases are useful, what goes into their assembly and how to use them in your research.
 
@@ -10,8 +12,6 @@ The topics that we'll cover are listed below.
   * Contents and connections
   * Demonstration of queries and interpretation
   * Hands-on examples: online and scripted
-
-
 
 
 ### Learning Path

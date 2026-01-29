@@ -14,9 +14,11 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 
 ## Pre-workshop Instructions
 
-1. Follow instructions on WikiPathways for how to create and account, and install necessary tools: https://www.wikipathways.org/contribute.html
+1. Create a WikiPathways account: https://academy.wikipathways.org/stages/wp-account/
 
-2. Optional: Find a pathway to use for the hands-on part of the workshop. This can be any pathway figure from the scientific literature, or a manually created pathway figure relevant to your research, in any graphical format. We will also review strategies for how to find pathway figures during the workshop.
+2. Install PathVisio and setup mapping databases: https://academy.wikipathways.org/stages/walk-install-pv/
+
+3. Optional: Find a pathway to use for the hands-on part of the workshop. This can be any pathway figure from the scientific literature, or a manually created pathway figure relevant to your research, in any graphical format. We will also review strategies for how to find pathway figures during the workshop.
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

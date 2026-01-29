@@ -24,3 +24,9 @@ Coming soon.
 
 ## Online Learning
 Coming soon.
+
+## AI Use Acknowledgement
+Claude (Anthropic) was used as an aid in developing and adapting materials for this workshop. All content was reviewed and approved by the workshop instructor.
+
+## Attribution
+Adapted from [The AI Fluency Framework](https://www.anthropic.com/education) by Rick Dakan, Joseph Feller, and Anthropic, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

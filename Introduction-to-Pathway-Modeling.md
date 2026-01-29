@@ -14,21 +14,9 @@ An introduction to Pathway Modeling for Biologists. We will begin with "why" and
 
 ## Pre-workshop Instructions
 
-1. Install PathVisio 
-* Install the binary version of [PathVisio](https://pathvisio.github.io/downloads). This will download a zipped folder. Unzip it and move the folder, "pathvisio-3.3.0” to Applications. 
-* On Mac: To launch PathVisio, start Terminal and navigate to the "pathvisio-3.3.0” folder under Applications. Type "sh pathvisio.sh” in the Terminal to launch PathVisio. 
-* On Windows: double-click the pathvisio.bat file in the "pathvisio-3.3.0" folder. 
-Note: If PathVisio doesn't launch, you may not have Java installed, or may have the wrong version. PathVisio requires Java 8, which is available for download [here](https://www.java.com/en/download/manual.jsp).
-* Install the WikiPathways plugin for PathVisio by going to “Plugins > Plugin manager” and selecting the “WikiPathways plugin”. If you are having problems installing the plugin, see [PathVisio FAQs](https://pathvisio.github.io/faq#plugin-installation).
-* Download [mapping databases](https://bridgedb.github.io/data/gene_database/). For this workshop, you will need two databases: the Metabolites database from the Metabolites section and the Homo sapiens from the Gene product/protein database section. In PathVisio, load the two databases under "Data>Select Gene Database" and "Data>Select Metabolite Database" respectively.
+1. Follow instructions on WikiPathways for how to create and account, and install necessary tools: https://www.wikipathways.org/contribute.html
 
-For detailed installation instructions see the [PathVisio website](https://pathvisio.github.io/tutorials/installation_guide.html#binary-installation).
-
-2. Create an account at WikiPathways
-* Go to WikiPathways and [create an account](https://www.wikipathways.org/index.php?title=Special:UserLogin&type=signup&returnto=WikiPathways)
-* Send an email to kristina DOT hanspers AT gladstone DOT ucsf DOT edu with your WikiPathways account name. This is so that we can update permissions for your account to enable you to upload pathways to WikiPathways.
-
-3. Optional: Find a pathway to use for the hands-on part of the workshop. This can be any pathway figure from the scientific literature, or a manually created pathway figure relevant to your research, in any graphical format. We will also review strategies for how to find pathway figures during the workshop.
+2. Optional: Find a pathway to use for the hands-on part of the workshop. This can be any pathway figure from the scientific literature, or a manually created pathway figure relevant to your research, in any graphical format. We will also review strategies for how to find pathway figures during the workshop.
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

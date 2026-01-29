@@ -1,0 +1,26 @@
+### Description
+Whether you're new to AI tools like Claude or ChatGPT or already using them in your research, this hands-on workshop will help you get more out of them.
+
+You'll learn how to communicate effectively with AI tools through the "4 Ds" framework: Delegation (knowing when AI can help), Description (crafting effective prompts), Discernment (critically evaluating AI outputs), and Diligence (using AI ethically and responsibly). No coding or programming involved. While we'll use Claude for demonstrations, these skills transfer across AI tools and will remain relevant as the technology evolves.
+
+By the end of this workshop you should be comfortable with:
+- Identifying tasks that are well-suited for AI assistance
+- Writing clear, effective prompts to get useful results
+- Evaluating AI outputs for accuracy and appropriateness
+- Recognizing limitations and potential biases in AI responses
+- Applying ethical best practices when using AI in research
+
+Prerequisites: No prior AI or programming experience required. Participants need only a laptop and a free Claude account (sign up at claude.ai). Please register for the workshop using the same email address associated with your Claude account.
+
+### Learning Path
+![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop. No prior experience with AI tools or programming is required. No prerequisites. **Absolute beginners are especially welcome!**
+
+## Materials
+Coming soon.
+
+## Pre-workshop Instructions
+1. Bring a laptop to the workshop.
+2. Sign up for a free Claude account at [claude.ai](https://claude.ai) **using the same email address you used to register for the workshop**.
+
+## Online Learning
+Coming soon.

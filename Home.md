@@ -39,6 +39,9 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ## Machine Learning
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [Machine Learning Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Machine-Learning-Using-R/)
 
+## AI for Research
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [AI Fluency for Biologists](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/AI-Fluency-for-Biologists)
+
 ## Data Analysis Using R
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for Data Analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for Data Visualization](../wiki/Intermediate-R-for-Data-Visualization) 

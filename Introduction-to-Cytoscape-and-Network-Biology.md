@@ -26,7 +26,7 @@ Bring your laptop. Instructions on installing Cytoscape will be provided prior t
 Please go through this pre-workshop checklist _**before**_ the class: 
 
 1. Install the latest version of Cytoscape: 
-   * Download latest version of 3.10.1: https://cytoscape.org/download.html
+   * Download latest version of Cytoscape: https://cytoscape.org/download.html
    * Launch installer and complete installation
 2. That’s it! You’re ready for the workshop.
 

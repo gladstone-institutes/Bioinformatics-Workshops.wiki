@@ -7,8 +7,7 @@ You’ll learn how to perform quality check of the raw data in the typical forma
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). No prior experience required. No prerequisites.
 
 ## Materials
-
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) to download the materials.
+_Coming soon!_
 
 ## Pre-workshop instructions
 1. Download and install Docker Desktop from [**the official website**](https://www.docker.com/products/docker-desktop/).
@@ -43,6 +42,11 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/ra
      # check if the docker image was downloaded successfully
      docker images
      ```
+
+## Additional preparation materials 
+- During the workshop, we will focus on bulk RNA‑seq data analysis using fastq files as the starting point. We will not cover library preparation and sequencing. If you want background on these topics, please review this [slide deck](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/Library_preparation_slides.pptx) and this [Illumina RNA‑seq playlist](https://youtube.com/playlist?list=PLKRu7cmBQlaiQncJ1JA5y5ddgF81U0oOr).
+- Familiarity with Unix is required for the demo. If you are not familiar with Unix, please watch the [recording](https://www.dropbox.com/scl/fo/m5bbadyqi6iic98i576or/AGomtYeXDBahXTj06CsN1hI) of our Intro to Unix workshop.
+
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 

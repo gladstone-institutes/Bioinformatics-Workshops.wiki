@@ -16,11 +16,19 @@ Prerequisites: No prior AI or programming experience required. Participants need
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop. No prior experience with AI tools or programming is required. No prerequisites. **Absolute beginners are especially welcome!**
 
 ## Materials
-Coming soon.
+
 
 ## Pre-workshop Instructions
 1. Bring a laptop to the workshop.
 2. Sign up for a free Claude account at [claude.ai](https://claude.ai) **using the same email address you used to register for the workshop**.
+
+## Slides
+
+1. Slides for [Part 1](https://gladstone-institutes.github.io/Bioinformatics-Workshops/AI_Fluency/AI_Fluency_Part_1.html)
+
+2. Slides for [Part 2](https://gladstone-institutes.github.io/Bioinformatics-Workshops/AI_Fluency/AI_Fluency_Part_2.html)
+
+
 
 ## Online Learning
 Coming soon.

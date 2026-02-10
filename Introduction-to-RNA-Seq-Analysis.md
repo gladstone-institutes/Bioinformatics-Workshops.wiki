@@ -7,7 +7,8 @@ You’ll learn how to perform quality check of the raw data in the typical forma
 ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). No prior experience required. No prerequisites.
 
 ## Materials
-_Coming soon!_
+* [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx)
+* Hands-on materials
 
 ## Pre-workshop instructions
 1. Download and install Docker Desktop from [**the official website**](https://www.docker.com/products/docker-desktop/).

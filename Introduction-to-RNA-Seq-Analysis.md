@@ -48,6 +48,34 @@ _Coming soon!_
 - Familiarity with Unix is required for the demo. If you are not familiar with Unix, please watch the [recording](https://www.dropbox.com/scl/fo/m5bbadyqi6iic98i576or/AGomtYeXDBahXTj06CsN1hI) of our Intro to Unix workshop.
 
 
+## Troubleshooting
+
+* **Error:"Container name already in use"**  
+  **Fix:** Remove the old container and try again:
+  ```
+  docker rm rnaseq_day1
+  ```  
+
+* **Files Missing Inside Container**  
+  `ls /data` shows nothing or is missing files.  
+  **Check:**
+  1. Is Docker Desktop running?
+  2. Is the path in your `-v` flag correct?
+  3. Do the files exist in your workshop folder on your computer?
+
+* **Error:"Cannot connect to the Docker daemon"**  
+  **Fix:** Open Docker Desktop and wait for it to fully start (whale icon stops animating).
+
+* **Docker Is Slow on Apple Silicon Macs**  
+  On M1/M2/M3/M4 Macs, Docker runs through an emulation layer. This is normal — steps like STAR indexing will take longer than on Intel systems.
+
+* **Restarting a Stopped Container**  
+  If you exited a container but did not remove it, you can restart it:
+  ```
+  docker ps -a                 # List all containers
+  docker start -i rnaseq_day1  # Restart the container
+  ```
+ 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. 
 Here's how:

@@ -31,7 +31,8 @@ Prerequisites: No prior AI or programming experience required. Participants need
 
 
 ## Online Learning
-Coming soon.
+- [AI Fluency Tutor](https://claude.ai/public/artifacts/af6a53e5-ffe3-40a4-94fa-e168193d66bb) - Interactive tutor app for practicing AI fluency skills
+- [Anthropic Learning Resources](https://www.anthropic.com/learn) - Free online courses from Anthropic
 
 ## AI Use Acknowledgement
 Claude (Anthropic) was used as an aid in developing and adapting materials for this workshop. All content was reviewed and approved by the workshop instructor.

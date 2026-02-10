@@ -32,7 +32,7 @@ Docker allows you to run all bioinformatics tools without installing them indivi
    - Most users: choose **AMD64** (for Intel or AMD processors)
    - Surface Pro X or Snapdragon laptops: choose **ARM64**
    - Not sure? Choose AMD64 — it works on the vast majority of Windows computers
-2. During installation, ensure **"Use WSL 2 instead of Hyper-V"** is checked
+2. Run the installer and follow the prompts
 3. Restart your computer when prompted
 4. If prompted for a WSL kernel update, open **Command Prompt** and run:
    ```
@@ -42,55 +42,38 @@ Docker allows you to run all bioinformatics tools without installing them indivi
 5. Launch Docker Desktop. You do not need to log in or create a Docker account.
 
 #### Linux
-1. Install Docker: `sudo apt-get install docker.io` (Ubuntu/Debian) or `sudo dnf install docker` (Fedora)
-2. Start Docker: `sudo systemctl start docker`
-3. Add yourself to the docker group (to avoid typing `sudo` every time):
-   ```
-   sudo usermod -aG docker $USER
-   ```
-   Then log out and back in.
+1. Download and install Docker Desktop for Linux from the link above
+2. Launch Docker Desktop
 
 ### 2. Verify Docker Installation
-
 Open your terminal:
 - **Mac**: Press **Cmd + Space**, type **Terminal**, press Enter
 - **Windows**: Press the **Windows key**, type **cmd**, press Enter
 - **Linux**: Press **Ctrl + Alt + T**
 
 Run:
-
 ```
 docker --version
 ```
-
 You should see the Docker version printed. Then verify it can run containers:
-
 ```
 docker run hello-world
 ```
-
 If you see "Hello from Docker!", you are ready.
 
 ### 3. Download the Docker Image
-
 In the same terminal, run:
-
 ```
 docker pull nfcore/rnaseq
 ```
-
 This downloads about 3 GB and may take several minutes. You only need to do this once.
-
 **Verify the image was downloaded:**
-
 ```
 docker images
 ```
-
 You should see `nfcore/rnaseq` in the list. This confirms the image was downloaded successfully.
 
 ### 4. Download the Workshop Materials
-
 Download the hands-on materials folder from: **[DOWNLOAD LINK — TO BE ADDED]**
 
 Place the folder in an easy-to-find location:

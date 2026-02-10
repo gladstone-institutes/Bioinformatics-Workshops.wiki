@@ -10,7 +10,7 @@ You’ll learn how to perform quality check of the raw data in the typical forma
 * [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx)
 * [Hands-on materials](https://www.dropbox.com/scl/fi/fk5ex3foqlzen2m1y1te3/Intro_to_RNA-seq_data_analysis.zip?rlkey=ou48ex4cju056hznqzyuao6n8&dl=0)
 
-## Pre-Workshop Setup Instructions
+## Pre-Workshop Instructions
 
 Please complete the following steps **before** the workshop.
 

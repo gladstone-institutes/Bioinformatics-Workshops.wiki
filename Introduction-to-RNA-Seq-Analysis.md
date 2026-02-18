@@ -126,9 +126,6 @@ Here's how:
 
 3. Each section contains relevant background on the tools/tech and describes files that should be used as input to the tools. Please go through these step-by-step and read the suggested reading material.
 
-## Recordings
-_Coming soon_
-
 
 ## Additional materials after completion
 

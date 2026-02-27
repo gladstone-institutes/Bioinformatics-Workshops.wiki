@@ -1,11 +1,11 @@
 ### Description
-This 2-session hands-on workshop will provide an introduction to a typical single-cell ATAC-seq protocol and focus on the data analysis steps to address unique computational challenges before the downstream analysis.
- 
-You’ll learn how to perform quality checks of raw data in the typical format provided by sequencing centers, how to process the data, perform dimensionality reduction for visualization, clustering and cell type annotation, generate a gene score matrix to identify cell types, and perform motif and peak enrichment using ArchR. 
+This three-session, hands-on workshop provides an introduction to a typical single-cell ATAC-seq analysis and focuses on the data analysis steps to address unique computational challenges before the downstream analysis.
+
+You’ll learn how to perform quality checks of raw data in the typical format provided by sequencing centers, how to process the data, perform dimensionality reduction for visualization, clustering and cell type annotation, generate a gene score matrix to identify cell types, perform motif and peak enrichment, differential chromatin accessibility analysis and jointly analyze multi-omic (expression and chromatin accessibility) data sets using ArchR. 
 
 Prior experience with transcriptomics data or attendance at an scRNA-seq or bulk RNA-seq workshop is required. 
 
-_Note: Attendance at both sessions is highly recommended. Each session builds upon prior sessions._
+_Note: Attendance at both sessions is highly recommended. The subsequent sessions build upon the previous ones._
 
  
 **Required experience:**

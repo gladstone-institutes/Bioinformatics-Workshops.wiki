@@ -53,7 +53,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced RNA-seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Advanced-RNA%E2%80%90seq-Analysis-Using-R) 
 
 ## ATAC-Seq Analysis
-### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [scATAC‐seq Analysis using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/scATAC%E2%80%90seq-Analysis-Using-R) 
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [scATAC-seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/scATAC%E2%80%90seq-Analysis-Using-R) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [scATAC‐seq and scRNA‐seq data integration](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/scATAC%E2%80%90seq-and-scRNA%E2%80%90seq-data-integration) 
 
 

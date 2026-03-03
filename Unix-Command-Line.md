@@ -48,27 +48,26 @@ The second part will cover more advanced commands and shell scripting. This work
 - Check which shell your terminal is set to by typing `echo $0` and pressing enter/return.
 - If it is not set to bash, you can change it by typing `chsh -s /bin/bash` and pressing enter/return. You will need to restart your terminal for the changes to take effect.
 
-**Windows**  
+Windows 11
 
-Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line. This allows you to run a virtual machine on your PC that runs the Ubuntu OS (UNIX based).
-
-- Open the Microsoft Store and search for "Ubuntu 22.04.3 LTS".
-- Click on the "Ubuntu 22.04.3 LTS" app and click "Get" to install it.
-- Once installed, click "Launch" to open the Ubuntu terminal.
+Since Windows is not a UNIX based operating system, Windows Subsystem for Linux (WSL) is required to access the UNIX command line (please note that admin permissions are required to install WSL). This allows you to run a virtual machine on your PC that runs the Ubuntu OS (UNIX based).
+- Open PowerShell or Command Prompt as Administrator (right-click → "Run as administrator").
+- Run the following command: wsl --install
+- Restart your computer if prompted.
+- After restarting, open the Ubuntu app from the Start menu.
 - You will be prompted to create a username and password for your Ubuntu account (can be different from your Windows user account).
-- Open the app to access terminal
 - Open the properties of the Ubuntu terminal by right clicking on the title bar and selecting "Properties".
 - In the "Options" tab, check the box next to "Use Ctrl+Shift+C/V as Copy/Paste" and click OK.
 - Note that copy and paste in the Ubuntu terminal is done using Ctrl+Shift+C and Ctrl+Shift+V, respectively.
-- You are now ready to use the UNIX command line on your Windows machine.
+- Your Windows files are accessible from Ubuntu at /mnt/c/. For example, your Desktop is at /mnt/c/Users/YourUsername/Desktop. You can navigate there with: cd /mnt/c/Users/YourUsername/
 
-If you run into any issues, contact us at the emails on the bottom of this page. 
+You are now ready to use the UNIX command line on your Windows machine.
 
 
 ## Online Learning
 You can access these materials remotely at any time and go through them at your own pace. Just follow the commands in the slides. Type each command in your terminal and press enter/return.
 
-If you have any questions, please contact Natalie Elphick (natalie.elphick@gladstone.ucsf.edu) or the Bioinformatics Core (bioinformatics@gladstone.ucsf.edu).
+If you have any questions, please contact Natalie Gill (natalie.gill@gladstone.ucsf.edu) or the Bioinformatics Core (bioinformatics@gladstone.ucsf.edu).
 
 
 ## Additional recommended materials for online learning

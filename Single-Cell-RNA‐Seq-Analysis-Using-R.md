@@ -52,10 +52,12 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
     install.packages("sctransform") # Normalization
     install.packages("patchwork")   # Plot arrangement
     install.packages("future")      # Parallel processing of tasks
+    install.packages("progressr")   # Progress bars for parallel processing
+    install.packages("scCustomize") # Enhanced Seurat plotting
 
     # Check Seurat version
     library(Seurat)
-    packageVersion("Seurat")   # Should be 4.0 or higher
+    packageVersion("Seurat")   # Should be 5.0 or higher
 
     # If prompted to install from source, type 'y' to confirm
 

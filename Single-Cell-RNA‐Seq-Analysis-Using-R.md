@@ -22,7 +22,7 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 
 ## Materials
 
-1. The code and input data for the hands-on sessions can downloaded [here](https://www.dropbox.com/scl/fi/xpz0silpx8to0wrlxdccz/scRNAseq_workshop_hands_on_materials.zip?rlkey=2oh5lafzrxsuc20kcxf7wzme9&dl=1).
+1. The code and input data for the hands-on sessions can be downloaded [here](https://www.dropbox.com/scl/fi/xpz0silpx8to0wrlxdccz/scRNAseq_workshop_hands_on_materials.zip?rlkey=2oh5lafzrxsuc20kcxf7wzme9&dl=1).
 2. Once the download completes, unzip the zip file and complete the pre-workshop instructions below.
 
 ## Pre-Workshop Instructions

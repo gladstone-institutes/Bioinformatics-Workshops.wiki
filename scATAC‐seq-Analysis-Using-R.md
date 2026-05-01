@@ -12,7 +12,7 @@ _Note: Attendance at all sessions is highly recommended. The subsequent sessions
 
 ## Materials
 _Note: The download file is ~1-2 GB. However, running the workshop materials will generate additional files and the total disk usage can grow to **10-15 GB or more**. Please make sure you have sufficient free space on your computer before getting started._
-1. There is a zip file with code and data at [this link](TBD).
+1. There is a zip file with code and data at [this link](https://www.dropbox.com/scl/fi/nuv5xw0a1eie5gmo1me78/scATACseq_workshop_hands_on_materials.zip?rlkey=a5yy0yngx97huwjz94zbp5lmv&st=8w6votq1&dl=0).
 2. Open the link, press the download button (usually on the top right corner), and select "Direct Download" if a menu pops up.
 3. The zip file download should start.
 4. Unzip the zip file. You should have a folder called `scATACseq_workshop_hands_on_materials` containing a `data/` subfolder and 4 `.Rmd` files.  
@@ -52,8 +52,10 @@ _Note: The download file is ~1-2 GB. However, running the workshop materials wil
 8. Open `1_preprocess_scRNAseqdata.Rmd` in RStudio and click **Knit**.
 9. Open `2_create_arrow_files_scATACseqdata.Rmd` in RStudio and click **Knit**.  
 
-> _If your installations were successful, knitting each Rmd will run all the steps and generate an HTML report, one for each of the 2 Rmd files. This may take some time. Steps 8 and 9 are especially time-consuming (10-20 minutes each). Please make sure to complete all steps before the workshop._
+> _If your installations were successful, knitting each Rmd will run all the steps and generate an HTML report, one for each of the 2 Rmd files. This may take some time. Steps 8 and 9 are especially time-consuming (10-20 minutes each). Please make sure to complete all steps before the workshop._  
+
+> _If you run into any issues, check the [known issues and resolutions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/sc-atac-seq-analysis-using-r/ArchR_demo_issues_and_resolutions.txt) document._
 
 #### Optional Steps
 10. Install MACS3 following the instructions [here](https://macs3-project.github.io/MACS/docs/INSTALL.html). If you run into issues, skip this step. You can use ArchR's built-in peak caller instead.
-11. *(Wynton users only)* If you have access to Wynton, you can alternatively follow [these instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-sc-atac-seq/wynton_launch_instructions.txt) to get ready to run the demo.
+11. *(Wynton users only)* If you have access to Wynton, you can alternatively follow [these instructions](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/sc-atac-seq-analysis-using-r/wynton_launch_instructions.txt) to get ready to run the demo.

@@ -17,7 +17,7 @@ We will go over these [Session 1 slides](https://www.dropbox.com/scl/fi/9jlotdqh
     install.packages("magrittr")  # for data frame manipulation
     install.packages("lme4")      # workhorse implementation of mixed models
     install.packages("lmerTest")  # to get approximate p-values
-    install.packages("devtools"). # for installation of RMeDPower2
+    install.packages("devtools") # for installation of RMeDPower2
 
     # ── github packages ──
     devtools::install_github('gladstone-institutes/RMeDPower2', build_vignettes=TRUE)

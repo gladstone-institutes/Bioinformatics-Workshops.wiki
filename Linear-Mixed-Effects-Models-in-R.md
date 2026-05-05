@@ -21,4 +21,12 @@ We will go over these [Session 1 slides](https://www.dropbox.com/scl/fi/9jlotdqh
 
     # ── github packages ──
     devtools::install_github('gladstone-institutes/RMeDPower2', build_vignettes=TRUE)
+
+    # ── to run the Rshiny app ──
+    install.packages("shiny")     
+    install.packages("shinydashboard")  
+    install.packages("DT")      
+    install.packages("jsonlite")  
+
+
 ```

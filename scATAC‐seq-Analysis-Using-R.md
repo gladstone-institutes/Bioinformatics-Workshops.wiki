@@ -17,6 +17,9 @@ _Note: The download file is ~1-2 GB. However, running the workshop materials wil
 3. The zip file download should start.
 4. Unzip the zip file. You should have a folder called `scATACseq_workshop_hands_on_materials` containing a `data/` subfolder and 4 `.Rmd` files.  
 
+## Slides
+_Coming soon!_  
+
 ## Pre-Workshop Instructions
 1. Install [R](https://www.r-project.org/) and [RStudio](https://posit.co/products/open-source/rstudio/).
 2. **Mac users only:** Install the necessary [mandatory tools](https://mac.r-project.org/tools/) before proceeding with the R package installations below.

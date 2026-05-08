@@ -18,7 +18,7 @@ _Note: The download file is ~1-2 GB. However, running the workshop materials wil
 4. Unzip the zip file. You should have a folder called `scATACseq_workshop_hands_on_materials` containing a `data/` subfolder and 4 `.Rmd` files.  
 
 ## Slides
-Please download the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/sc-atac-seq-analysis-using-r/%5BSPRING%202026%5D%20scATAC-seq%20Analysis%20Using%20R%20(May%2011-12%2C%202025).pdf)
+Please download the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/sc-atac-seq-analysis-using-r/%5BSPRING%202026%5D%20scATAC-seq%20Analysis%20Using%20R%20(May%2011-12%2C%202025).pdf) for the three sessions.
 
 ## Pre-Workshop Instructions
 1. Install [R](https://www.r-project.org/) and [RStudio](https://posit.co/products/open-source/rstudio/).

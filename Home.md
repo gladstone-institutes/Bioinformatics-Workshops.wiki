@@ -31,7 +31,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ## Computer Skills for Data Science
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Unix Command Line - parts I,II](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Unix-Command-Line) 
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Using Git and GitHub*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Using-Git-and-GitHub)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Introduction to CoreHPC](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-CoreHPC)
+### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Introduction to CoreHPC](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-CoreHPC)
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Working on Wynton HPC*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Working-on-Wynton-HPC) 
 ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [Working with Biomedical Graph Databases*](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Working-with-Biomedical-Graph-Databases)
 

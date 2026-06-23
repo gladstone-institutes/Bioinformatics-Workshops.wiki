@@ -48,8 +48,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
 ### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [Intermediate R for Data Visualization](../wiki/Intermediate-R-for-Data-Visualization) 
 
 ## RNA-Seq Analysis
-### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-RNA-Seq-Analysis)
-### ![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp;&nbsp; [RNA-seq II: DGE analysis using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Intermediate-RNA-Seq-Analysis-Using-R) 
+### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to RNA-Seq Analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-RNA%E2%80%90Seq-Analysis)
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Single Cell RNA-Seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Single-Cell-RNA%E2%80%90Seq-Analysis-Using-R) 
 ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Advanced RNA-seq Analysis Using R](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Advanced-RNA%E2%80%90seq-Analysis-Using-R) 
 

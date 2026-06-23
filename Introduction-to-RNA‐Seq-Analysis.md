@@ -1,19 +1,27 @@
 ### Description
-Gene expression is central to cell biology. Disease pathways often involve changes in the expression levels of at least some genes. RNA-seq has become one of the most popular experimental methods to quantify gene expression levels. This 2-day hands-on workshop will provide an introduction to a typical bulk RNA-seq protocol and focus on the data analysis steps for recovering actionable insights.
+RNA-seq provides powerful insights into gene expression and cellular processes. Unlock the full potential of your RNA-seq data in this introductory, hands-on 3-session workshop covering a typical bulk RNA-seq workflow, from processing raw sequencing reads to identifying differentially expressed genes and interpreting their biological significance.  
 
-You’ll learn how to perform quality check of the raw data in the typical format provided by sequencing centers, process it by trimming adapters, map trimmed reads to a reference genome, and tally gene-wise counts. You’ll learn to analyze high-throughput data using docker, learn about various methods of quality control at each step, and interpret data formats such as FASTQ, BAM, and GFF. No prior RNA-seq experience is required.
+In the first two sessions, you'll learn how to perform a quality check of raw data in the formats provided by sequencing centers, trim adapters, map reads to a reference genome, and tally gene-wise counts. In session 3, you'll then bring those counts into R to model complex experimental designs and test hypotheses using edgeR's generalized linear models to extract real biological meaning from your data.
 
 ### Learning Path
-![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis). No prior experience required. No prerequisites.
+![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis).  
+
+**Prerequisites for demo**: Participants should be comfortable running commands on the **Unix** command line and have prior experience with **R**.
 
 ## Materials
+**Sessions 1 & 2**
 * [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx)
-* [Hands-on materials](https://www.dropbox.com/scl/fi/y1jus86qoll93bcegbo2p/Intro_to_RNA-seq_data_analysis.zip?rlkey=soptz05iiuevb30dvegl6dat0&dl=0)
+* [Hands-on materials](https://www.dropbox.com/scl/fi/y1jus86qoll93bcegbo2p/Intro_to_RNA-seq_data_analysis.zip?rlkey=soptz05iiuevb30dvegl6dat0&dl=0)  
+
+**Session 3**  
+* Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2026Feb_IntemediateRNAseq.zip) to download the materials and the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/%5BSpring%202026%5D%20RNA-Seq%20II_%20Differential%20Gene%20Expression%20Analysis%20Using%20R.pdf).
+* We will be using the dataset and pipeline described in this [tutorial article by Chen et al.](https://f1000research.com/articles/5-1438/v2).
 
 ## Pre-Workshop Instructions
 
 Please complete the following steps **before** the workshop.
 
+### Sessions 1 & 2
 ### 1. Install Docker Desktop
 Docker allows you to run all bioinformatics tools without installing them individually. Everything runs inside a pre-built container.  
 **Download:** https://www.docker.com/products/docker-desktop/
@@ -91,7 +99,34 @@ The folder contains:
 - `fastq/` — Raw sequencing data (4 FASTQ files)
 - `reference_genome/` — Human chr16 reference (FASTA + GTF)
 
-> **Note:** You do not need to open or run the Day 1 or Day 2 guides before the workshop. We will walk through them together during the live sessions.
+> **Note:** You do not need to open or run the Day 1 or Day 2 guides before the workshop. We will walk through them together during the live sessions.  
+
+### Session 3
+Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `pheatmap`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
+Follow this instructions:
+1. Open Rstudio
+2. Enter the commands below to install the required packages. 
+```r
+install.packages("magrittr")
+install.packages("statmod")
+install.packages("pheatmap") 
+install.packages("BiocManager")
+BiocManager::install("edgeR")
+BiocManager::install("org.Mm.eg.db")
+install.packages("tidyverse")
+install.packages("ggplot2")
+```
+
+3. Verify the correct installation uploading the library with library(package_name)
+```r
+library(magrittr)
+library(statmod)
+library(pheatmap)
+library(edgeR)
+library(org.Mm.eg.db)
+library(tidyverse)
+library(ggplot2)
+```
 
 
 ## Additional preparation materials 

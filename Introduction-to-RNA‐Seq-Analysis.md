@@ -4,7 +4,7 @@ RNA-seq provides powerful insights into gene expression and cellular processes. 
 In the first two sessions, you'll learn how to perform a quality check of raw data in the formats provided by sequencing centers, trim adapters, map reads to a reference genome, and tally gene-wise counts. In session 3, you'll then bring those counts into R to model complex experimental designs and test hypotheses using edgeR's generalized linear models to extract real biological meaning from your data.
 
 ### Learning Path
-![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/images/novice.png)&nbsp;&nbsp; This is an introductory workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis).  
+![Intermediate](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/intermediate.png)&nbsp;&nbsp; This is an intermediate-level workshop in the [RNA-Seq Analysis series](Home#rna-seq-analysis).  
 
 **Prerequisites for demo**: Participants should be comfortable running commands on the **Unix** command line and have prior experience with **R**.
 

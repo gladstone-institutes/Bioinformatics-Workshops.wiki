@@ -13,7 +13,7 @@ No background in statistics is required.
 
 ## Materials
 
-* [Slides](https://www.dropbox.com/scl/fi/yhqqrhqm97zpv3x4fye1r/IntroStatsExpDesignHT_MT.pptx?rlkey=440zke7g46xyp6523a91axtuj&dl=1): We will go over these slides during this workshop.
+* [Slides](https://www.dropbox.com/scl/fi/62gazjjimcp30x2jjjh8a/IntroStatsExpDesignHT_MT.pptx?rlkey=2w0a2db0p4e9dvblx095rpo4o&dl=0): We will go over these slides during this workshop.
 * [Code to go over](https://www.dropbox.com/scl/fi/bjfhdsudei2poscmpo8f1/IntroStatsExpDesignHT.Rmd?rlkey=l7cs6repghkv8as9ocygebq3d&dl=1): We will work through this code during the workshop.
 * [Code output](https://www.dropbox.com/scl/fi/o7pg5b30pvedvurx48g1p/IntroStatsExpDesignHT.html?rlkey=4ajx8fig8k686iqdowkx75pwv&dl=1): The output of the above code is generated in this file.
 * [Primer on testing](https://www.dropbox.com/s/aaa2pqa7v91j4rh/MuckeLabStatisticsPrimer_2019.docx?dl=0): This is a word document detailing a flowchart guiding you towards simple hypothesis tests. This was prepared with Lennart Mucke and his lab.

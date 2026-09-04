@@ -26,6 +26,8 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 
 ### Moving from Wynton
 
+This guide was made for Gladstone so there is content that is not applicable for UCSF users.
+
 - [Wynton to CoreHPC Migration Slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_CoreHPC/Wynton_to_CoreHPC_Migration.html) - a side-by-side for existing Wynton users at Gladstone (SGE to SLURM, path changes, partition equivalents)
     -   [PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_CoreHPC/Wynton_to_CoreHPC_Migration.html?print-pdf)
 

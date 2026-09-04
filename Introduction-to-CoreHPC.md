@@ -42,12 +42,18 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 -   Connect to the network for the half you plan to use. For the UCSF half, that is the UCSF network (UCSFwpa) or the UCSF VPN. For the Gladstone half, that is the Gladstone network (wired, Gladstone-MB, or the Ivanti VPN) on a Gladstone device. For additional information, please contact your IT department.
 -   Log in ahead of time to confirm access. You reach a login node in two hops, through a bastion:
 
+####  Gladstone:
 ```
-ssh <username>@chpc-gs-bastion-vm1.corehpc.ucsf.edu    # Gladstone half
+ssh <username>@chpc-gs-bastion-vm1.corehpc.ucsf.edu
+# Approve the DUO push on your phone
 ssh chpc-gs-login-vm1
 ```
-
-Substitute `chpc-ucsf-bastion-vm1` and `chpc-ucsf-login-vm1` for the UCSF half. Then approve DUO the push on your phone.
+####  UCSF:
+```
+ssh <username>@chpc-ucsf-bastion-vm1.corehpc.ucsf.edu
+# Approve the DUO push on your phone
+ssh chpc-ucsf-login-vm1
+```
 
 **Note: which login node you connect through determines which half's compute and storage you get.**
 

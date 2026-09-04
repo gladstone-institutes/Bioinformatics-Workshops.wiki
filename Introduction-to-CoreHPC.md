@@ -58,7 +58,7 @@ ssh chpc-ucsf-login-vm1
 **Note: which login node you connect through determines which half's compute and storage you get.**
 
 ## Online Learning
-- CoreHPC documentation on the UCSF wiki (requires a UCSF email address, and the Gladstone network to view):
+- CoreHPC documentation on the UCSF wiki (requires a UCSF email address, and the Gladstone or UCSF network/VPN to view):
     - [CoreHPC Access Primer](https://wiki.library.ucsf.edu/x/m2LwKg)
     - [CoreHPC Frequently Asked Questions](https://wiki.library.ucsf.edu/spaces/CHPC/pages/720396966/CoreHPC+Frequently+Asked+Questions+FAQ+)
 - Gladstone users can contact Gladstone IT for help with access, HIVE shares, and networking

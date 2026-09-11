@@ -23,7 +23,7 @@ The hands-on practice will focus on the algorithms:
 ---
 
 ### Materials
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-machine-learning/introML_workshop_materials.zip?raw=true) to download the materials.
+Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-machine-learning/introML_workshop_materials) to download the materials.
 
 ---
 

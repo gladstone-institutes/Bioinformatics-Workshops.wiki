@@ -23,6 +23,7 @@ Are you reaching the limits of your laptop? Are you new to working on clusters a
 
 - [Building Containers on CoreHPC](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_CoreHPC/Containers_on_CoreHPC.html) - going from a conda environment to an Apptainer image, plus the Docker path for R/Bioconductor
 - [Running Nextflow on CoreHPC](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_CoreHPC/Nextflow_on_CoreHPC.html) - nf-core pipelines with the SLURM executor, including copy-paste [config and launcher templates](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-to-corehpc/materials/nextflow)
+- [Snakemake HPC Template](https://github.com/gladstone-institutes/snakemake-hpc-template) - a cookiecutter template for containerized Snakemake pipelines that run on your laptop with Docker or on CoreHPC with Apptainer and SLURM
 
 ### Moving from Wynton
 

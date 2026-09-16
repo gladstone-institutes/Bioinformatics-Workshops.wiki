@@ -21,7 +21,8 @@ Prerequisites: No prior AI or programming experience required. Participants need
 ## Pre-workshop Instructions
 1. Watch this video (7 mins): [Large Language Models, Explained Briefly](https://www.youtube.com/watch?v=WMcwoIyK4DA)
 2. Bring a laptop to the workshop.
-3. Sign up for a free Claude account at [claude.ai](https://claude.ai) **using the same email address you used to register for the workshop**.
+3. Sign up for a free Claude account at [claude.ai](https://claude.ai).
+4. Respond to the pre-workshop survey.
 
 ## Slides
 

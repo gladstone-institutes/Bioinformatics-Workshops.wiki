@@ -11,7 +11,7 @@ You’ll be introduced to topics including:
 
 The hands-on practice will focus on the algorithms:
 * K-means clustering (unsupervised)
-* Random forest (supervised)
+* XGBoost (supervised)
 
 **Prior experience with R is required**, please review the [Introduction to R for data analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Introduction-to-R-for-Data-Analysis)
 
@@ -23,7 +23,8 @@ The hands-on practice will focus on the algorithms:
 ---
 
 ### Materials
-Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tree/master/intro-machine-learning/introML_workshop_materials) to download the materials.
+* 📊 **[Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-machine-learning/introML_workshop_materials/%5BFall%202026%5D%20IntroML_workshop.pptx?raw=true)**
+* 💻 **Hands-on materials** — *coming soon!*
 
 ---
 
@@ -31,7 +32,7 @@ Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/tr
 Before the workshop, please ensure that R and RStudio are installed, and all required packages are set up. Completing the steps below will ensure a smooth experience during the hands-on sessions.
 
 1. **Install R and RStudio**  
-   * **R** (version 4.0 or higher): [https://www.r-project.org/](https://www.r-project.org/)  
+   * **R** (version 4.3 or higher): [https://www.r-project.org/](https://www.r-project.org/)  
    * **RStudio** (free Desktop version): [https://posit.co/download/rstudio-desktop/](https://posit.co/download/rstudio-desktop/)
 
 2. **Install Required R Packages**  
@@ -44,8 +45,8 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
    install.packages("naniar")         # Missing data visualization
 
    # Machine learning packages
-   install.packages("caret")          # ML framework and model training
-   install.packages("randomForest")   # Random Forest algorithm
+   install.packages("caret")          # ML framework and model evaluation
+   install.packages("xgboost")        # XGBoost (gradient boosting) algorithm
 
    # Clustering packages
    install.packages("cluster")        # Clustering algorithms
@@ -65,7 +66,7 @@ Before the workshop, please ensure that R and RStudio are installed, and all req
    library(skimr)
    library(naniar)
    library(caret)
-   library(randomForest)
+   library(xgboost)
    library(cluster)
    library(factoextra)
    library(SamSPECTRAL)

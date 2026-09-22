@@ -9,11 +9,11 @@ In the first two sessions, you'll learn how to perform a quality check of raw da
 **Prerequisites for demo**: Participants should be comfortable running commands on the **Unix** command line and have prior experience with **R**.
 
 ## Materials
-**Sessions 1 & 2**
+**Sessions I & II**
 * [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx)
 * [Hands-on materials](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0)  
 
-**Session 3**  
+**Session III**  
 * Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2026Feb_IntemediateRNAseq.zip) to download the materials and the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/%5BSpring%202026%5D%20RNA-Seq%20II_%20Differential%20Gene%20Expression%20Analysis%20Using%20R.pdf).
 * We will be using the dataset and pipeline described in this [tutorial article by Chen et al.](https://f1000research.com/articles/5-1438/v2).
 
@@ -21,7 +21,7 @@ In the first two sessions, you'll learn how to perform a quality check of raw da
 
 Please complete the following steps **before** the workshop.
 
-### Sessions 1 & 2
+### Sessions I & II
 
 Follow the [setup guide](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_RNAseq/00_setup.html) before the workshop. In short, you will:
 
@@ -32,7 +32,7 @@ Follow the [setup guide](https://gladstone-institutes.github.io/Bioinformatics-W
 
 See the guide for OS-specific instructions and troubleshooting. 
 
-### Session 3
+### Session III
 Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `pheatmap`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
 Follow this instructions:
 1. Open Rstudio

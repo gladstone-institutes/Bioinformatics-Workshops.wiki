@@ -11,7 +11,7 @@ In the first two sessions, you'll learn how to perform a quality check of raw da
 ## Materials
 **Sessions 1 & 2**
 * [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx)
-* [Hands-on materials](https://www.dropbox.com/scl/fi/y1jus86qoll93bcegbo2p/Intro_to_RNA-seq_data_analysis.zip?rlkey=soptz05iiuevb30dvegl6dat0&dl=0)  
+* [Hands-on materials](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0)  
 
 **Session 3**  
 * Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2026Feb_IntemediateRNAseq.zip) to download the materials and the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/%5BSpring%202026%5D%20RNA-Seq%20II_%20Differential%20Gene%20Expression%20Analysis%20Using%20R.pdf).
@@ -22,84 +22,15 @@ In the first two sessions, you'll learn how to perform a quality check of raw da
 Please complete the following steps **before** the workshop.
 
 ### Sessions 1 & 2
-### 1. Install Docker Desktop
-Docker allows you to run all bioinformatics tools without installing them individually. Everything runs inside a pre-built container.  
-**Download:** https://www.docker.com/products/docker-desktop/
 
-#### macOS
-1. Download Docker Desktop for Mac
-   - Choose **Apple Silicon** for M1/M2/M3/M4 Macs
-   - Choose **Intel** for Intel Macs
-   - Not sure? Click the Apple menu > **About This Mac**. Look for "Apple M1/M2/M3/M4" (Apple Silicon) or "Intel" (Intel).
-2. Open the `.dmg` file and drag Docker to Applications
-3. Launch Docker Desktop and wait for the whale icon in the menu bar to stop animating
-4. You do not need to log in or create a Docker account
+Follow the [setup guide](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_RNAseq/00_setup.html) before the workshop. In short, you will:
 
-#### Windows
-1. Download Docker Desktop for Windows
-   - Most users: choose **AMD64** (for Intel or AMD processors)
-   - Surface Pro X or Snapdragon laptops: choose **ARM64**
-   - Not sure? Choose AMD64 — it works on the vast majority of Windows computers
-2. Run the installer and follow the prompts
-3. Restart your computer when prompted
-4. If prompted for a WSL kernel update, open **Command Prompt** and run:
-   ```
-   wsl --update
-   ```
-   Then restart Docker Desktop.
-5. Launch Docker Desktop. You do not need to log in or create a Docker account.
+1. Install Docker Desktop
+2. Verify the installation
+3. Pull the workshop image
+4. Download the [workshop data files](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0) and note their folder location
 
-#### Linux
-1. Download and install Docker Desktop for Linux from the link above
-2. Launch Docker Desktop
-
-### 2. Verify Docker Installation
-Open your terminal:
-- **Mac**: Press **Cmd + Space**, type **Terminal**, press Enter
-- **Windows**: Press the **Windows key**, type **cmd**, press Enter
-- **Linux**: Press **Ctrl + Alt + T**
-
-Run:
-```
-docker --version
-```
-You should see the Docker version printed. Then verify it can run containers:
-```
-docker run hello-world
-```
-If you see "Hello from Docker!", you are ready.
-
-### 3. Download the Docker Image
-In the same terminal, run:
-```
-docker pull nfcore/rnaseq
-```
-This downloads about 3 GB and may take several minutes. You only need to do this once.
-**Verify the image was downloaded:**
-```
-docker images
-```
-You should see `nfcore/rnaseq` in the list. This confirms the image was downloaded successfully.
-
-### 4. Download the Workshop Materials
-Download the hands-on materials folder from [Dropbox](https://www.dropbox.com/scl/fi/y1jus86qoll93bcegbo2p/Intro_to_RNA-seq_data_analysis.zip?rlkey=soptz05iiuevb30dvegl6dat0&dl=0).
-
-Place the folder in an easy-to-find location:
-
-| OS | Suggested location |
-|----|-------------------|
-| Mac | `~/Downloads/Intro_to_RNA-seq_data_analysis` |
-| Windows | `C:\Users\YourName\Downloads\Intro_to_RNA-seq_data_analysis` |
-| Linux | `~/Downloads/Intro_to_RNA-seq_data_analysis` |
-
-The folder contains:
-- `DAY0_Setup_Instructions.pdf` — Setup guide and Docker overview (this content)
-- `DAY1_Quality_Control.pdf` — Day 1 workshop guide
-- `DAY2_Alignment_Quantification.pdf` — Day 2 workshop guide
-- `fastq/` — Raw sequencing data (4 FASTQ files)
-- `reference_genome/` — Human chr16 reference (FASTA + GTF)
-
-> **Note:** You do not need to open or run the Day 1 or Day 2 guides before the workshop. We will walk through them together during the live sessions.  
+See the guide for OS-specific instructions and troubleshooting. 
 
 ### Session 3
 Before the workshop, please make sure that you have [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/) installed on your laptops. Please also install the `statmod`, `pheatmap`, `edgeR`, `tidyverse`, `magrittr`, `org.Mm.eg.db` and `ggplot2` packages in R.
@@ -135,36 +66,18 @@ library(ggplot2)
 
 
 ## Troubleshooting
-
-* **"Container name already in use"** - Remove the old container using below command and your docker run command again.
-  ```docker rm rnaseq_day1``` 
-
-* **Files missing inside container** — Check that Docker Desktop is running and that the path in your `-v` flag is correct.
-
-* **"Cannot connect to the Docker daemon"** — Open Docker Desktop and wait for it to fully start (whale icon stops animating).
-
-* **Docker is slow on Apple Silicon Macs** — On M1/M2/M3/M4 Macs, Docker runs through an emulation layer. This is normal and expected. Steps like STAR indexing will take longer than on Intel systems.
-
-* **Restarting a stopped container** - If you exited a container but did not remove it, you can restart it:
-  ```
-  docker ps -a                 # List all containers
-  docker start -i rnaseq_day1  # Restart the container
-  ```
+See the [Troubleshooting section](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_RNAseq/00_setup.html#troubleshooting) of the setup guide.
  
 ## Online Learning
-You can access these materials remotely at any time and go through them at your own pace. 
+You can access these materials remotely at any time and go through them at your own pace.
 Here's how:
 
-1. Download the materials [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-rna-seq/Intro_to_RNA-seq_data_analysis.zip?raw=true) and unzip the contents. 
-
-2. Inside the downloaded folder is a slide deck that contains notes below each slide where you can find links to recommended reading material. 
-
-3. Each section contains relevant background on the tools/tech and describes files that should be used as input to the tools. Please go through these step-by-step and read the suggested reading material.
+1. Download the [data files](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0) and unzip the contents.
+2. Follow the [Workshop guide](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_RNAseq/index.html) step by step. Each page explains the background on the tools and files used, with copy-paste-ready commands.
+3. The [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx) contain notes below each slide with links to recommended reading material.
 
 
 ## Additional materials after completion
 
 Refer to our workshop materials for [pathway analysis](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki) and [materials from the UCSF library](https://github.com/UCSF-DSI/bulk_RNA_seq) for bulk RNA-seq analysis, which focuses on differential gene expression analysis. The library hosts its materials on the UCSF Collaborative Learning Environment, which you can visit by following a link in the description of their materials.
-
-
 

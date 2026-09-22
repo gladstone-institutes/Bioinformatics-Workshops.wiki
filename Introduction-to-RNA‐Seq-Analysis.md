@@ -11,7 +11,7 @@ In the first two sessions, you'll learn how to perform a quality check of raw da
 ## Materials
 * [Slides](https://www.dropbox.com/scl/fi/ftcdy5n0o0xmjllc1sgsw/Fall-2026-Introduction-to-RNA-seq-analysis.pptx?rlkey=j5i1avlix7s12t4xgdqe32pyx&dl=0)
 * Sessions I & II: [Hands-on materials](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0)
-* Session III: [Hands-on materials](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2026Feb_IntemediateRNAseq.zip)
+* Session III: [Hands-on materials](https://www.dropbox.com/scl/fi/p73lknelqi60y2w7lmkf8/Fall_2026_IntroRNAseq_handson_Session_III.zip?rlkey=uyiujc4m2dfk4i1vwgngb4rgs&dl=0)
 * We will be using the dataset and pipeline described in this [tutorial article by Chen et al.](https://f1000research.com/articles/5-1438/v2).
 
 ## Pre-Workshop Instructions

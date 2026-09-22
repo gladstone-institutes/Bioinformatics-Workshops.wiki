@@ -9,12 +9,9 @@ In the first two sessions, you'll learn how to perform a quality check of raw da
 **Prerequisites for demo**: Participants should be comfortable running commands on the **Unix** command line and have prior experience with **R**.
 
 ## Materials
-**Sessions I & II**
-* [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx)
-* [Hands-on materials](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0)  
-
-**Session III**  
-* Click [here](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2026Feb_IntemediateRNAseq.zip) to download the materials and the [slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/%5BSpring%202026%5D%20RNA-Seq%20II_%20Differential%20Gene%20Expression%20Analysis%20Using%20R.pdf).
+* [Slides](https://www.dropbox.com/scl/fi/ftcdy5n0o0xmjllc1sgsw/Fall-2026-Introduction-to-RNA-seq-analysis.pptx?rlkey=j5i1avlix7s12t4xgdqe32pyx&dl=0)
+* Sessions I & II: [Hands-on materials](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0)
+* Session III: [Hands-on materials](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intermediate-r-rna-seq/2026Feb_IntemediateRNAseq.zip)
 * We will be using the dataset and pipeline described in this [tutorial article by Chen et al.](https://f1000research.com/articles/5-1438/v2).
 
 ## Pre-Workshop Instructions
@@ -74,7 +71,7 @@ Here's how:
 
 1. Download the [data files](https://www.dropbox.com/scl/fi/t6hpshe59tkc933essal3/Fall_2026_IntroRNAseq_handson_Session_I-II.zip?rlkey=42fsy0e8l3dn38wa89azrtkyv&dl=0) and unzip the contents.
 2. Follow the [Workshop guide](https://gladstone-institutes.github.io/Bioinformatics-Workshops/Intro_to_RNAseq/index.html) step by step. Each page explains the background on the tools and files used, with copy-paste-ready commands.
-3. The [Slides](https://github.com/gladstone-institutes/Bioinformatics-Workshops/blob/master/intro-rna-seq/%5BSpring%202026%5D%20Introduction%20to%20RNA-seq%20analysis%20Workshop.pptx) contain notes below each slide with links to recommended reading material.
+3. The [Slides](https://www.dropbox.com/scl/fi/ftcdy5n0o0xmjllc1sgsw/Fall-2026-Introduction-to-RNA-seq-analysis.pptx?rlkey=j5i1avlix7s12t4xgdqe32pyx&dl=0) contain notes below each slide with links to recommended reading material.
 
 
 ## Additional materials after completion

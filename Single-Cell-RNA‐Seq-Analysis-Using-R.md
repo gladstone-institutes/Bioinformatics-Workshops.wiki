@@ -29,10 +29,15 @@ _Note: Attendance in all three sessions is highly recommended. Each session buil
 
 Before the workshop, please complete the steps below to ensure a smooth experience during hands-on sessions. These steps might take **20–40 minutes**, as some packages may take a while to install.
 
-1. **Install [R](https://www.r-project.org/) and [RStudio](https://posit.co/download/rstudio-desktop/)** (latest stable versions recommended).
+1. **Install [R](https://www.r-project.org/) and [RStudio](https://docs.posit.co/ide/user/#direct-downloads-open-source)** (latest stable versions recommended).
 
-2. **Install packages in RStudio**
-   Open RStudio and run each line below individually in the **Console**.
+2. **Install packages in RStudio**  
+   Open RStudio and run each line below individually in the **Console**.  
+   During installation, you may see prompts such as:
+   - `Update all/some/none? [a/s/n]:` → type **a** and press Enter
+   - `Do you want to install from sources the package which needs compilation? (Yes/no/cancel)` → type **y** and press Enter
+
+   These are expected and not errors. Responding as mentioned above will continue the installation.
 
     ```r
     # ── CRAN packages ──
@@ -46,9 +51,6 @@ Before the workshop, please complete the steps below to ensure a smooth experien
     install.packages("magrittr")
     install.packages("lme4")
     install.packages("gdata")
-    install.packages("ssizeRNA")
-
-    # If prompted to install from source, type 'y' to confirm
 
     # Verify Seurat version (must be 5.0 or higher)
     library(Seurat)
@@ -59,15 +61,28 @@ Before the workshop, please complete the steps below to ensure a smooth experien
         install.packages("BiocManager")
     BiocManager::install("glmGamPoi")
     BiocManager::install("muscat")
-    BiocManager::install("SummarizedExperiment")
+    if (!requireNamespace("SummarizedExperiment", quietly = TRUE))
+        BiocManager::install("SummarizedExperiment")
     BiocManager::install("harmony")
-    BiocManager::install("BPCells")
 
-    # ── GitHub packages ──
+    # BPCells is installed from r-universe instead of Bioconductor
+    suppressWarnings(install.packages("BPCells", repos = c("https://bnprks.r-universe.dev", "https://r-project.org")))
+
+    # Bioconductor dependencies required for the ssizeRNA package below
+    BiocManager::install(c("Biobase", "edgeR", "limma", "qvalue"))
+
+    # ssizeRNA CRAN package installed after the Bioconductor dependencies above
+    install.packages("ssizeRNA", dependencies = TRUE)
+
+    # ── GitHub packages ──  
     if (!requireNamespace("devtools", quietly = TRUE))
         install.packages("devtools")
-    devtools::install_github("gladstone-institutes/clustOpt")
-    devtools::install_github("gladstone-institutes/LODopt")
+    if (!requireNamespace("remotes", quietly = TRUE))  
+        install.packages("remotes")
+    if (!requireNamespace("pak", quietly = TRUE))
+        install.packages("pak")
+    pak::pak("gladstone-institutes/clustOpt")
+    pak::pak("gladstone-institutes/LODopt")
 
     # Verify installations
     library(clustOpt)
@@ -75,9 +90,12 @@ Before the workshop, please complete the steps below to ensure a smooth experien
     library(LODopt)
     packageVersion("LODopt")
     ```
+    **Restart RStudio** after all packages above have installed successfully, before moving on to step 3.  
+  
     If you encounter installation issues with **clustOpt** or **LODopt**, refer to the official troubleshooting guides:  
     - [clustOpt Installation Guide](https://gladstone-institutes.github.io/clustOpt/index.html#troubleshooting-installation)  
-    - [LODopt Installation Guide](https://gladstone-institutes.github.io/LODopt/index.html#installation)
+    - [LODopt Installation Guide](https://gladstone-institutes.github.io/LODopt/index.html#installation)  
+
 
 3. **Download the hands-on materials**  
    Download [here](https://www.dropbox.com/scl/fi/xpz0silpx8to0wrlxdccz/scRNAseq_workshop_hands_on_materials.zip?rlkey=2oh5lafzrxsuc20kcxf7wzme9&dl=1) and unzip the folder.

@@ -27,8 +27,10 @@ Prerequisites: No prior AI or programming experience required. Participants need
 ## Slides
 
 1. Slides for [Part 1](https://gladstone-institutes.github.io/Bioinformatics-Workshops/AI_Fluency/AI_Fluency_Part_1.html)
+    - [Part 1 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/AI_Fluency/AI_Fluency_Part_1.html?print-pdf)
 
 2. Slides for [Part 2](https://gladstone-institutes.github.io/Bioinformatics-Workshops/AI_Fluency/AI_Fluency_Part_2.html)
+    - [Part 2 PDF formatted slides](https://gladstone-institutes.github.io/Bioinformatics-Workshops/AI_Fluency/AI_Fluency_Part_2.html?print-pdf)
 
 
 

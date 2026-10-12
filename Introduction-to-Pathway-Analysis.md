@@ -10,11 +10,11 @@ This workshop introduces biologists to functional enrichment analysis of high-th
 * [Presentation Slides](https://docs.google.com/presentation/d/1Qheb-TiSAXh0P1Wsu-3GYi-TY_5ubTJmlAWEAipgWig/edit?usp=sharing)
 * [Functional Enrichment Analysis Tools overview](https://cytoscape.org/cytoscape-tutorials/protocols/functional-enrichment-analysis/#/title). This is also linked to in the Presentation Slides.
 * [Tools overview slides](https://cytoscape.org/cytoscape-tutorials/protocols/functional-enrichment-analysis/#/title)
-* [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-pathway-analysis/ExampleData.zip)
+<!-- * [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-pathway-analysis/ExampleData.zip) -->
 
 ## Pre-workshop Instructions
 
-* Download the [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-pathway-analysis/ExampleData.zip)
+<!-- * Download the [Example data](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/intro-pathway-analysis/ExampleData.zip) -->
 * For the Interactive Enrichment Analysis tool, [Install the latest versions of R and RStudio](https://posit.co/download/rstudio-desktop/) 
 
 ## Online Learning

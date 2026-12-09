@@ -43,6 +43,7 @@ Explore these curated sets of workshops to find the right path for you. Note tha
   
   ## AI for Research
   ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp; [AI Fluency for Biologists](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/AI-Fluency-for-Biologists)
+  ### ![Advanced](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/advanced.png)&nbsp;&nbsp;&nbsp; [Agentic Programming for Bioinformatics](https://github.com/gladstone-institutes/Bioinformatics-Workshops/wiki/Agentic-Programming-for-Bioinformatics)
   
   ## Data Analysis Using R
   ### ![Novice](https://github.com/gladstone-institutes/Bioinformatics-Workshops/raw/master/images/novice.png)&nbsp;&nbsp;&nbsp;  [Introduction to R for Data Analysis](../wiki/Introduction-to-R-for-Data-Analysis) 
